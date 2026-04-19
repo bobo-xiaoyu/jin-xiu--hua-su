@@ -1,0 +1,1374 @@
+{
+  "app": {
+    "community": "社区",
+    "home": "首页",
+    "profile": "我的",
+    "shop": "商城",
+    "title": "锦绣花酥"
+  },
+  "backpack": {
+    "artisan": "匠人:",
+    "close": "收起",
+    "couponLabel": "奖",
+    "coupons": "奖券",
+    "creationDate": "创作日期:",
+    "emptyCoupons": "完成任务领取奖券",
+    "emptyItems": "暂无模具",
+    "emptyWorks": "行囊空空...",
+    "expiryDate": "有效期至:",
+    "items": "材料库",
+    "title": "我的行囊",
+    "works": "杰作集"
+  },
+  "collection": {
+    "items": {
+      "gene": [
+        {
+          "name": "如意纹",
+          "story": "寓意吉祥如意，常见于饽饽底座。"
+        },
+        {
+          "name": "石榴红",
+          "story": "多子多福的色彩，纯天然色素。"
+        }
+      ],
+      "jargon": [
+        {
+          "name": "“真俊”",
+          "story": "胶东话，夸奖饽饽捏得生动传神。"
+        },
+        {
+          "name": "“起发”",
+          "story": "指面团发酵得好，寓意兴隆。"
+        }
+      ],
+      "voice": [
+        {
+          "name": "剪花声",
+          "story": "咔嚓咔嚓...指尖在花瓣上的舞蹈。"
+        },
+        {
+          "name": "蒸汽声",
+          "story": "呼—— 这一锅饽饽马上就要出炉。"
+        }
+      ]
+    },
+    "more": "🏮 更多珍藏请前往工坊探索",
+    "subtitle": "收录匠心瞬间",
+    "tabs": {
+      "gene": "纹样",
+      "jargon": "切口",
+      "voice": "音痕"
+    },
+    "title": "非遗·珍藏阁"
+  },
+  "common": {
+    "buy": "购买",
+    "cancel": "取消",
+    "carefullyMadeWithDescription": "精心制作的{{name}}，{{description}}",
+    "close": "关闭",
+    "confirm": "确认",
+    "confirmPurchase": "确认支付",
+    "delete": "删除",
+    "edit": "编辑",
+    "error": "出错了",
+    "insufficientCoins": "金币不足！",
+    "language": "语言",
+    "loading": "加载中...",
+    "makingWithName": "制作{{name}}",
+    "nextStep": "进行下一步",
+    "processing": "跳转中...",
+    "purchaseSuccess": "购买成功！",
+    "save": "保存",
+    "success": "成功",
+    "verify": "验证",
+    "workshopOrderGenerated": "已生成线下订单存根。"
+  },
+  "community": {
+    "commentPlaceholder": "说点什么...",
+    "confirmDelete": "确定要删除这条动态吗？",
+    "emptyWorks": "作品集空空如也...",
+    "goMakeWork": "快去花酥工坊制作一个花酥并保存吧！",
+    "guest": "游客",
+    "justPosted": "刚刚发布",
+    "likeChallengeRules": "集赞挑战赛规则",
+    "newWorkPost": "我的新花酥作品【{{name}}】出炉啦，大家给个评价？",
+    "popularEvent": "热门：集赞大赛火热进行中",
+    "rule1": "将你在【制作间】保存的作品发布到社区。",
+    "rule2": "帖子每获得一个 ❤️ 增加 10 名望值。",
+    "rule3": "本周点赞第一名将获赠【线下工坊实体作品快递】！",
+    "selectFromWorks": "从作品集选择",
+    "send": "发送",
+    "shareMyWork": "晒晒我的作品",
+    "title": "匠心社区",
+    "understood": "了解了",
+    "viewRules": "查看规则 & 赢取线下体验券"
+  },
+  "craft": {
+    "bakeInteraction": {
+      "alertAlmostDone": "烘烤即将完成！花酥已呈深棕色，请小心取出。",
+      "alertColoring": "烘烤中...花酥开始上色，变成浅黄色。",
+      "alertEarlyStage": "烘烤初期，花酥正在慢慢加热。",
+      "alertHalfway": "烘烤中...花酥已变成金黄色，香气四溢！",
+      "alertNotStarted": "请先开始烘烤！",
+      "alertPreheating": "烤箱预热中...当前温度: {{currentTemp}}°C / 目标温度: {{temperature}}°C",
+      "checkBakingStatusButton": "检查烘烤状态",
+      "description": "温度: {{temperature}}°C, 时间: {{time}}分钟先预热烤箱，然后开始烘烤。",
+      "descriptionLanhua": "温度: {{temperature}}°C, 时间: {{time}}分钟先预热烤箱，然后开始烘烤。烘烤时层次自然舒展，形成兰花酥特有质感。",
+      "startBakingButton": "开始烘烤",
+      "statusBaking": "烘烤进行中...请适时检查烘烤状态",
+      "statusComplete": "烘烤完成！",
+      "statusNotStarted": "点击\"开始烘烤\"按钮开始烘烤过程",
+      "statusPreheating": "烤箱预热中...请等待温度达到目标温度",
+      "title": "烘烤花酥",
+      "titleLanhua": "烘烤 · 兰花酥专属"
+    },
+    "chrysanthemumCut": {
+      "completionMessage1": "已均匀切割完毕",
+      "completionMessage2": "准备进入下一步：",
+      "completionTitle": "切割完成！",
+      "continueButton": "继续下一步",
+      "description": "用剪刀将饼坯边缘平均剪切成12个马牙口，深度约为饼坯半径的2/3，不要剪断底部。",
+      "finishButton": "🎉 切割完成，进入下一步",
+      "guideHint": "点击任意红色圆点进行剪切",
+      "guideText": "点击红色标记开始切割",
+      "instruction1": "菊花酥需要剪出12个均匀的马牙口",
+      "instruction2": "每个切口深度约为饼坯半径的2/3",
+      "instruction3": "剪刀要锋利，切口要整齐",
+      "instruction4": "切割时不要剪断底部，保持饼坯完整",
+      "instructionsTitle": "操作说明",
+      "manualHint": "如果动画未自动播放，请点击此按钮",
+      "nextStepName": "扭转整形",
+      "percentageComplete": "完成",
+      "progress": "已切割: {{count}}/12 个马牙口",
+      "progress_other": "__STRING_NOT_TRANSLATED__",
+      "title": "切割马牙口 · 菊花酥成型",
+      "twelveCuts": "12个马牙口"
+    },
+    "chrysanthemumTwist": {
+      "autoCompleteButton": "一键完成所有扭转",
+      "autoCompleteHint": "点击此按钮可自动完成12个花瓣的扭转",
+      "completeTwistButton": "完成扭转",
+      "completionMessage": "12个花瓣已完美扭转成型<br/>准备进入最后一步：刷蛋液烘烤",
+      "completionTitle": "菊花造型完成！",
+      "description": "将每个马牙口扭转90度，使切口朝上，形成菊花花瓣造型。点击花瓣并拖动进行扭转。",
+      "instruction1": "点击花瓣开始扭转操作",
+      "instruction2": "使用\"+\"和\"-\"按钮调整扭转角度，或直接拖动花瓣",
+      "instruction3": "每个花瓣需要扭转约90度",
+      "instruction4": "扭转完成后花瓣会变成金黄色",
+      "instruction5": "所有花瓣扭转后，菊花造型完成",
+      "instruction6": "可使用\"一键完成所有扭转\"按钮快速完成全部12个花瓣",
+      "instructionsTitle": "操作说明",
+      "nextStepButton": "立即进入下一步",
+      "progress": "已扭转: {{count}}/12 个花瓣",
+      "progress_other": "__STRING_NOT_TRANSLATED__",
+      "skipToNextButton": "点击跳转下一步",
+      "title": "扭转整形 · 菊花酥造型",
+      "twistAngle": "扭转角度"
+    },
+    "completion": {
+      "message": "你成功制作了{{name}}<br/>获得金币：{{amount}} 💰",
+      "title": "制作完成！"
+    },
+    "cutDough": {
+      "accuracy": "准确度: {{accuracy}}%",
+      "averageAccuracy": "平均准确度:",
+      "challengeComplete": "挑战模式完成！",
+      "challengeLives": "生命值",
+      "challengeScore": "分数",
+      "challengeStreak": "连击",
+      "challengeTime": "时间",
+      "cutComplete": "切割完成，造型精准！",
+      "cuts2": "2刀",
+      "cuts3": "3刀",
+      "cuts3SixPetals": "3刀六瓣",
+      "cuts4": "4刀",
+      "cuts5": "5刀",
+      "cuts6": "6刀",
+      "cuts8": "8刀",
+      "descriptionCross": "切割十字形状（2刀）",
+      "descriptionDefault": "切割形状",
+      "descriptionDiamond": "切割菱形形状（4刀）",
+      "descriptionFlower": "切割花瓣形状（8刀）",
+      "descriptionFree": "自由切割直线（任意位置点击）",
+      "descriptionHexagon": "切割六边形形状（6刀）",
+      "descriptionSpiral": "切割螺旋形状（5刀）",
+      "descriptionStar": "切割星形形状（5刀）",
+      "descriptionTriangle": "切割三角形形状（3刀）",
+      "directionBottomLeft": "左下",
+      "directionBottomRight": "右下",
+      "directionCenter": "中",
+      "directionCenterPoint": "中心",
+      "directionDown": "下",
+      "directionInnerBottom": "内下",
+      "directionLeft": "左",
+      "directionMiddleInner": "中内",
+      "directionMiddleTop": "中上",
+      "directionOuter": "外",
+      "directionRight": "右",
+      "directionTopLeft": "左上",
+      "directionTopRight": "右上",
+      "directionUp": "上",
+      "directions": [
+        "右",
+        "右下",
+        "下",
+        "左下",
+        "左",
+        "左上",
+        "上",
+        "右上"
+      ],
+      "fairlyAccurate": "比较准确。",
+      "finalScore": "最终分数:",
+      "freeDescription": "自由切割直线（{{actualTargetCuts}}刀）。点击任意位置选择起点，移动鼠标预览切割线，再点击另一个位置完成切割。",
+      "instructionFreeNoStart": "点击任意位置选择起点",
+      "instructionFreeStart": "已选择起点，请点击另一个位置完成切割",
+      "instructionPatternNoStart": "点击边缘点选择起点，蓝色虚线为预览线",
+      "instructionPatternStart": "已选择起点，请点击另一个边缘点完成切割",
+      "lanhuaCompletion": "切割完成！兰花酥花瓣造型已成型，准备入炉烘烤",
+      "lanhuaGuideDiagonal": "对角切",
+      "lanhuaGuideDiagonalDesc": "对角线切割，形成四个角瓣",
+      "lanhuaGuideHorizontal": "横切",
+      "lanhuaGuideHorizontalDesc": "横向切割，形成上下两瓣",
+      "lanhuaGuideVertical": "竖切",
+      "lanhuaGuideVerticalDesc": "竖向切割，形成左右两瓣",
+      "livesUp": "生命值用完！",
+      "maxStreak": "最高连击:",
+      "needsPractice": "需要多加练习。",
+      "nextStep": "进行下一步",
+      "patternCross": "十字形",
+      "patternDescription": "{{patternDescription}}。点击边缘的点选择起点，移动鼠标预览切割线，再点击另一个点完成切割。需要切割{{actualTargetCuts}}刀。",
+      "patternDiamond": "菱形",
+      "patternFlower": "花瓣形",
+      "patternFree": "自由模式",
+      "patternHexagon": "六边形",
+      "patternLanhua": "兰花形",
+      "patternSpiral": "螺旋形",
+      "patternStar": "星形",
+      "patternTriangle": "三角形",
+      "proceeding": "跳转中...",
+      "progress": "切割进度: {{current}}/{{total}}刀",
+      "selectPattern": "选择切割图案：",
+      "success": "成功完成切割！",
+      "timeUp": "时间用完！",
+      "title": "切割造型",
+      "veryAccurate": "非常准确！"
+    },
+    "decorateInteraction": {
+      "completionMessage": "✓ 装饰完成，花酥更加美观！",
+      "currentSelection": "当前选择: {{material}}",
+      "description": "选择装饰材料，点击花酥表面进行装饰。至少需要装饰{{targetDecorations}}个点。",
+      "material": {
+        "flower": "花瓣",
+        "greenbean": "绿豆",
+        "redbean": "红豆",
+        "sesame": "芝麻"
+      },
+      "nextStepButton": "进行下一步 →",
+      "progressLabel": "装饰进度: {{current}}/{{target}}个",
+      "title": "装饰点缀"
+    },
+    "dualRecipeInteraction": {
+      "adjustWeight": "调节{{name}}克数",
+      "completionHint": "油酥和油面制作完成！点击继续下一步制作",
+      "completionMessage": "油酥和油面都已制作完成<br/>点击继续下一步",
+      "completionTitle": "制作完成！",
+      "confirmAdd": "确定加入",
+      "current": "当前",
+      "description": "请分别制作油酥和油面。点击材料图标调节克数，每个材料重量需在目标值±10克范围内。",
+      "dragHint": "拖动滑块调节克数，目标重量允许±10克误差",
+      "material": {
+        "flour": "面粉",
+        "oil": "油",
+        "water": "水"
+      },
+      "needAdjustment": "还需调整 {{diff}}g",
+      "preciseSet": "精确设置",
+      "proceedNextStep": "进行下一步",
+      "recipe": {
+        "oilDough": {
+          "description": "面粉150克 + 油75克",
+          "name": "油酥"
+        },
+        "oilFlour": {
+          "description": "面粉250克 + 油50克 + 水75克",
+          "name": "油面"
+        }
+      },
+      "recipeFailure": "制作失败，再调整一下吧！",
+      "recipeSuccess": "制作成功！",
+      "retry": "重新调整",
+      "target": "目标",
+      "tip1": "• 点击材料图标进入测量界面，拖动滑块调节克数",
+      "tip2": "• 每个材料重量需在目标值±10克范围内",
+      "tip3": "• 先完成油酥制作，再完成油面制作",
+      "tip4": "• 制作失败可点击\"重新调整\"按钮重新测量",
+      "tip5": "• 两个配方都成功后自动进入下一步",
+      "tipsTitle": "制作要点：",
+      "title": "制作油酥和油面",
+      "weightAccurate": "重量准确！"
+    },
+    "eggWashBake": {
+      "button": {
+        "finishMaking": "完成制作",
+        "startBaking": "开始烘烤"
+      },
+      "completion": {
+        "check1": "蛋液涂抹均匀",
+        "check2": "烘烤温度准确",
+        "check3": "上色完美",
+        "description": "12个花瓣金黄酥脆，层次分明，香气四溢！",
+        "finalMessage": "菊花酥已制作完成，可以品尝了！",
+        "title": "菊花酥制作完成！"
+      },
+      "instructions": {
+        "baking": "菊花酥正在烘烤中... 观察颜色变化，从浅黄到金黄再到深棕色。",
+        "eggWash": "点击并拖动刷子在菊花酥表面均匀涂抹蛋液。每个花瓣都要刷到，使烘烤后色泽金黄。",
+        "preheat": "蛋液已刷好！烤箱正在预热至175°C。点击按钮开始烘烤。",
+        "step1": "<strong>刷蛋液:</strong> 点击并拖动刷子在菊花表面涂抹，每个花瓣都要覆盖",
+        "step2": "<strong>预热烤箱:</strong> 蛋液刷好后，预热烤箱至175°C",
+        "step3": "<strong>烘烤:</strong> 观察颜色变化，25分钟后完成烘烤",
+        "step4": "<strong>完成:</strong> 菊花酥呈金黄色，花瓣酥脆，制作完成",
+        "title": "操作说明"
+      },
+      "label": {
+        "currentTemperature": "当前温度",
+        "eggWashCoverage": "蛋液覆盖",
+        "targetTemperature": "目标",
+        "temperature": "温度",
+        "time": "时间"
+      },
+      "step1": {
+        "label": "1. 刷蛋液"
+      },
+      "step2": {
+        "label": "2. 预热"
+      },
+      "step3": {
+        "label": "3. 烘烤"
+      },
+      "title": {
+        "baking": "烘烤中...",
+        "complete": "烘烤完成！",
+        "eggWash": "刷蛋液 · 菊花酥",
+        "preheat": "预热烤箱"
+      }
+    },
+    "fillInteraction": {
+      "currentStepLabel": "当前步骤:",
+      "description": "先点击红色馅料取馅，再点击黄色面皮包馅。需要完成{{count}}次包馅操作。",
+      "descriptionLanhua": "先点击浅红色馅料取馅，再点击米白色面皮包馅。需要完成{{count}}次包馅操作。包馅完成后可进行兰花造型，捏合6个花瓣形成优雅兰花姿态。",
+      "descriptionLanhua_other": "__STRING_NOT_TRANSLATED__",
+      "description_other": "__STRING_NOT_TRANSLATED__",
+      "filledCount": "已包: {{filled}}/{{target}}",
+      "lanhuaElegant": "外瓣舒展，内瓣含蓄，兰花姿态优雅！点击下方按钮进入下一步",
+      "lanhuaPerfect": "兰花造型完美！",
+      "lanhuaScore": "兰花造型美感评分:",
+      "lanhuaShapeProgress": "兰花造型: {{step}}/6 花瓣捏合",
+      "lanhuaTip1": "先点击浅红色馅料球取馅，再点击米白色面皮包馅",
+      "lanhuaTip2": "重复5次完成包馅操作，注意馅料用量精确",
+      "lanhuaTip3": "完成后可点击绿色按钮进行兰花造型，捏合6个花瓣",
+      "lanhuaTip4": "捏合力度要轻柔，保持酥层不破，外瓣舒展，内瓣含蓄",
+      "lanhuaTip5": "兰花造型完成后点击'进行下一步'按钮进入下一步",
+      "nextStepButton": "进行下一步",
+      "nextStepGeneric": "点击下方按钮进入下一步",
+      "placeFillingHint": "点击包馅",
+      "progressLabel": "包馅进度:",
+      "shapeBeautiful": "造型美观！",
+      "shapeHint": "点击造型",
+      "stepPlace": "放馅",
+      "stepShape": "造型",
+      "stepTake": "取馅",
+      "successMessage": "✓ 包馅完成！",
+      "takeFillingHint": "点击取馅",
+      "tip1": "先点击红色馅料球取馅，再点击黄色面皮包馅",
+      "tip2": "重复5次完成包馅操作",
+      "tip3": "完成后可点击绿色按钮进行造型",
+      "tip4": "包馅完成后需要点击'进行下一步'按钮进入下一步",
+      "tipsTitle": "包馅要点：",
+      "title": "包馅造型",
+      "titleLanhua": "包馅造型 · 兰花酥专属"
+    },
+    "foldInteraction": {
+      "autoProceed": "正在自动进入下一步...",
+      "completionMessage": "所有花瓣翻折完成！",
+      "description": "点击每个花瓣进行翻折，形成立体兰花造型。需要翻折{{targetFolds}}个花瓣。",
+      "instruction": "点击未翻折的花瓣进行翻折操作",
+      "progress": "翻折进度: {{foldedPetals}}/{{targetFolds}}个花瓣",
+      "successMessage": "✓ 花瓣翻折完成！兰花造型立体美观！",
+      "tip1": "点击花瓣将其向上翻折90度",
+      "tip2": "按照任意顺序翻折所有6个花瓣",
+      "tip3": "翻折后花瓣呈立体造型，如兰花绽放",
+      "tip4": "翻折完成会自动进入下一步",
+      "tipsTitle": "翻折要点：",
+      "title": "翻折花瓣"
+    },
+    "fryConfirm": {
+      "checkAgain": "再检查一下",
+      "confirmFry": "确认油炸",
+      "message": "花酥造型已完成，油温已预热至{{temperature}}<br/>请确认油锅安全，准备好漏勺和沥油架。<br/><strong>油炸过程不可逆，请仔细检查！</strong>",
+      "temperature": "油温",
+      "time": "时间",
+      "title": "准备开始油炸"
+    },
+    "fryInteraction": {
+      "alertNotStarted": "请先开始油炸！",
+      "checkOilTempButton": "检查油温",
+      "completionMessage": "✓ 油炸完成！花酥色泽金黄，酥脆可口！",
+      "description": "油温: {{temperature}}°C, 时间: {{time}}分钟先预热油锅至目标温度，然后开始油炸。注意观察花酥颜色变化。",
+      "nextStepButton": "进行下一步 →",
+      "startFryingButton": "开始油炸",
+      "statusComplete": "油炸完成！",
+      "statusFrying": "油炸进行中...请适时检查油炸状态",
+      "statusNotStarted": "点击\"开始油炸\"按钮开始油炸过程",
+      "statusPreheating": "油温预热中...请等待油温达到目标温度",
+      "title": "油炸花酥"
+    },
+    "header": {
+      "subtitle": "传承非遗技艺 · 品味文化韵味",
+      "title": "花酥工坊"
+    },
+    "interactive": {
+      "kneadDough": {
+        "completionMessage": "✓ 面团揉捏完成，光滑有弹性！",
+        "doughStatus": {
+          "elastic": "有弹性",
+          "label": "面团状态: ",
+          "smooth": "光滑",
+          "soft": "变软",
+          "stiff": "较硬"
+        },
+        "encouragement": {
+          "almost": "💪 就差一点了！继续努力！",
+          "good": "👍 不错！面团开始有弹性了！",
+          "keepGoing": "👏 加油！继续揉捏！",
+          "perfect": "🎉 完美！面团已经揉得非常光滑！",
+          "start": "✨ 点击面团开始揉捏！"
+        },
+        "instruction": "点击面团进行揉捏，需要揉捏{{targetKneadCount}}次",
+        "progress": "揉面进度: {{kneadCount}}/{{targetKneadCount}}次",
+        "title": "揉面团"
+      },
+      "fermentInteraction": {
+        "title": "面团醒发",
+        "description": "保持适宜温度({{targetTemperature}}°C)，定期检查面团弹性。完成{{targetPokes}}次检查并等待{{targetFermentTime}}秒。",
+        "clickHint": "点击面团增加检查次数",
+        "checkCountLabel": "检查次数: {{pokes}}/{{targetPokes}} (点击面团，不是\"查看状态\"按钮)",
+        "temperatureLabel": "发酵温度",
+        "targetLabel": "目标: {{targetTemperature}}°C",
+        "adjustTempHint": "点击按钮调节温度",
+        "temperatureScoreLabel": "温度控制得分",
+        "pokeScoreLabel": "面团检查得分",
+        "overallScoreLabel": "总体评分",
+        "pokeFeedback": "点击面团检查发酵状态",
+        "temperatureFeedback": {
+          "high": "温度偏高，酵母活性会降低",
+          "low": "温度偏低，发酵速度会减慢",
+          "good": "温度适宜，继续加油！"
+        },
+        "fermentTimeLabel": "发酵时间",
+        "temperatureStatusLabel": "温度状态",
+        "status": {
+          "perfect": "完美",
+          "good": "良好",
+          "fair": "一般",
+          "poor": "不佳"
+        },
+        "temperatureSuggestion": {
+          "good": "温度适宜，发酵效果最佳！",
+          "adjust": "请调整温度到{{targetTemperature}}°C左右"
+        },
+        "buttonCheckStatus": "查看状态",
+        "buttonNextStep": "进行下一步",
+        "statusSuitable": "适宜",
+        "statusUnsuitable": "不适宜",
+        "checkCountSimple": "检查次数: {{pokes}}/{{targetPokes}}",
+        "hintText": "点击面团图片(不是此按钮)来增加检查次数。需要戳{{targetPokes}}次且发酵进度≥80%可提前完成。",
+        "progressLabel": "发酵进度: {{progress}}%",
+        "currentTempLabel": "当前温度: {{temperature}}°C ({{status}})",
+        "doughSizeLabel": "面团大小: {{growth}}% 增长",
+        "scoreFeedback": {
+          "streak": "🔥 连击x{{streak}}!",
+          "keepTemp": "保持接近目标温度",
+          "excellent": "⭐ 优秀!",
+          "good": "👍 良好",
+          "keepGoing": "💪 继续努力"
+        }
+      }
+    },
+    "layerFold": {
+      "autoProceed": "正在自动进入下一步...",
+      "bullet1": "• 每次折叠后擀平，使酥层更加均匀",
+      "bullet2": "• 3次折叠形成千层酥皮，层次越多成品越酥脆",
+      "bullet3": "• 折叠完成后酥皮层次分明，为后续切割造型做准备",
+      "buttonCompleted": "折叠完成",
+      "buttonInitial": "折叠酥层 (1/3)",
+      "buttonProgress": "折叠酥层 ({{current}}/{{total}})",
+      "completed": "酥层已完成！",
+      "completionMessage": "✅ 酥层已完成，酥皮层次分明！",
+      "description": "采用传统「三折酥」工艺：每次折叠后擀平，3次折叠形成千层酥皮，层次越多成品越酥脆",
+      "foldingInProgress": "折叠中...",
+      "foldsRemaining": "{{count}}次折叠待完成",
+      "foldsRemaining_other": "__STRING_NOT_TRANSLATED__",
+      "manualProceed": "进行下一步",
+      "progressLabel": "酥层进度: {{count}}",
+      "progressLabel_other": "__STRING_NOT_TRANSLATED__",
+      "statusDescription": "面团已包好馅料，现在开始折叠形成酥层",
+      "statusTitle": "包馅完成！准备开始折叠酥层",
+      "title": "折叠酥层 · 兰花酥专属",
+      "traditionalTitle": "兰花酥传统「三折酥」工艺："
+    },
+    "orchidDecorate": {
+      "description": "先在盘内撒上白糖，再撒上红丝点缀。点击下方材料进行装饰。",
+      "instruction1": "点击白糖图标撒白糖（需要5次）",
+      "instruction2": "点击红丝图标撒红丝（需要3次）",
+      "instruction3": "装饰要均匀分布在兰花酥周围",
+      "instruction4": "红丝点缀要稀疏有致",
+      "instructionsTitle": "操作说明",
+      "nextStepButton": "进行下一步",
+      "redThreadLabel": "红丝",
+      "successMessage": "兰花酥已装饰完毕<br/>撒白糖和红丝点缀完成",
+      "successTitle": "装饰完成！",
+      "sugarLabel": "白糖",
+      "title": "装饰 · 兰花酥点缀"
+    },
+    "orchidShapeInteraction": {
+      "applyGlue": "涂抹蛋液",
+      "clickToConnect": "点击{{color}}角连接",
+      "colorGreen": "绿色",
+      "colorRed": "红色",
+      "completeButton": "完成造型",
+      "connected": "已连接",
+      "connectedStatus": "✓ 已连接",
+      "connectionProgress": "连接进度: {{count}}/4 个角",
+      "connectionProgress_other": "__STRING_NOT_TRANSLATED__",
+      "cornerBottomLeft": "左下角（左前）",
+      "cornerBottomRight": "右下角（花柄）",
+      "cornerTopLeft": "左上角（花柄）",
+      "cornerTopRight": "右上角（右前）",
+      "descriptionComplete": "兰花造型完成！",
+      "descriptionConnect": "继续连接剩下的角",
+      "descriptionGlue": "按照顺序连接四个角：先连接左右前角(红色)，再连接花柄角(绿色)",
+      "descriptionPinch": "点击中心的\"捏合\"按钮，将连接好的四个角捏在一起形成兰花形",
+      "descriptionPrepare": "点击\"涂抹蛋液\"按钮，为连接做好准备",
+      "glueApplied": "蛋液已涂抹",
+      "keyPoint1": "使用蛋液作为粘合剂，涂抹在需要连接的部位",
+      "keyPoint2": "先连接左右前面的两角（红色），形成花瓣前部",
+      "keyPoint3": "再连接花柄的两角（绿色），形成花柄",
+      "keyPoint4": "最后将连接好的四个角捏在一起，形成完整的兰花造型",
+      "keyPoint5": "捏合要牢固，确保油炸时不会散开",
+      "keyPointsTitle": "🌸 兰花酥造型要点",
+      "pairFrontCorners": "左右前角",
+      "pairStemCorners": "花柄角",
+      "pinchButton": "捏合",
+      "pinchInstructions": "点击中心的\"捏合\"按钮，将连接好的四个角捏在一起形成兰花形。<br/>需要捏合3次确保造型牢固。",
+      "pinchProgress": "已捏合: {{count}}/3 次",
+      "pinchProgressTitle": "捏合进度: {{count}}/3 次",
+      "pinchProgressTitle_other": "__STRING_NOT_TRANSLATED__",
+      "pinchProgress_other": "__STRING_NOT_TRANSLATED__",
+      "stageComplete": "造型完成",
+      "stageConnect": "继续连接",
+      "stageGlue": "连接角部",
+      "stagePinch": "捏合造型",
+      "stagePrepare": "准备蛋液",
+      "step1": "先点击两个红色角（左右前角）连接起来",
+      "step2": "再点击两个绿色角（花柄角）连接起来",
+      "stepsTitle": "按照步骤进行："
+    },
+    "process": {
+      "back": "返回",
+      "difficulty": {
+        "easy": "简单难度",
+        "hard": "困难难度",
+        "medium": "中等难度"
+      },
+      "heating": {
+        "bake": "烘烤",
+        "fry": "油炸",
+        "method": "方式",
+        "note": "请确保温度和时间准确，这是花酥制作成功的关键！",
+        "temperature": "温度",
+        "time": "时间",
+        "title": "加热提醒："
+      },
+      "ingredients": "种原料",
+      "materials": {
+        "title": "需要准备的材料："
+      },
+      "of": "/",
+      "step": "步骤",
+      "tools": {
+        "title": "需要准备的工具："
+      }
+    },
+    "rollDough": {
+      "completionMessageGood": "✓ 擀面完成！面团厚度均匀{{thickness}}%",
+      "completionMessagePerfect": "✓ 擀面完美！面团厚度均匀{{thickness}}%，弹性极佳",
+      "descriptionLanhua": "先点击擀面杖擀面{{targetTotalRolls}}次，然后点击折叠按钮进行3次折叠，形成酥层。",
+      "descriptionNormal": "点击擀面杖向不同方向擀面，使面团变薄变均匀。需要擀{{targetTotalRolls}}次。连续快速擀面可触发连击效果！",
+      "doughSize": "面团尺寸",
+      "doughStatus": "面团状态",
+      "doughThickness": "面团厚度",
+      "foldButton": "折叠酥层 ({{foldCount}}/3)",
+      "foldComplete": "✅ 酥层折叠完成！层次分明，可以进入下一步",
+      "foldHint": "每次折叠都会增加酥层，3次折叠后自动进入下一步",
+      "foldPrompt": "✨ 兰花酥需要折叠3次形成酥层！当前折叠：{{foldCount}}/3次",
+      "foldingInProgress": "折叠中...",
+      "nextStep": "进行下一步",
+      "progress": "擀面进度: {{totalRolls}}/{{targetTotalRolls}}次",
+      "streakActive": "连击 x{{streak}}",
+      "streakBasic": "✨ 连击！",
+      "streakNormal": "保持节奏",
+      "streakStrong": "⚡ 强力连击！",
+      "streakSuper": "🔥 超级连击！",
+      "textureElastic": "有弹性",
+      "textureRough": "较粗糙",
+      "textureSmooth": "光滑",
+      "tip1": "• <span style=\"font-weight: bold\">交替擀压</span>水平和垂直方向，使面皮均匀",
+      "tip2": "• <span style=\"font-weight: bold\">快速连续擀面</span>可触发连击特效，提高效率",
+      "tip3": "• 观察面团状态变化：粗糙 → 光滑 → 有弹性",
+      "tip4": "• 连击时擀面杖会发光，获得额外视觉效果",
+      "tipsTitle": "🎯 擀面技巧：",
+      "titleLanhua": "开酥 · 兰花酥专属",
+      "titleNormal": "擀面皮 · 物理模拟",
+      "transitioning": "跳转中...",
+      "waitingForFold": "等待折叠完成..."
+    },
+    "selection": {
+      "difficulty": {
+        "easy": "简单",
+        "hard": "困难",
+        "medium": "中等"
+      },
+      "instructions": {
+        "description": "选择一种花酥开始制作。每种花酥都有独特的制作工艺和文化寓意。跟随步骤指示，体验传统非遗技艺的魅力。",
+        "title": "制作说明"
+      },
+      "title": "选择花酥类型"
+    },
+    "stepLoadError": {
+      "backButton": "返回选择",
+      "description": "当前步骤数据不存在，请返回重新开始制作。",
+      "title": "步骤数据加载失败"
+    }
+  },
+  "decorate": {
+    "gender": {
+      "boy": "男孩",
+      "girl": "女孩"
+    },
+    "lockedAlert": "🏮 尚未解锁！\n获取条件：{{condition}}",
+    "tab": {
+      "real": "实物",
+      "role": "角色",
+      "scene": "场景"
+    }
+  },
+  "flowerCakeSteps": {
+    "hehua": {
+      "1": {
+        "description": "分别制作原色水油皮（面粉:水:猪油=10:4:2）和粉色水油皮（加入少许红曲粉或草莓粉调色）。油酥用面粉与猪油1:0.5比例。水油皮需醒发20分钟至光滑有弹性",
+        "tips": [
+          "粉色面团色素要极少量，呈现淡雅粉红",
+          "双色面团软硬度要一致",
+          "醒发时间要充足，确保延展性"
+        ],
+        "title": "制作双色面团"
+      },
+      "2": {
+        "description": "分别对两种面团进行开酥处理",
+        "tips": [
+          "保持酥层清晰"
+        ],
+        "title": "开酥"
+      },
+      "3": {
+        "description": "将粉色小面团包入原色大面团中，再整体包入20g豆沙馅，收口朝下。确保粉色层位于中心，形成\"白里透红\"的荷花花苞效果",
+        "tips": [
+          "粉色面团要完全包裹在原色面团内",
+          "收口要严密，防止油炸时漏馅",
+          "整体形状要圆润饱满"
+        ],
+        "title": "包裹造型"
+      },
+      "4": {
+        "description": "顶部切割十字或米字切口，深度至馅料",
+        "tips": [
+          "切口要整齐",
+          "深度要一致"
+        ],
+        "title": "切割花瓣"
+      },
+      "5": {
+        "description": "油温升至160℃时放入花酥，保持中小火。酥皮遇热后层次展开，花瓣逐渐绽放，约3-4分钟至淡金黄色捞出，形似荷花盛开",
+        "tips": [
+          "油温是关键，过高会焦糊，过低不开花",
+          "用筷子轻轻拨动使受热均匀",
+          "观察花瓣展开过程，完全绽放即可捞出"
+        ],
+        "title": "油炸开花"
+      }
+    },
+    "juhua": {
+      "1": {
+        "description": "分别制作水油皮和油酥面团，水油皮需要醒发20分钟",
+        "tips": [
+          "水油皮要醒发充分"
+        ],
+        "title": "制作水油皮和油酥"
+      },
+      "2": {
+        "description": "将醒发好的水油皮擀平，包入枣泥馅，收口朝下压扁成圆饼",
+        "tips": [
+          "馅料要居中",
+          "封口要严密",
+          "饼坯要厚薄均匀"
+        ],
+        "title": "包馅"
+      },
+      "3": {
+        "description": "用剪刀将饼的边缘平均剪切成12个马牙口，深度约为饼坯半径的2/3，不要剪断底部",
+        "tips": [
+          "剪刀要锋利",
+          "12个切口要均匀分布",
+          "深度要一致"
+        ],
+        "title": "切割马牙口"
+      },
+      "4": {
+        "description": "将每个马牙口扭转90度，使切口朝上，形成菊花花瓣造型",
+        "tips": [
+          "扭转角度要一致",
+          "动作要轻柔避免撕裂",
+          "花瓣要自然舒展"
+        ],
+        "title": "扭转整形"
+      },
+      "5": {
+        "description": "用毛刷均匀涂抹蛋黄液于花瓣表面，放入预热烤箱，175℃烘烤25分钟至金黄",
+        "tips": [
+          "蛋液要薄而均匀",
+          "烘烤中途可旋转烤盘使上色均匀",
+          "观察颜色变化"
+        ],
+        "title": "刷蛋液烘烤"
+      }
+    },
+    "lanhua": {
+      "1": {
+        "description": "先将面粉150克加大油75克和成油酥，面粉250克加大油50克、水75克，和成油面备用。",
+        "tips": [
+          "油酥要均匀混合",
+          "油面需要适当醒发"
+        ],
+        "title": "制作油面"
+      },
+      "2": {
+        "description": "将油面压成圆饼，再把油酥包入，压扁、擀成长方饼，叠成3层擀开，再叠成3层擀开，再对叠成2层擀开，成约0.7厘米厚的饼。",
+        "tips": [
+          "擀制要均匀",
+          "保持层次分明"
+        ],
+        "title": "擀面"
+      },
+      "3": {
+        "description": "切成5厘米见方的正方形，3个角（直角）每角往里割一刀（平分成45度角），另1个角在每个边上往里割1刀，做兰花把。",
+        "tips": [
+          "切割深度要一致",
+          "角度要准确"
+        ],
+        "title": "切割"
+      },
+      "4": {
+        "description": "用蛋液粘黏:把左右前面的两角连起来，再把花柄的两角连起来，再把连好的4个角捏在一起，即成兰花形。",
+        "tips": [
+          "蛋液涂抹要适量",
+          "捏合要牢固"
+        ],
+        "title": "造型"
+      },
+      "5": {
+        "description": "净勺内加入清花生油，烧至四成热把兰花酥放入勺内，炸成淡黄色至熟捞出。",
+        "tips": [
+          "油温控制在四成热",
+          "炸至淡黄色即可"
+        ],
+        "title": "油炸"
+      },
+      "6": {
+        "description": "平摆在盘内先撒上白糖，再撒上点红丝即可。",
+        "tips": [
+          "撒糖要均匀",
+          "红丝点缀要美观"
+        ],
+        "title": "装饰"
+      }
+    },
+    "mudan": {
+      "1": {
+        "description": "制作水油皮和油酥，水油皮需要醒发20分钟",
+        "tips": [
+          "面团要柔软适中",
+          "醒发要充分"
+        ],
+        "title": "制作面团"
+      },
+      "2": {
+        "description": "包酥后擀开折叠",
+        "tips": [
+          "酥层要薄而均匀"
+        ],
+        "title": "开酥"
+      },
+      "3": {
+        "description": "包入桂花馅，塑造成牡丹花苞形状",
+        "tips": [
+          "形状要圆润饱满"
+        ],
+        "title": "包馅塑形"
+      },
+      "4": {
+        "description": "用专业刻刀或小刀在表面雕刻牡丹花瓣纹理：从中心向外辐射，刻出3-4层花瓣，每层5-6瓣。刀口深度约2mm，形成立体浮雕效果",
+        "tips": [
+          "纹理要由深到浅，体现花瓣层次",
+          "花瓣形状要圆润饱满，体现牡丹富态",
+          "雕刻时手要稳，避免划穿酥皮"
+        ],
+        "title": "雕刻花纹"
+      },
+      "5": {
+        "description": "在花心位置撒上少许白芝麻作为花蕊，象征牡丹花蕊。芝麻要集中且稀疏有致，营造\"画龙点睛\"效果",
+        "tips": [
+          "芝麻用量要少而精，约10-15粒即可",
+          "可用镊子辅助摆放，确保位置准确",
+          "撒芝麻前可刷少量蛋液帮助粘附"
+        ],
+        "title": "点缀装饰"
+      },
+      "6": {
+        "description": "170℃烘烤18分钟至金黄",
+        "tips": [
+          "注意火候"
+        ],
+        "title": "烘烤"
+      }
+    },
+    "shizi": {
+      "1": {
+        "description": "分别制作原色水油皮和可可色水油皮（加入3-5g可可粉调成柿子褐色）。油酥同样分原色和可可色。水油皮醒发20分钟",
+        "tips": [
+          "可可粉要过筛，避免颗粒",
+          "可可面团颜色要接近成熟柿子",
+          "双色面团软硬度要匹配"
+        ],
+        "title": "制作双色面团"
+      },
+      "2": {
+        "description": "分别开酥处理",
+        "tips": [
+          "酥层要完整"
+        ],
+        "title": "开酥"
+      },
+      "3": {
+        "description": "用可可面团包裹原色面团，再包入枣泥馅",
+        "tips": [
+          "层次要分明"
+        ],
+        "title": "包裹造型"
+      },
+      "4": {
+        "description": "将包好馅的面团塑造成扁圆形柿子状，底部略平。取少许可可面团捏成十字形柿蒂，粘于顶部，形成\"柿柿如意\"造型",
+        "tips": [
+          "柿子形状要圆润饱满，底部平整可站立",
+          "柿蒂要小巧精致，十字切口要清晰",
+          "整体比例要协调，柿蒂约为柿子1/5大小"
+        ],
+        "title": "塑形成柿子"
+      },
+      "5": {
+        "description": "用牙签或小刀在柿子表面轻轻刻画自然纹理，模仿真实柿子表皮细微凹凸。纹理要疏密有致，分布均匀",
+        "tips": [
+          "纹理要轻浅，避免刻穿酥皮",
+          "模仿真实柿子，纹理呈不规则网状",
+          "雕刻后可轻刷蛋液使纹理更明显"
+        ],
+        "title": "雕刻纹理"
+      },
+      "6": {
+        "description": "175℃烘烤20分钟",
+        "tips": [
+          "观察上色"
+        ],
+        "title": "烘烤"
+      }
+    }
+  },
+  "flowerCakes": {
+    "hehua": {
+      "culturalMeaning": "纯洁高雅，出淤泥而不染",
+      "description": "造型优美如荷花，花瓣层层绽放，工艺精巧",
+      "name": "荷花酥"
+    },
+    "juhua": {
+      "culturalMeaning": "长寿吉祥，重阳节令食品",
+      "description": "重阳节传统糕点，花瓣层层分明，形似菊花",
+      "name": "菊花酥"
+    },
+    "lanhua": {
+      "culturalMeaning": "高雅纯洁，象征君子品格",
+      "description": "传统酥点，采用\"三刀六瓣\"技法，造型优雅如兰花绽放",
+      "name": "兰花酥"
+    },
+    "mudan": {
+      "culturalMeaning": "富贵吉祥，繁荣昌盛",
+      "description": "南昌花酥代表，造型富丽如牡丹，寓意花开富贵",
+      "name": "牡丹花酥"
+    },
+    "shizi": {
+      "culturalMeaning": "事事如意，好运连连",
+      "description": "造型憨态可掬如柿子，寓意事事如意",
+      "name": "柿子酥"
+    }
+  },
+  "home": {
+    "knowledge": "知识学习",
+    "startGame": "开始游戏",
+    "title": "锦绣花酥",
+    "works": "作品集"
+  },
+  "learn": {
+    "answerIs": "答案是：{{answer}}",
+    "backToLevels": "返回关卡",
+    "chapters": {
+      "chapter1": {
+        "levels": {
+          "level1": {
+            "name": "花酥初探",
+            "questions": {
+              "question1": {
+                "opts": [
+                  "唐宋时期",
+                  "明清时期",
+                  "民国时期"
+                ],
+                "q": "中式酥皮点心（花酥前身）的历史起点可追溯至哪个时期？"
+              },
+              "question2": {
+                "opts": [
+                  "甜度极高、口感软糯",
+                  "分层细腻、形态灵动",
+                  "颜色鲜艳、造型夸张"
+                ],
+                "q": "花酥在历史上首先以什么特征确立了独特地位？"
+              },
+              "question3": {
+                "opts": [
+                  "济南与泰安",
+                  "青岛与潍坊",
+                  "烟台与威海"
+                ],
+                "q": "胶东花酥与哪两个城市的节庆礼俗深度融合？"
+              }
+            },
+            "tag": "选择题 x3"
+          },
+          "level2": {
+            "name": "酥点分类",
+            "pairs": {
+              "pair1": {
+                "left": "明酥",
+                "right": "酥层清晰外露，层叠如鳞"
+              },
+              "pair2": {
+                "left": "暗酥",
+                "right": "酥层包裹内部，切开方见"
+              },
+              "pair3": {
+                "left": "半暗酥",
+                "right": "层次半隐半现，朦胧艺术"
+              }
+            },
+            "tag": "配对连线"
+          },
+          "level3": {
+            "name": "非遗关键词",
+            "questions": {
+              "question1": {
+                "ans": "活态",
+                "hint": "两个字，形容鲜活的状态",
+                "q": "花酥被视为中国非物质文化遗产中极具生命力的____传承。"
+              },
+              "question2": {
+                "ans": "季节",
+                "hint": "两个字",
+                "q": "花酥技艺的文化象征意义已远超一般的____性食品。"
+              },
+              "question3": {
+                "ans": "节庆",
+                "hint": "两个字",
+                "q": "胶东花酥将千年酥点技艺与当地____礼俗深度融合。"
+              }
+            },
+            "tag": "填空默写"
+          }
+        },
+        "name": "起源"
+      },
+      "chapter2": {
+        "levels": {
+          "level1": {
+            "items": [
+              "准备水油皮与油酥",
+              "揉至八成筋度",
+              "小包酥包裹油酥",
+              "三道擀压折叠",
+              "虎口收口包馅",
+              "手工刻花点染",
+              "恒温烘烤或油炸"
+            ],
+            "name": "工序排序",
+            "tag": "拖拽排序"
+          },
+          "level2": {
+            "name": "工艺秘诀",
+            "questions": {
+              "question1": {
+                "opts": [
+                  "揉至表面粗糙起疙瘩",
+                  "揉至能撑出薄膜的八成筋度",
+                  "揉至完全不粘手即可"
+                ],
+                "q": "水油皮需揉至什么状态才能保证不易破皮？"
+              },
+              "question2": {
+                "opts": [
+                  "大包酥（高效率）",
+                  "小包酥（精细度高）",
+                  "不包酥直接擀压"
+                ],
+                "q": "为防止混酥现象，新手应选择哪种包酥方法？"
+              },
+              "question3": {
+                "opts": [
+                  "恒温210℃烘烤",
+                  "放入二至三成油温中油炸绽放",
+                  "上锅大火蒸制"
+                ],
+                "q": "荷花酥的熟制方式是？"
+              }
+            },
+            "tag": "选择题 x3"
+          },
+          "level3": {
+            "name": "食材配对",
+            "pairs": {
+              "pair1": {
+                "left": "猪油",
+                "right": "起酥效果最佳，香气十足"
+              },
+              "pair2": {
+                "left": "黄油",
+                "right": "奶香浓郁，起酥略逊"
+              },
+              "pair3": {
+                "left": "牡丹花酱",
+                "right": "密封30天方可使用"
+              }
+            },
+            "tag": "配对连线"
+          },
+          "level4": {
+            "name": "工艺关键词",
+            "questions": {
+              "question1": {
+                "ans": "擀",
+                "hint": "一个字，用擀面杖的动作",
+                "q": "花酥工艺四大精髓：揉、____、折、刻。"
+              },
+              "question2": {
+                "ans": "3:2",
+                "hint": "数字比例",
+                "q": "水油皮与油酥的经典比例通常严格控制在____。"
+              },
+              "question3": {
+                "ans": "210-225",
+                "hint": "温度范围",
+                "q": "牡丹饼需严格控制在____摄氏度烤制11-12分钟。"
+              }
+            },
+            "tag": "填空默写"
+          }
+        },
+        "name": "工艺"
+      },
+      "chapter3": {
+        "levels": {
+          "level1": {
+            "name": "花纹寓意",
+            "questions": {
+              "question1": {
+                "opts": [
+                  "健康长寿",
+                  "富贵荣华",
+                  "金榜题名"
+                ],
+                "q": "花酥上牡丹纹的核心寓意是？"
+              },
+              "question2": {
+                "opts": [
+                  "爱情美满",
+                  "招财进宝",
+                  "万事顺遂"
+                ],
+                "q": "如意纹代表的吉祥含义是？"
+              },
+              "question3": {
+                "opts": [
+                  "爱情美满",
+                  "富贵荣华",
+                  "健康长寿"
+                ],
+                "q": "蝴蝶纹在花酥中寓意什么？"
+              }
+            },
+            "tag": "选择题 x3"
+          },
+          "level2": {
+            "name": "花型配对",
+            "pairs": {
+              "pair1": {
+                "left": "牡丹花型",
+                "right": "富贵荣华"
+              },
+              "pair2": {
+                "left": "寿桃造型",
+                "right": "健康长寿"
+              },
+              "pair3": {
+                "left": "如意花纹",
+                "right": "万事顺遂"
+              }
+            },
+            "tag": "配对连线"
+          },
+          "level3": {
+            "name": "寓意关键词",
+            "questions": {
+              "question1": {
+                "ans": "刻纹",
+                "hint": "两个字",
+                "q": "每一道____都承载着匠人对赠礼之人最诚挚的祝福。"
+              },
+              "question2": {
+                "ans": "三十",
+                "hint": "汉字数字",
+                "q": "花酥目前已开发出桃花、牡丹、菊花等____余种花型。"
+              },
+              "question3": {
+                "ans": "笔",
+                "hint": "一个字",
+                "q": "使用____蘸取红色果蔬汁勾勒花瓣，赋予花酥生命感。"
+              }
+            },
+            "tag": "填空默写"
+          }
+        },
+        "name": "寓意"
+      }
+    },
+    "checkOrder": "确认顺序",
+    "coins": "金币",
+    "congratulations": "闯关成功！",
+    "correctAnswer": "回答正确！",
+    "dragSort": "拖拽排序",
+    "fillBlank": "填空",
+    "fillCorrect": "填写正确！",
+    "heritagePath": "—— 非遗花酥传承之路 ——",
+    "matchPairs": "配对连线",
+    "orderCorrect": "顺序完全正确！",
+    "orderWrong": "顺序有误，再试试看！",
+    "questionNumber": "第 {{current}} 题 / 共 {{total}} 题",
+    "submit": "提交",
+    "title": "非遗研习社",
+    "wrongAnswer": "答错了，正确答案已标出"
+  },
+  "likes": {
+    "author": "作者",
+    "empty": "暂无点赞",
+    "title": "我的点赞"
+  },
+  "login": {
+    "accountNotExist": "该账号不存在，请先注册",
+    "artisanId": "匠人 ID",
+    "confirmPassword": "确认密码",
+    "confirmPasswordPlaceholder": "再次输入密码",
+    "createAccount": "创建账号",
+    "fillInfo": "请填写完整信息",
+    "generateRandom": "随机生成",
+    "idTaken": "该 ID 已被占用，请换一个或直接登录",
+    "inheritance": "非遗传承·一人一号",
+    "login": "登录",
+    "loginNow": "立即登录",
+    "newArtisanArrival": "新匠人登门",
+    "oldArtisanReturn": "老匠人回归",
+    "password": "密码",
+    "passwordMismatch": "两次输入的密码不一致",
+    "passwordPlaceholder": "输入密码",
+    "register": "注册",
+    "registerSuccess": "注册成功！已为您开启传承之路",
+    "userIdPlaceholder": "输入您的 ID",
+    "wrongPassword": "密码错误，请核对后再试"
+  },
+  "messages": {
+    "clearRecord": "清除记录",
+    "noMessages": "尚无鸿雁往来",
+    "reputationIncreased": "名望提升",
+    "shipment": "包裹已发出",
+    "tip": "温馨提示：重要消息请及时查看，以免错过工坊活动",
+    "title": "鸿雁传书",
+    "workLiked": "作品获赞"
+  },
+  "orders": {
+    "demand": "需求：",
+    "goCraft": "去制作",
+    "level2": "Lv.2 略有小成",
+    "makeAgain": "再做一个",
+    "noPurchases": "还未在商城购买过材料呢",
+    "offline": "线下存根",
+    "online": "线上委托",
+    "reputation": "传承名望 (EXP)",
+    "reward": "酬金: 💰 {{reward}}",
+    "searchPlaceholder": "搜索单号或名称...",
+    "status": {
+      "completed": "已完成",
+      "inProgress": "进行中",
+      "pending": "待交付"
+    },
+    "stored": "已入库",
+    "title": "订单与存根",
+    "workshopStub": "工坊直供存根"
+  },
+  "profile": {
+    "inheritor": "非遗传人",
+    "level": "分级",
+    "logout": "← 退出当前账号",
+    "menu": {
+      "backpack": "背包",
+      "collect": "收藏",
+      "decorate": "装扮",
+      "likes": "点赞",
+      "message": "消息",
+      "orders": "订单",
+      "tasks": "任务",
+      "wallet": "钱包"
+    },
+    "returnHome": "← 返回主页",
+    "title": "我的"
+  },
+  "shop": {
+    "activity": "工坊活动",
+    "basic": "基础",
+    "buyNow": "立即抢购",
+    "dailyQuiz": "每日研修",
+    "dailyQuizLimitReached": "今日研修次数已满，明日再来吧。",
+    "dailyQuizReward": "每日花酥研修奖励",
+    "dailyQuizWithCount": "每日研修 (次数:{{count}}/3)",
+    "dailyQuizWithCount_other": "每日研修 (次数:{{count}}/3)",
+    "direct": "工坊直供",
+    "flour": "上等低筋面粉",
+    "giftBox": "花酥礼盒套装",
+    "honey": "桂花蜜原料",
+    "juice": "天然果蔬汁",
+    "lard": "猪油礼盒",
+    "lotusMold": "荷花酥模",
+    "natural": "天然",
+    "ordinaryItem": "普通物品支付",
+    "ordinaryMaterial": "普通材料",
+    "peonyMold": "牡丹花模",
+    "pleaseGoToWorkshop": "请前往胶东线下工坊抢购！",
+    "pleaseSelectBelow": "请在下方货架选购",
+    "purchase": "支付购买",
+    "purchaseDecoration": "购买装饰：{{item}}",
+    "quiz": {
+      "question1": "“胶东花饽饽”主要靠什么工具捏塑造型？",
+      "question1Option1": "剪刀和梳子",
+      "question1Option2": "模床和车床",
+      "question2": "花酥牡丹纹象征什么寓意？",
+      "question2Option1": "满月酒",
+      "question2Option2": "婚礼大典",
+      "question3": "花酥水油皮与油酥的黄金比例是多少？",
+      "question3Option1": "蛋清或糖水",
+      "question3Option2": "清漆",
+      "question4": "线下“锦绣工坊”第一家体验店在哪个城市？",
+      "question4Option1": "威海",
+      "question4Option2": "广州"
+    },
+    "quizBankEmpty": "题库已被你答完啦！",
+    "quizCorrect": "锦囊妙计！回答正确，金币 +50",
+    "quizIncorrect": "差之毫厘！再去线下工坊请教师傅吧。",
+    "redeem": "工坊秘令",
+    "redeemCode": "输入线下秘令",
+    "redeemInvalid": "秘令无效，请前往胶东线下工坊获取。",
+    "redeemPlaceholder": "试一下 WEIHAI_WORKSHOP",
+    "redeemUsed": "🏮 此秘令已在工坊兑换过，无法重复领取哦！",
+    "secretRecipeUnlocked": "📖 成功解锁线下绝学：如意纹捏塑法！已存入行囊。",
+    "special": "特色",
+    "title": "花酥集市",
+    "workshopCertificationReward": "胶东工坊认证奖励",
+    "workshopCertificationSuccess": "✨ 线下威海工坊认证成功！获得 500 金币传承基金！",
+    "workshopDirectSupply": "工坊直供",
+    "workshopEvent": "工坊限时活动",
+    "workshopOrder": "工坊订单凭证"
+  },
+  "story": {
+    "close": "收回画框",
+    "craftsmanship": "匠心",
+    "creationDate": "创作日期: {{date}}",
+    "currentArtisan": "当前匠人: {{user}}",
+    "deleteConfirm": "确定要将这件佳作从您的珍藏馆中移出吗？",
+    "empty": "暂无藏品，快去工坊制作一个吧！",
+    "title": "{{user}} 的珍藏馆"
+  },
+  "tasks": {
+    "claimReward": "领奖励",
+    "claimed": "已领取",
+    "goComplete": "去完成",
+    "goSignIn": "去签到",
+    "progress": "进度:",
+    "rewardDesc": "任务解锁奖励",
+    "rewardSuccess": "领取成功！获得 {{reward}}",
+    "stats": {
+      "currentRole": "当前身份:",
+      "roleArtisan": "匠人",
+      "totalWorks": "累计作品:"
+    },
+    "tasks": [
+      {
+        "desc": "在花酥工坊保存 1 个花酥作品",
+        "rewardName": "新人奖券",
+        "title": "初露锋芒"
+      },
+      {
+        "desc": "今日点击打卡",
+        "rewardName": "金币",
+        "title": "每日签到"
+      },
+      {
+        "desc": "累计制作 5 个花酥作品",
+        "rewardName": "牡丹花模",
+        "title": "熟能生巧"
+      }
+    ],
+    "tip": "温馨提示：每日任务于次日 0 点重置",
+    "title": "匠心任务榜"
+  },
+  "wallet": {
+    "currentBalance": "当前余额",
+    "noTransactions": "暂无交易记录",
+    "tip": "温馨提示：金币可用于商城消费，完成任务可获得更多金币",
+    "title": "我的钱包",
+    "transactionHistory": "交易记录"
+  }
+}

@@ -1,11 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 export default function WalletPage() {
   const navigate = useNavigate();
   const currentId = localStorage.getItem('CURRENT_USER_ID') || '游客';
-  
+  const { t } = useTranslation();
+
   const [gold, setGold] = useState(0);
   const [history, setHistory] = useState<any[]>([]);
 
@@ -46,12 +48,12 @@ export default function WalletPage() {
         {/* 顶部导航 */}
         <div style={{ padding: '20px', background: '#27AE60', color: 'white', display: 'flex', alignItems: 'center', gap: '15px' }}>
           <button onClick={() => navigate('/profile')} style={{ background: 'none', border: 'none', color: 'white', fontSize: '20px', cursor: 'pointer' }}>←</button>
-          <span style={{ fontWeight: 'bold' }}>💰 匠心钱包</span>
+          <span style={{ fontWeight: 'bold' }}>💰 {t('wallet.title')}</span>
         </div>
 
         {/* 余额卡片 */}
         <div style={{ padding: '30px 20px', textAlign: 'center', background: 'white', borderBottom: '2px dashed #E0C9A6' }}>
-          <div style={{ fontSize: '14px', color: '#999', marginBottom: '10px' }}>当前可用金币</div>
+          <div style={{ fontSize: '14px', color: '#999', marginBottom: '10px' }}>{t('wallet.currentBalance')}</div>
           <motion.div 
             initial={{ scale: 0.5 }} 
             animate={{ scale: 1 }} 
@@ -63,7 +65,7 @@ export default function WalletPage() {
 
         {/* 流水明细 */}
         <div style={{ flex: 1, padding: '20px', overflowY: 'auto' }}>
-          <div style={{ fontSize: '13px', fontWeight: 'bold', color: '#8B4513', marginBottom: '15px' }}>📜 收支明细</div>
+          <div style={{ fontSize: '13px', fontWeight: 'bold', color: '#8B4513', marginBottom: '15px' }}>📜 {t('wallet.transactionHistory')}</div>
           
           {history.length > 0 ? history.map((item, index) => (
             <div key={item.id || index} style={{ 
@@ -83,13 +85,13 @@ export default function WalletPage() {
               </div>
             </div>
           )) : (
-            <div style={{ textAlign: 'center', marginTop: '50px', color: '#BBB', fontSize: '12px' }}>暂无收支记录</div>
+            <div style={{ textAlign: 'center', marginTop: '50px', color: '#BBB', fontSize: '12px' }}>{t('wallet.noTransactions')}</div>
           )}
         </div>
 
         {/* 底部贴心提示 */}
         <div style={{ padding: '20px', textAlign: 'center', fontSize: '11px', color: '#999', lineHeight: '1.6' }}>
-          🏮 提示：完成每日非遗答题或线下打卡<br/>可获得更多匠心金币奖励
+          {t('wallet.tip')}
         </div>
 
       </div>

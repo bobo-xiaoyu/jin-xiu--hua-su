@@ -1,0 +1,1384 @@
+{
+  "app": {
+    "community": "Community",
+    "home": "Home",
+    "profile": "Profile",
+    "shop": "Shop",
+    "title": "Jinxiu Flower Cake"
+  },
+  "backpack": {
+    "artisan": "Artisan:",
+    "close": "Close",
+    "couponLabel": "Coupon",
+    "coupons": "Coupons",
+    "creationDate": "Creation date:",
+    "emptyCoupons": "Complete tasks to get coupons",
+    "emptyItems": "No molds yet",
+    "emptyWorks": "Backpack is empty...",
+    "expiryDate": "Expiry date:",
+    "items": "Materials",
+    "title": "My Backpack",
+    "works": "Works Collection"
+  },
+  "collection": {
+    "items": {
+      "gene": [
+        {
+          "name": "Ruyi Pattern",
+          "story": "Symbolizes good luck and auspiciousness, commonly seen on bun bases."
+        },
+        {
+          "name": "Pomegranate Red",
+          "story": "Color of fertility and many blessings, pure natural pigment."
+        }
+      ],
+      "jargon": [
+        {
+          "name": "\"So Handsome\"",
+          "story": "Jiaodong dialect, praising the bun for being vividly shaped."
+        },
+        {
+          "name": "\"Rising\"",
+          "story": "Refers to well-fermented dough, symbolizing prosperity."
+        }
+      ],
+      "voice": [
+        {
+          "name": "Flower Cutting Sound",
+          "story": "Snip snip... the dance of fingertips on petals."
+        },
+        {
+          "name": "Steam Sound",
+          "story": "Whoosh— this batch of buns is about to be ready."
+        }
+      ]
+    },
+    "more": "🏮 Explore more treasures in the workshop",
+    "subtitle": "Collecting artisan moments",
+    "tabs": {
+      "gene": "Patterns",
+      "jargon": "Jargon",
+      "voice": "Sounds"
+    },
+    "title": "Intangible Heritage · Collection"
+  },
+  "common": {
+    "buy": "Buy",
+    "cancel": "Cancel",
+    "carefullyMadeWithDescription": "Carefully crafted {{name}}, {{description}}",
+    "close": "Close",
+    "confirm": "Confirm",
+    "confirmPurchase": "Confirm Purchase",
+    "delete": "Delete",
+    "edit": "Edit",
+    "error": "Error",
+    "insufficientCoins": "Insufficient coins!",
+    "language": "Language",
+    "loading": "Loading...",
+    "makingWithName": "Making {{name}}",
+    "nextStep": "Next Step",
+    "processing": "Processing...",
+    "purchaseSuccess": "Purchase successful!",
+    "save": "Save",
+    "success": "Success",
+    "verify": "Verify",
+    "workshopOrderGenerated": "Workshop order stub generated."
+  },
+  "community": {
+    "commentPlaceholder": "Say something...",
+    "confirmDelete": "Are you sure you want to delete this post?",
+    "emptyWorks": "Works collection is empty...",
+    "goMakeWork": "Go make a flower cake in the workshop and save it!",
+    "guest": "Guest",
+    "justPosted": "Just Posted",
+    "likeChallengeRules": "Like Challenge Rules",
+    "newWorkPost": "My new flower cake work 【{{name}}】 is ready, what do you think?",
+    "popularEvent": "Hot: Like Competition in Progress",
+    "rule1": "Publish your saved works from [Workshop] to the community.",
+    "rule2": "Each ❤️ received adds 10 reputation points.",
+    "rule3": "The most liked post this week wins [Offline Workshop Physical Work Delivery]!",
+    "selectFromWorks": "Select from Works Collection",
+    "send": "Send",
+    "shareMyWork": "Share My Work",
+    "title": "Artisan Community",
+    "understood": "Understood",
+    "viewRules": "View Rules & Win Offline Experience Tickets"
+  },
+  "craft": {
+    "bakeInteraction": {
+      "alertAlmostDone": "Baking almost done! Pastry has turned dark brown, please take out carefully.",
+      "alertColoring": "Baking... Pastry starts to color, turning light yellow.",
+      "alertEarlyStage": "Early baking stage, pastry is slowly heating.",
+      "alertHalfway": "Baking... Pastry has turned golden yellow, fragrant!",
+      "alertNotStarted": "Please start baking first!",
+      "alertPreheating": "Oven preheating... Current temperature: {{currentTemp}}°C / Target temperature: {{temperature}}°C",
+      "checkBakingStatusButton": "Check Baking Status",
+      "description": "Temperature: {{temperature}}°C, Time: {{time}} minutes. Preheat oven first, then start baking.",
+      "descriptionLanhua": "Temperature: {{temperature}}°C, Time: {{time}} minutes. Preheat oven first, then start baking. During baking, layers naturally expand, forming the unique texture of orchid pastry.",
+      "startBakingButton": "Start Baking",
+      "statusBaking": "Baking in progress... Please check baking status timely",
+      "statusComplete": "Baking complete!",
+      "statusNotStarted": "Click \"Start Baking\" button to start baking process",
+      "statusPreheating": "Oven preheating... Please wait for temperature to reach target",
+      "title": "Bake Pastry",
+      "titleLanhua": "Baking · Exclusive for Orchid Pastry"
+    },
+    "chrysanthemumCut": {
+      "completionMessage1": "evenly cut and finished",
+      "completionMessage2": "Ready for the next step:",
+      "completionTitle": "Cutting Complete!",
+      "continueButton": "Continue to Next Step",
+      "description": "Use scissors to cut 12 evenly spaced horse tooth openings around the edge of the cake, depth about 2/3 of the cake radius, don't cut through the bottom.",
+      "finishButton": "🎉 Cutting complete, proceed to next step",
+      "guideHint": "Click any red dot to cut",
+      "guideText": "Click the red markers to start cutting",
+      "instruction1": "Chrysanthemum cake needs 12 evenly spaced horse tooth openings",
+      "instruction2": "Each cut depth should be about 2/3 of the cake radius",
+      "instruction3": "Scissors should be sharp, cuts should be neat",
+      "instruction4": "When cutting, don't cut through the bottom, keep the cake intact",
+      "instructionsTitle": "Instructions",
+      "manualHint": "If animation doesn't play automatically, please click this button",
+      "nextStepName": "Twist Shaping",
+      "percentageComplete": "Complete",
+      "progress": "Cut: {{count}}/12 horse tooth openings",
+      "progress_one": "__STRING_NOT_TRANSLATED__",
+      "progress_other": "__STRING_NOT_TRANSLATED__",
+      "title": "Cut Horse Tooth Openings · Chrysanthemum Cake Forming",
+      "twelveCuts": "12 horse tooth openings"
+    },
+    "chrysanthemumTwist": {
+      "autoCompleteButton": "Complete All Twists",
+      "autoCompleteHint": "Click this button to automatically complete twisting all 12 petals",
+      "completeTwistButton": "Complete Twist",
+      "completionMessage": "12 petals perfectly twisted into shape<br/>Ready for the final step: egg wash and baking",
+      "completionTitle": "Chrysanthemum Shaping Complete!",
+      "description": "Twist each horse tooth opening 90 degrees upward to form chrysanthemum petal shape. Click and drag petals to twist.",
+      "instruction1": "Click petal to start twist operation",
+      "instruction2": "Use \"+\" and \"-\" buttons to adjust twist angle, or drag petal directly",
+      "instruction3": "Each petal needs to be twisted about 90 degrees",
+      "instruction4": "Petals turn golden after twisting",
+      "instruction5": "After all petals are twisted, chrysanthemum shape is complete",
+      "instruction6": "Use \"Complete All Twists\" button to quickly finish all 12 petals",
+      "instructionsTitle": "Instructions",
+      "nextStepButton": "Proceed to Next Step Immediately",
+      "progress": "Twisted: {{count}}/12 petals",
+      "progress_one": "__STRING_NOT_TRANSLATED__",
+      "progress_other": "__STRING_NOT_TRANSLATED__",
+      "skipToNextButton": "Skip to Next Step",
+      "title": "Twist Shaping · Chrysanthemum Cake Forming",
+      "twistAngle": "Twist Angle"
+    },
+    "completion": {
+      "message": "You successfully crafted {{name}}<br/>Earned coins: {{amount}} 💰",
+      "title": "Crafting complete!"
+    },
+    "cutDough": {
+      "accuracy": "Accuracy: {{accuracy}}%",
+      "averageAccuracy": "Average accuracy:",
+      "challengeComplete": "Challenge mode complete!",
+      "challengeLives": "Lives",
+      "challengeScore": "Score",
+      "challengeStreak": "Streak",
+      "challengeTime": "Time",
+      "cutComplete": "Cutting complete, shaping precise!",
+      "cuts2": "2 cuts",
+      "cuts3": "3 cuts",
+      "cuts3SixPetals": "3 cuts six petals",
+      "cuts4": "4 cuts",
+      "cuts5": "5 cuts",
+      "cuts6": "6 cuts",
+      "cuts8": "8 cuts",
+      "descriptionCross": "Cut cross shape (2 cuts)",
+      "descriptionDefault": "Cut shape",
+      "descriptionDiamond": "Cut diamond shape (4 cuts)",
+      "descriptionFlower": "Cut flower petal shape (8 cuts)",
+      "descriptionFree": "Free cut straight lines (click anywhere)",
+      "descriptionHexagon": "Cut hexagon shape (6 cuts)",
+      "descriptionSpiral": "Cut spiral shape (5 cuts)",
+      "descriptionStar": "Cut star shape (5 cuts)",
+      "descriptionTriangle": "Cut triangle shape (3 cuts)",
+      "directionBottomLeft": "Bottom left",
+      "directionBottomRight": "Bottom right",
+      "directionCenter": "Center",
+      "directionCenterPoint": "Center point",
+      "directionDown": "Down",
+      "directionInnerBottom": "Inner bottom",
+      "directionLeft": "Left",
+      "directionMiddleInner": "Middle inner",
+      "directionMiddleTop": "Middle top",
+      "directionOuter": "Outer",
+      "directionRight": "Right",
+      "directionTopLeft": "Top left",
+      "directionTopRight": "Top right",
+      "directionUp": "Up",
+      "directions": [
+        "Right",
+        "Bottom right",
+        "Bottom",
+        "Bottom left",
+        "Left",
+        "Top left",
+        "Top",
+        "Top right"
+      ],
+      "fairlyAccurate": "Fairly accurate.",
+      "finalScore": "Final score:",
+      "freeDescription": "Free cut straight lines ({{actualTargetCuts}} cuts). Click anywhere to select starting point, move mouse to preview cut line, then click another position to complete cut.",
+      "instructionFreeNoStart": "Click anywhere to select starting point",
+      "instructionFreeStart": "Starting point selected, please click another position to complete cut",
+      "instructionPatternNoStart": "Click edge point to select starting point, blue dashed line is preview",
+      "instructionPatternStart": "Starting point selected, please click another edge point to complete cut",
+      "lanhuaCompletion": "Cutting complete! Orchid cake petal shape formed, ready for baking",
+      "lanhuaGuideDiagonal": "Diagonal cut",
+      "lanhuaGuideDiagonalDesc": "Diagonal cut, forming four corner petals",
+      "lanhuaGuideHorizontal": "Horizontal cut",
+      "lanhuaGuideHorizontalDesc": "Horizontal cut, forming upper and lower petals",
+      "lanhuaGuideVertical": "Vertical cut",
+      "lanhuaGuideVerticalDesc": "Vertical cut, forming left and right petals",
+      "livesUp": "No lives left!",
+      "maxStreak": "Max streak:",
+      "needsPractice": "Needs more practice.",
+      "nextStep": "Next Step",
+      "patternCross": "Cross shape",
+      "patternDescription": "{{patternDescription}}. Click points on the edge to select starting point, move mouse to preview cut line, then click another point to complete cut. Need to cut {{actualTargetCuts}} times.",
+      "patternDiamond": "Diamond shape",
+      "patternFlower": "Flower petal shape",
+      "patternFree": "Free mode",
+      "patternHexagon": "Hexagon shape",
+      "patternLanhua": "Orchid shape",
+      "patternSpiral": "Spiral shape",
+      "patternStar": "Star shape",
+      "patternTriangle": "Triangle shape",
+      "proceeding": "Processing...",
+      "progress": "Cutting progress: {{current}}/{{total}} cuts",
+      "selectPattern": "Select cutting pattern:",
+      "success": "Successfully completed cutting!",
+      "timeUp": "Time's up!",
+      "title": "Cutting and Shaping",
+      "veryAccurate": "Very accurate!"
+    },
+    "decorateInteraction": {
+      "completionMessage": "✓ Decoration completed, pastry looks more beautiful!",
+      "currentSelection": "Current selection: {{material}}",
+      "description": "Select decoration materials, click on the pastry surface to decorate. Need to decorate at least {{targetDecorations}} points.",
+      "material": {
+        "flower": "Petal",
+        "greenbean": "Green Bean",
+        "redbean": "Red Bean",
+        "sesame": "Sesame"
+      },
+      "nextStepButton": "Next Step →",
+      "progressLabel": "Decoration progress: {{current}}/{{target}}",
+      "title": "Decoration"
+    },
+    "dualRecipeInteraction": {
+      "adjustWeight": "Adjust {{name}} grams",
+      "completionHint": "Oil dough and oil flour completed! Click to continue next step",
+      "completionMessage": "Oil dough and oil flour have been completed<br/>Click to continue next step",
+      "completionTitle": "Making complete!",
+      "confirmAdd": "Confirm Add",
+      "current": "Current",
+      "description": "Please make oil dough and oil flour separately. Click material icons to adjust grams, each material weight needs to be within ±10g of target value.",
+      "dragHint": "Drag the slider to adjust grams, target weight allows ±10g error",
+      "material": {
+        "flour": "Flour",
+        "oil": "Oil",
+        "water": "Water"
+      },
+      "needAdjustment": "Need adjustment {{diff}}g",
+      "preciseSet": "Precise Set",
+      "proceedNextStep": "Next Step",
+      "recipe": {
+        "oilDough": {
+          "description": "150g flour + 75g oil",
+          "name": "Oil Dough"
+        },
+        "oilFlour": {
+          "description": "250g flour + 50g oil + 75g water",
+          "name": "Oil Flour"
+        }
+      },
+      "recipeFailure": "Making failed, try adjusting again!",
+      "recipeSuccess": "Making successful!",
+      "retry": "Retry",
+      "target": "Target",
+      "tip1": "• Click material icon to enter measurement interface, drag slider to adjust grams",
+      "tip2": "• Each material weight needs to be within ±10g of target value",
+      "tip3": "• First complete oil dough making, then complete oil flour making",
+      "tip4": "• If making fails, click \"Retry\" button to re-measure",
+      "tip5": "• After both recipes succeed, automatically proceed to next step",
+      "tipsTitle": "Making key points:",
+      "title": "Make Oil Dough and Oil Flour",
+      "weightAccurate": "Weight accurate!"
+    },
+    "eggWashBake": {
+      "button": {
+        "finishMaking": "Finish Making",
+        "startBaking": "Start Baking"
+      },
+      "completion": {
+        "check1": "Egg wash evenly applied",
+        "check2": "Baking temperature accurate",
+        "check3": "Coloring perfect",
+        "description": "12 petals golden and crispy, distinct layers, fragrant!",
+        "finalMessage": "Chrysanthemum cake is ready to taste!",
+        "title": "Chrysanthemum Cake Complete!"
+      },
+      "instructions": {
+        "baking": "Chrysanthemum cake is baking... Watch color change from light yellow to golden to dark brown.",
+        "eggWash": "Click and drag the brush to evenly apply egg wash on the chrysanthemum cake surface. Cover each petal to achieve golden color after baking.",
+        "preheat": "Egg wash done! Oven is preheating to 175°C. Click button to start baking.",
+        "step1": "<strong>Egg Wash:</strong> Click and drag brush on chrysanthemum surface, cover each petal",
+        "step2": "<strong>Preheat Oven:</strong> After egg wash, preheat oven to 175°C",
+        "step3": "<strong>Baking:</strong> Observe color change, complete baking after 25 minutes",
+        "step4": "<strong>Complete:</strong> Chrysanthemum cake turns golden, petals crispy, making complete",
+        "title": "Instructions"
+      },
+      "label": {
+        "currentTemperature": "Current Temperature",
+        "eggWashCoverage": "Egg Wash Coverage",
+        "targetTemperature": "Target",
+        "temperature": "Temperature",
+        "time": "Time"
+      },
+      "step1": {
+        "label": "1. Egg Wash"
+      },
+      "step2": {
+        "label": "2. Preheat"
+      },
+      "step3": {
+        "label": "3. Bake"
+      },
+      "title": {
+        "baking": "Baking...",
+        "complete": "Baking Complete!",
+        "eggWash": "Egg Wash · Chrysanthemum Cake",
+        "preheat": "Preheat Oven"
+      }
+    },
+    "fillInteraction": {
+      "currentStepLabel": "Current step:",
+      "description": "First click the red filling to take it, then click the yellow dough to wrap it. Need to complete {{count}} filling operations.",
+      "descriptionLanhua": "First click the light red filling to take it, then click the beige dough to wrap it. Need to complete {{count}} filling operations. After filling, proceed with orchid shaping, pinching 6 petals to form an elegant orchid posture.",
+      "descriptionLanhua_one": "__STRING_NOT_TRANSLATED__",
+      "descriptionLanhua_other": "__STRING_NOT_TRANSLATED__",
+      "description_one": "__STRING_NOT_TRANSLATED__",
+      "description_other": "__STRING_NOT_TRANSLATED__",
+      "filledCount": "Wrapped: {{filled}}/{{target}}",
+      "lanhuaElegant": "Outer petals stretch, inner petals restrained, orchid posture elegant! Click the button below to proceed to next step",
+      "lanhuaPerfect": "Orchid shaping perfect!",
+      "lanhuaScore": "Orchid shaping aesthetic score:",
+      "lanhuaShapeProgress": "Orchid shaping: {{step}}/6 petals pinched",
+      "lanhuaTip1": "First click the light red filling ball to take filling, then click the beige dough to wrap",
+      "lanhuaTip2": "Repeat 5 times to complete filling operation, pay attention to precise filling amount",
+      "lanhuaTip3": "After completion, click the green button for orchid shaping, pinching 6 petals",
+      "lanhuaTip4": "Pinching should be gentle, keep pastry layers intact, outer petals stretch, inner petals restrained",
+      "lanhuaTip5": "After orchid shaping completed, click 'Next Step' button to proceed to next step",
+      "nextStepButton": "Next Step",
+      "nextStepGeneric": "Click the button below to proceed to next step",
+      "placeFillingHint": "Click to wrap filling",
+      "progressLabel": "Filling progress:",
+      "shapeBeautiful": "Shaping beautiful!",
+      "shapeHint": "Click to shape",
+      "stepPlace": "Place filling",
+      "stepShape": "Shape",
+      "stepTake": "Take filling",
+      "successMessage": "✓ Filling completed!",
+      "takeFillingHint": "Click to take filling",
+      "tip1": "First click the red filling ball to take filling, then click the yellow dough to wrap",
+      "tip2": "Repeat 5 times to complete filling operation",
+      "tip3": "After completion, click the green button for shaping",
+      "tip4": "After filling completed, need to click 'Next Step' button to proceed to next step",
+      "tipsTitle": "Filling tips:",
+      "title": "Filling and Shaping",
+      "titleLanhua": "Filling and Shaping · Orchid Cake Exclusive"
+    },
+    "foldInteraction": {
+      "autoProceed": "Automatically proceeding to next step...",
+      "completionMessage": "All petals folded!",
+      "description": "Click each petal to fold, creating a 3D orchid shape. Need to fold {{targetFolds}} petals.",
+      "instruction": "Click unfolded petals to fold",
+      "progress": "Folding progress: {{foldedPetals}}/{{targetFolds}} petals",
+      "successMessage": "✓ Petal folding complete! Orchid shape is 3D and beautiful!",
+      "tip1": "Click petals to fold them upward 90 degrees",
+      "tip2": "Fold all 6 petals in any order",
+      "tip3": "Folded petals form a 3D shape, like an orchid blooming",
+      "tip4": "Will automatically proceed after folding complete",
+      "tipsTitle": "Folding tips:",
+      "title": "Fold Petals"
+    },
+    "fryConfirm": {
+      "checkAgain": "Check again",
+      "confirmFry": "Confirm frying",
+      "message": "Flower cake shaping is complete, oil temperature preheated to {{temperature}}<br/>Please confirm the oil pot is safe, have a slotted spoon and draining rack ready.<br/><strong>Frying process is irreversible, please check carefully!</strong>",
+      "temperature": "Oil temperature",
+      "time": "Time",
+      "title": "Ready to start frying"
+    },
+    "fryInteraction": {
+      "alertNotStarted": "Please start frying first!",
+      "checkOilTempButton": "Check Oil Temperature",
+      "completionMessage": "✓ Frying complete! Pastry is golden yellow, crispy and delicious!",
+      "description": "Oil temperature: {{temperature}}°C, Time: {{time}} minutes. Preheat oil pot to target temperature first, then start frying. Observe pastry color changes.",
+      "nextStepButton": "Next Step →",
+      "startFryingButton": "Start Frying",
+      "statusComplete": "Frying complete!",
+      "statusFrying": "Frying in progress... Please check frying status timely",
+      "statusNotStarted": "Click \"Start Frying\" button to start frying process",
+      "statusPreheating": "Oil temperature preheating... Please wait for oil temperature to reach target",
+      "title": "Fry Pastry"
+    },
+    "header": {
+      "subtitle": "Inheriting intangible cultural heritage skills · Savoring cultural charm",
+      "title": "Flower Cake Workshop"
+    },
+    "interactive": {
+      "kneadDough": {
+        "completionMessage": "✓ Dough kneading completed, smooth and elastic!",
+        "doughStatus": {
+          "elastic": "Elastic",
+          "label": "Dough status: ",
+          "smooth": "Smooth",
+          "soft": "Soft",
+          "stiff": "Stiff"
+        },
+        "encouragement": {
+          "almost": "💪 Almost there! Keep going!",
+          "good": "👍 Good! The dough is becoming elastic!",
+          "keepGoing": "👏 Keep going! Continue kneading!",
+          "perfect": "🎉 Perfect! The dough is now very smooth!",
+          "start": "✨ Click the dough to start kneading!"
+        },
+        "instruction": "Click the dough to knead, need to knead {{targetKneadCount}} times",
+        "progress": "Kneading progress: {{kneadCount}}/{{targetKneadCount}} times",
+        "title": "Knead Dough"
+      },
+      "fermentInteraction": {
+        "title": "Dough Fermentation",
+        "description": "Maintain suitable temperature ({{targetTemperature}}°C), regularly check dough elasticity. Complete {{targetPokes}} checks and wait {{targetFermentTime}} seconds.",
+        "clickHint": "Click dough to increase check count",
+        "checkCountLabel": "Checks: {{pokes}}/{{targetPokes}} (click dough, not the \"Check Status\" button)",
+        "temperatureLabel": "Fermentation Temperature",
+        "targetLabel": "Target: {{targetTemperature}}°C",
+        "adjustTempHint": "Click buttons to adjust temperature",
+        "temperatureScoreLabel": "Temperature Control Score",
+        "pokeScoreLabel": "Dough Check Score",
+        "overallScoreLabel": "Overall Score",
+        "pokeFeedback": "Click dough to check fermentation status",
+        "temperatureFeedback": {
+          "high": "Temperature too high, yeast activity will decrease",
+          "low": "Temperature too low, fermentation speed will slow",
+          "good": "Temperature suitable, keep going!"
+        },
+        "fermentTimeLabel": "Fermentation Time",
+        "temperatureStatusLabel": "Temperature Status",
+        "status": {
+          "perfect": "Perfect",
+          "good": "Good",
+          "fair": "Fair",
+          "poor": "Poor"
+        },
+        "temperatureSuggestion": {
+          "good": "Temperature suitable, fermentation effect optimal!",
+          "adjust": "Please adjust temperature to around {{targetTemperature}}°C"
+        },
+        "buttonCheckStatus": "Check Status",
+        "buttonNextStep": "Next Step",
+        "statusSuitable": "Suitable",
+        "statusUnsuitable": "Unsuitable",
+        "checkCountSimple": "Checks: {{pokes}}/{{targetPokes}}",
+        "hintText": "Click the dough image (not this button) to increase check count. Need to poke {{targetPokes}} times and fermentation progress ≥80% to complete early.",
+        "progressLabel": "Fermentation progress: {{progress}}%",
+        "currentTempLabel": "Current temperature: {{temperature}}°C ({{status}})",
+        "doughSizeLabel": "Dough size: {{growth}}% growth",
+        "scoreFeedback": {
+          "streak": "🔥 Streak x{{streak}}!",
+          "keepTemp": "Keep close to target temperature",
+          "excellent": "⭐ Excellent!",
+          "good": "👍 Good",
+          "keepGoing": "💪 Keep going"
+        }
+      }
+    },
+    "layerFold": {
+      "autoProceed": "Automatically proceeding to next step...",
+      "bullet1": "• Flatten after each fold to make layers more even",
+      "bullet2": "• 3 folds create thousand-layer pastry, more layers make crispier results",
+      "bullet3": "• After folding, pastry layers are distinct, preparing for subsequent cutting and shaping",
+      "buttonCompleted": "Folding completed",
+      "buttonInitial": "Fold layers (1/3)",
+      "buttonProgress": "Fold layers ({{current}}/{{total}})",
+      "completed": "Layers completed!",
+      "completionMessage": "✅ Layers completed, pastry layers distinct!",
+      "description": "Using traditional 'three-fold pastry' technique: flatten after each fold, 3 folds create thousand-layer pastry, more layers make crispier results.",
+      "foldingInProgress": "Folding...",
+      "foldsRemaining": "{{count}} folds remaining",
+      "foldsRemaining_one": "__STRING_NOT_TRANSLATED__",
+      "foldsRemaining_other": "__STRING_NOT_TRANSLATED__",
+      "manualProceed": "Next step",
+      "progressLabel": "Layer progress: {{count}}",
+      "progressLabel_one": "__STRING_NOT_TRANSLATED__",
+      "progressLabel_other": "__STRING_NOT_TRANSLATED__",
+      "statusDescription": "Dough is filled, now start folding to form layers.",
+      "statusTitle": "Filling completed! Ready to start folding layers.",
+      "title": "Layer Folding · Exclusive for Orchid Pastry",
+      "traditionalTitle": "Orchid Pastry Traditional 'Three-Fold Pastry' Technique:"
+    },
+    "orchidDecorate": {
+      "description": "First sprinkle white sugar on the plate, then add red silk as decoration. Click the materials below to decorate.",
+      "instruction1": "Click the white sugar icon to sprinkle white sugar (requires 5 times)",
+      "instruction2": "Click the red silk icon to sprinkle red silk (requires 3 times)",
+      "instruction3": "Decoration should be evenly distributed around the orchid cake",
+      "instruction4": "Red silk embellishment should be sparse and elegant",
+      "instructionsTitle": "Instructions",
+      "nextStepButton": "Next Step",
+      "redThreadLabel": "Red Silk",
+      "successMessage": "Orchid cake decoration completed<br/>White sugar and red silk embellishment finished",
+      "successTitle": "Decoration Complete!",
+      "sugarLabel": "White Sugar",
+      "title": "Decoration · Orchid Cake Embellishment"
+    },
+    "orchidShapeInteraction": {
+      "applyGlue": "Apply Egg Wash",
+      "clickToConnect": "Click {{color}} corner to connect",
+      "colorGreen": "green",
+      "colorRed": "red",
+      "completeButton": "Complete Shaping",
+      "connected": "Connected",
+      "connectedStatus": "✓ Connected",
+      "connectionProgress": "Connection progress: {{count}}/4 corners",
+      "connectionProgress_one": "__STRING_NOT_TRANSLATED__",
+      "connectionProgress_other": "__STRING_NOT_TRANSLATED__",
+      "cornerBottomLeft": "Bottom Left (Left Front)",
+      "cornerBottomRight": "Bottom Right (Stem)",
+      "cornerTopLeft": "Top Left (Stem)",
+      "cornerTopRight": "Top Right (Right Front)",
+      "descriptionComplete": "Orchid shaping complete!",
+      "descriptionConnect": "Continue connecting remaining corners",
+      "descriptionGlue": "Connect four corners in order: first connect front corners (red), then stem corners (green)",
+      "descriptionPinch": "Click the \"Pinch\" button in the center to pinch the four connected corners together, forming orchid shape",
+      "descriptionPrepare": "Click the \"Apply Egg Wash\" button to prepare for connection",
+      "glueApplied": "Egg Wash Applied",
+      "keyPoint1": "Use egg wash as adhesive, apply to areas that need connecting",
+      "keyPoint2": "First connect the two front corners (red), forming the front part of petals",
+      "keyPoint3": "Then connect the two stem corners (green), forming the stem",
+      "keyPoint4": "Finally pinch the four connected corners together, forming the complete orchid shape",
+      "keyPoint5": "Pinch firmly to ensure it won't fall apart during frying",
+      "keyPointsTitle": "🌸 Orchid Cake Shaping Key Points",
+      "pairFrontCorners": "Front Corners",
+      "pairStemCorners": "Stem Corners",
+      "pinchButton": "Pinch",
+      "pinchInstructions": "Click the \"Pinch\" button in the center to pinch the four connected corners together, forming orchid shape.<br/>Need to pinch 3 times to ensure shape is secure.",
+      "pinchProgress": "Pinched: {{count}}/3 times",
+      "pinchProgressTitle": "Pinch progress: {{count}}/3 times",
+      "pinchProgressTitle_one": "__STRING_NOT_TRANSLATED__",
+      "pinchProgressTitle_other": "__STRING_NOT_TRANSLATED__",
+      "pinchProgress_one": "__STRING_NOT_TRANSLATED__",
+      "pinchProgress_other": "__STRING_NOT_TRANSLATED__",
+      "stageComplete": "Shaping Complete",
+      "stageConnect": "Continue Connecting",
+      "stageGlue": "Connect Corners",
+      "stagePinch": "Pinch Shaping",
+      "stagePrepare": "Prepare Egg Wash",
+      "step1": "First click the two red corners (front corners) to connect them",
+      "step2": "Then click the two green corners (stem corners) to connect them",
+      "stepsTitle": "Follow these steps:"
+    },
+    "process": {
+      "back": "Back",
+      "difficulty": {
+        "easy": "Easy difficulty",
+        "hard": "Hard difficulty",
+        "medium": "Medium difficulty"
+      },
+      "heating": {
+        "bake": "Baking",
+        "fry": "Frying",
+        "method": "Method",
+        "note": "Please ensure temperature and time are accurate, this is key to successful flower cake making!",
+        "temperature": "Temperature",
+        "time": "Time",
+        "title": "Heating reminder:"
+      },
+      "ingredients": "ingredients",
+      "materials": {
+        "title": "Materials to prepare:"
+      },
+      "of": "/",
+      "step": "Step",
+      "tools": {
+        "title": "Tools to prepare:"
+      }
+    },
+    "rollDough": {
+      "completionMessageGood": "✓ Rolling complete! Dough thickness even {{thickness}}%",
+      "completionMessagePerfect": "✓ Rolling perfect! Dough thickness even {{thickness}}%, excellent elasticity",
+      "descriptionLanhua": "First click the rolling pin to roll dough {{targetTotalRolls}} times, then click the fold button to fold 3 times, forming pastry layers.",
+      "descriptionNormal": "Click the rolling pin to roll dough in different directions, making the dough thinner and even. Need to roll {{targetTotalRolls}} times. Quick consecutive rolling triggers combo effect!",
+      "doughSize": "Dough size",
+      "doughStatus": "Dough status",
+      "doughThickness": "Dough thickness",
+      "foldButton": "Fold pastry layers ({{foldCount}}/3)",
+      "foldComplete": "✅ Pastry layer folding complete! Layers distinct, ready to proceed",
+      "foldHint": "Each fold increases pastry layers, automatically proceeds after 3 folds",
+      "foldPrompt": "✨ Orchid cake needs 3 folds to form pastry layers! Current folds: {{foldCount}}/3 times",
+      "foldingInProgress": "Folding...",
+      "nextStep": "Next Step",
+      "progress": "Rolling progress: {{totalRolls}}/{{targetTotalRolls}} times",
+      "streakActive": "Combo x{{streak}}",
+      "streakBasic": "✨ Combo!",
+      "streakNormal": "Keep rhythm",
+      "streakStrong": "⚡ Strong combo!",
+      "streakSuper": "🔥 Super combo!",
+      "textureElastic": "Elastic",
+      "textureRough": "Rough",
+      "textureSmooth": "Smooth",
+      "tip1": "• <span style=\"font-weight: bold\">Alternate rolling</span> horizontal and vertical directions to make the dough sheet even",
+      "tip2": "• <span style=\"font-weight: bold\">Quick consecutive rolling</span> triggers combo effects, improves efficiency",
+      "tip3": "• Observe dough state changes: rough → smooth → elastic",
+      "tip4": "• Rolling pin glows during combos, providing extra visual effects",
+      "tipsTitle": "🎯 Rolling tips:",
+      "titleLanhua": "Layering · Orchid Cake Exclusive",
+      "titleNormal": "Roll Dough · Physics Simulation",
+      "transitioning": "Processing...",
+      "waitingForFold": "Waiting for folding to complete..."
+    },
+    "selection": {
+      "difficulty": {
+        "easy": "Easy",
+        "hard": "Hard",
+        "medium": "Medium"
+      },
+      "instructions": {
+        "description": "Select a flower cake to start crafting. Each type has unique production techniques and cultural meanings. Follow the step-by-step instructions to experience the charm of traditional intangible cultural heritage skills.",
+        "title": "Instructions"
+      },
+      "title": "Select Flower Cake Type"
+    },
+    "stepLoadError": {
+      "backButton": "Back to Selection",
+      "description": "Current step data does not exist, please return and restart crafting.",
+      "title": "Step Data Load Failed"
+    }
+  },
+  "decorate": {
+    "gender": {
+      "boy": "Boy",
+      "girl": "Girl"
+    },
+    "lockedAlert": "🏮 Not unlocked yet!\nUnlock condition: {{condition}}",
+    "tab": {
+      "real": "Real",
+      "role": "Role",
+      "scene": "Scene"
+    }
+  },
+  "flowerCakeSteps": {
+    "hehua": {
+      "1": {
+        "description": "Make plain water-oil skin (flour:water:lard=10:4:2) and pink water-oil skin (add a little red yeast rice or strawberry powder). Oil crust uses flour and lard 1:0.5 ratio. Water-oil skin rest 20 minutes until smooth and elastic",
+        "tips": [
+          "Use very little pigment for pink dough",
+          "Two-color dough should have same softness",
+          "Rest time should be sufficient for elasticity"
+        ],
+        "title": "Make two-color dough"
+      },
+      "2": {
+        "description": "Perform layering process for both doughs",
+        "tips": [
+          "Keep layers clear"
+        ],
+        "title": "Layering"
+      },
+      "3": {
+        "description": "Wrap pink small dough into plain large dough, then wrap 20g red bean paste filling, seal downwards. Ensure pink layer is in center, forming 'white with pink' lotus bud effect",
+        "tips": [
+          "Pink dough should be completely wrapped in plain dough",
+          "Seal tightly to prevent filling leakage during frying",
+          "Shape should be round and full"
+        ],
+        "title": "Wrap shaping"
+      },
+      "4": {
+        "description": "Cut cross or star incision on top, depth to filling",
+        "tips": [
+          "Cuts should be neat",
+          "Depth should be consistent"
+        ],
+        "title": "Cut petals"
+      },
+      "5": {
+        "description": "When oil temperature reaches 160°C, put flower cakes in, maintain medium-low heat. Pastry layers expand when heated, petals gradually bloom, fry about 3-4 minutes until light golden, resembling lotus blooming",
+        "tips": [
+          "Oil temperature is key, too high will burn, too low won't bloom",
+          "Gently stir with chopsticks for even heating",
+          "Watch blooming process, remove when fully bloomed"
+        ],
+        "title": "Fry to bloom"
+      }
+    },
+    "juhua": {
+      "1": {
+        "description": "Make water-oil skin and oil crust separately, water-oil skin needs to rest for 20 minutes",
+        "tips": [
+          "Water-oil skin should rest sufficiently"
+        ],
+        "title": "Make water-oil skin and oil crust"
+      },
+      "2": {
+        "description": "Roll out rested water-oil skin, wrap in jujube paste filling, seal and flatten into round cake",
+        "tips": [
+          "Filling should be centered",
+          "Seal tightly",
+          "Cake should be evenly thick"
+        ],
+        "title": "Wrap filling"
+      },
+      "3": {
+        "description": "Use scissors to cut 12 evenly spaced horse tooth openings around the edge, depth about 2/3 of cake radius, don't cut through bottom",
+        "tips": [
+          "Scissors should be sharp",
+          "12 cuts should be evenly distributed",
+          "Depth should be consistent"
+        ],
+        "title": "Cut horse tooth openings"
+      },
+      "4": {
+        "description": "Twist each horse tooth opening 90 degrees upward to form chrysanthemum petal shape",
+        "tips": [
+          "Twist angle should be consistent",
+          "Handle gently to avoid tearing",
+          "Petals should spread naturally"
+        ],
+        "title": "Twist shaping"
+      },
+      "5": {
+        "description": "Evenly brush egg yolk on petal surface, place in preheated oven, bake at 175°C for 25 minutes until golden",
+        "tips": [
+          "Egg wash should be thin and even",
+          "Rotate baking tray during baking for even coloring",
+          "Watch color change"
+        ],
+        "title": "Brush egg wash and bake"
+      }
+    },
+    "lanhua": {
+      "1": {
+        "description": "First, mix 150g flour with 75g lard to make oil crust, then mix 250g flour with 50g lard and 75g water to make oil dough. Let rest.",
+        "tips": [
+          "Mix oil crust evenly",
+          "Let oil dough rest properly"
+        ],
+        "title": "Make oil dough"
+      },
+      "2": {
+        "description": "Press oil dough into a round cake, wrap oil crust inside, flatten and roll into rectangular cake, fold into 3 layers and roll again, repeat, then fold into 2 layers and roll to about 0.7cm thickness.",
+        "tips": [
+          "Roll evenly",
+          "Keep layers distinct"
+        ],
+        "title": "Roll dough"
+      },
+      "3": {
+        "description": "Cut into 5cm squares, cut each of the three right angles inward (45-degree angle), and cut one side of the remaining corner to make orchid stem.",
+        "tips": [
+          "Cutting depth should be consistent",
+          "Angle should be accurate"
+        ],
+        "title": "Cutting"
+      },
+      "4": {
+        "description": "Use egg wash to stick: connect the left and right front corners, then connect the stem corners, then pinch the four connected corners together to form orchid shape.",
+        "tips": [
+          "Apply egg wash appropriately",
+          "Pinch firmly"
+        ],
+        "title": "Shaping"
+      },
+      "5": {
+        "description": "Add pure peanut oil to a wok, heat to 40% hot, put orchid cakes in, fry until light yellow and cooked, then remove.",
+        "tips": [
+          "Control oil temperature at 40% hot",
+          "Fry until light yellow"
+        ],
+        "title": "Frying"
+      },
+      "6": {
+        "description": "Arrange on plate, sprinkle sugar first, then add some red shreds.",
+        "tips": [
+          "Sprinkle sugar evenly",
+          "Red shreds for decoration should be beautiful"
+        ],
+        "title": "Decoration"
+      }
+    },
+    "mudan": {
+      "1": {
+        "description": "Make water-oil skin and oil crust, water-oil skin needs to rest 20 minutes",
+        "tips": [
+          "Dough should be moderately soft",
+          "Rest sufficiently"
+        ],
+        "title": "Make dough"
+      },
+      "2": {
+        "description": "Wrap oil crust and roll out, fold",
+        "tips": [
+          "Layers should be thin and even"
+        ],
+        "title": "Layering"
+      },
+      "3": {
+        "description": "Wrap osmanthus filling, shape into peony bud shape",
+        "tips": [
+          "Shape should be round and full"
+        ],
+        "title": "Wrap filling shaping"
+      },
+      "4": {
+        "description": "Use professional carving knife or small knife to carve peony petal textures on surface: radiate from center, carve 3-4 layers of petals, 5-6 petals per layer. Cut depth about 2mm, forming a 3D relief effect",
+        "tips": [
+          "Texture should go from deep to shallow, showing petal layers",
+          "Petal shape should be round and full, showing the peony's luxurious and full appearance",
+          "Hand should be steady when carving, avoid piercing pastry"
+        ],
+        "title": "Carve patterns"
+      },
+      "5": {
+        "description": "Sprinkle few white sesame seeds at flower center as stamens, symbolizing peony stamens. Sesame should be concentrated and sparse, creating a 'finishing touch' effect",
+        "tips": [
+          "Use minimal sesame, about 10-15 grains",
+          "Use tweezers to place accurately",
+          "Brush little egg wash before sprinkling to help adhesion"
+        ],
+        "title": "Decoration"
+      },
+      "6": {
+        "description": "Bake at 170°C for 18 minutes until golden",
+        "tips": [
+          "Watch heat"
+        ],
+        "title": "Baking"
+      }
+    },
+    "shizi": {
+      "1": {
+        "description": "Make plain water-oil skin and cocoa-colored water-oil skin (add 3-5g cocoa powder for persimmon brown). Oil crust also divided plain and cocoa. Water-oil skin rest 20 minutes",
+        "tips": [
+          "Sift cocoa powder to avoid granules",
+          "Cocoa dough color should be close to ripe persimmon",
+          "Two-color dough softness should match"
+        ],
+        "title": "Make two-color dough"
+      },
+      "2": {
+        "description": "Perform layering separately",
+        "tips": [
+          "Layers should be complete"
+        ],
+        "title": "Layering"
+      },
+      "3": {
+        "description": "Wrap cocoa dough around plain dough, then wrap jujube paste filling",
+        "tips": [
+          "Layers should be distinct"
+        ],
+        "title": "Wrap shaping"
+      },
+      "4": {
+        "description": "Shape filled dough into flat round persimmon shape, slightly flat bottom. Take small cocoa dough to make cross-shaped calyx, attach on top, forming 'persimmon bringing good fortune' shape",
+        "tips": [
+          "Persimmon shape should be round and full, bottom flat for standing",
+          "Calyx should be small and delicate, cross cut clear",
+          "Overall proportions should be balanced, calyx about 1/5 of persimmon size"
+        ],
+        "title": "Shape into persimmon"
+      },
+      "5": {
+        "description": "Use toothpick or small knife to lightly carve natural texture on persimmon surface, imitating real persimmon skin subtle bumps and dips. Texture should be dense and sparse distribution, evenly distributed",
+        "tips": [
+          "Texture should be light, avoid piercing pastry",
+          "Imitate real persimmon, texture should be an irregular network",
+          "After carving, lightly brush egg wash to make texture more pronounced"
+        ],
+        "title": "Carve texture"
+      },
+      "6": {
+        "description": "Bake at 175°C for 20 minutes",
+        "tips": [
+          "Watch coloring"
+        ],
+        "title": "Baking"
+      }
+    }
+  },
+  "flowerCakes": {
+    "hehua": {
+      "culturalMeaning": "Pure and elegant, unstained by mud",
+      "description": "Beautiful shape like lotus, petals blooming layer by layer, exquisite craftsmanship",
+      "name": "Lotus Cake"
+    },
+    "juhua": {
+      "culturalMeaning": "Longevity and auspiciousness, Double Ninth Festival food",
+      "description": "Double Ninth Festival traditional pastry, distinct layered petals resembling chrysanthemum",
+      "name": "Chrysanthemum Cake"
+    },
+    "lanhua": {
+      "culturalMeaning": "Elegant and pure, symbolizing noble character",
+      "description": "Traditional puff pastry, using \"three cuts six petals\" technique, elegant shape like orchid blooming",
+      "name": "Orchid Cake"
+    },
+    "mudan": {
+      "culturalMeaning": "Wealth and auspiciousness, prosperity",
+      "description": "Representative of Nanchang flower cake, luxurious shape like peony, symbolizing blooming flowers and wealth",
+      "name": "Peony Cake"
+    },
+    "shizi": {
+      "culturalMeaning": "Everything goes as wished, good luck",
+      "description": "Cute shape like persimmon, symbolizing everything going as wished",
+      "name": "Persimmon Cake"
+    }
+  },
+  "home": {
+    "knowledge": "Knowledge Learning",
+    "startGame": "Start Game",
+    "title": "Jinxiu Flower Cake",
+    "works": "Works Collection"
+  },
+  "learn": {
+    "answerIs": "Answer is: {{answer}}",
+    "backToLevels": "Back to Levels",
+    "chapters": {
+      "chapter1": {
+        "levels": {
+          "level1": {
+            "name": "Flower Cake Introduction",
+            "questions": {
+              "question1": {
+                "opts": [
+                  "Tang and Song Dynasties",
+                  "Ming and Qing Dynasties",
+                  "Republic of China Period"
+                ],
+                "q": "When can the historical origin of Chinese puff pastry (predecessor of flower cake) be traced back to?"
+              },
+              "question2": {
+                "opts": [
+                  "Extreme sweetness, soft and sticky texture",
+                  "Delicate layers, dynamic forms",
+                  "Bright colors, exaggerated shapes"
+                ],
+                "q": "What characteristic first established the unique status of flower cake in history?"
+              },
+              "question3": {
+                "opts": [
+                  "Jinan and Tai'an",
+                  "Qingdao and Weifang",
+                  "Yantai and Weihai"
+                ],
+                "q": "Which two cities' festival customs are deeply integrated with Jiaodong flower cake?"
+              }
+            },
+            "tag": "Multiple Choice x3"
+          },
+          "level2": {
+            "name": "Pastry Classification",
+            "pairs": {
+              "pair1": {
+                "left": "Visible Layers",
+                "right": "Clear exposed layers, stacked like scales"
+              },
+              "pair2": {
+                "left": "Hidden Layers",
+                "right": "Layers wrapped inside, visible only when cut"
+              },
+              "pair3": {
+                "left": "Semi-Hidden Layers",
+                "right": "Half-hidden layers, hazy artistic"
+              }
+            },
+            "tag": "Match Pairs"
+          },
+          "level3": {
+            "name": "Intangible Heritage Keywords",
+            "questions": {
+              "question1": {
+                "ans": "living",
+                "hint": "Two words, describing a vibrant state",
+                "q": "Flower cake is regarded as a highly vibrant ____ inheritance in China's intangible cultural heritage."
+              },
+              "question2": {
+                "ans": "seasonal",
+                "hint": "Two words",
+                "q": "The cultural symbolic meaning of flower cake craftsmanship far exceeds ordinary ____ foods."
+              },
+              "question3": {
+                "ans": "festival",
+                "hint": "Two words",
+                "q": "Jiaodong flower cake deeply integrates millennium-old pastry techniques with local ____ customs."
+              }
+            },
+            "tag": "Fill in the Blanks"
+          }
+        },
+        "name": "Origin"
+      },
+      "chapter2": {
+        "levels": {
+          "level1": {
+            "items": [
+              "Prepare water-oil skin and oily crust",
+              "Knead to 80% gluten development",
+              "Small package method to wrap oily crust",
+              "Three rounds of rolling and folding",
+              "Tiger mouth closure to wrap filling",
+              "Hand-carved flowers and coloring",
+              "Constant temperature baking or frying"
+            ],
+            "name": "Process Sequencing",
+            "tag": "Drag and Sort"
+          },
+          "level2": {
+            "name": "Craftsmanship Secrets",
+            "questions": {
+              "question1": {
+                "opts": [
+                  "Knead until surface is rough with lumps",
+                  "Knead until it can stretch into a thin film at 80% gluten development",
+                  "Knead until completely non-sticky"
+                ],
+                "q": "What state should the water-oil skin be kneaded to ensure it doesn't break easily?"
+              },
+              "question2": {
+                "opts": [
+                  "Large package method (high efficiency)",
+                  "Small package method (high precision)",
+                  "No wrapping, directly roll"
+                ],
+                "q": "To prevent mixed pastry phenomenon, which method should beginners choose?"
+              },
+              "question3": {
+                "opts": [
+                  "Bake at constant 210°C",
+                  "Fry in oil at 2-3 tenths temperature until blooming",
+                  "Steam over high heat"
+                ],
+                "q": "What is the cooking method for lotus cake?"
+              }
+            },
+            "tag": "Multiple Choice x3"
+          },
+          "level3": {
+            "name": "Ingredient Matching",
+            "pairs": {
+              "pair1": {
+                "left": "Lard",
+                "right": "Best flaky effect, rich aroma"
+              },
+              "pair2": {
+                "left": "Butter",
+                "right": "Rich milky flavor, slightly inferior flakiness"
+              },
+              "pair3": {
+                "left": "Peony Flower Paste",
+                "right": "Must be sealed for 30 days before use"
+              }
+            },
+            "tag": "Match Pairs"
+          },
+          "level4": {
+            "name": "Craftsmanship Keywords",
+            "questions": {
+              "question1": {
+                "ans": "roll",
+                "hint": "One word, action with rolling pin",
+                "q": "Four essences of flower cake craftsmanship: knead, ____, fold, carve."
+              },
+              "question2": {
+                "ans": "3:2",
+                "hint": "Number ratio",
+                "q": "The classic ratio of water-oil skin to oily crust is strictly controlled at ____."
+              },
+              "question3": {
+                "ans": "210-225",
+                "hint": "Temperature range",
+                "q": "Peony cake must be strictly baked at ____°C for 11-12 minutes."
+              }
+            },
+            "tag": "Fill in the Blanks"
+          }
+        },
+        "name": "Craftsmanship"
+      },
+      "chapter3": {
+        "levels": {
+          "level1": {
+            "name": "Pattern Meanings",
+            "questions": {
+              "question1": {
+                "opts": [
+                  "Health and longevity",
+                  "Wealth and prosperity",
+                  "Academic success"
+                ],
+                "q": "What is the core symbolism of the peony pattern on flower cakes?"
+              },
+              "question2": {
+                "opts": [
+                  "Happy marriage",
+                  "Attracting wealth",
+                  "Everything goes smoothly"
+                ],
+                "q": "What auspicious meaning does the Ruyi pattern represent?"
+              },
+              "question3": {
+                "opts": [
+                  "Happy marriage",
+                  "Wealth and prosperity",
+                  "Health and longevity"
+                ],
+                "q": "What do butterfly patterns symbolize in flower cakes?"
+              }
+            },
+            "tag": "Multiple Choice x3"
+          },
+          "level2": {
+            "name": "Flower Shape Matching",
+            "pairs": {
+              "pair1": {
+                "left": "Peony Shape",
+                "right": "Wealth and prosperity"
+              },
+              "pair2": {
+                "left": "Peach of Longevity Shape",
+                "right": "Health and longevity"
+              },
+              "pair3": {
+                "left": "Ruyi Pattern",
+                "right": "Everything goes smoothly"
+              }
+            },
+            "tag": "Match Pairs"
+          },
+          "level3": {
+            "name": "Symbolism Keywords",
+            "questions": {
+              "question1": {
+                "ans": "carving",
+                "hint": "Two words",
+                "q": "Each ____ carries the artisan's most sincere blessings to the gift recipient."
+              },
+              "question2": {
+                "ans": "thirty",
+                "hint": "Chinese numeral",
+                "q": "Flower cakes have currently developed over ____ types of flower shapes including peach blossom, peony, chrysanthemum."
+              },
+              "question3": {
+                "ans": "brush",
+                "hint": "One word",
+                "q": "Use a ____ dipped in red fruit/vegetable juice to outline petals, giving life to the flower cake."
+              }
+            },
+            "tag": "Fill in the Blanks"
+          }
+        },
+        "name": "Symbolism"
+      }
+    },
+    "checkOrder": "Check Order",
+    "coins": "Coins",
+    "congratulations": "Level cleared successfully!",
+    "correctAnswer": "Correct answer!",
+    "dragSort": "Drag to Sort",
+    "fillBlank": "Fill in the Blank",
+    "fillCorrect": "Fill correct!",
+    "heritagePath": "—— The Heritage Path of Flower Cake ——",
+    "matchPairs": "Match Pairs",
+    "orderCorrect": "Order is completely correct!",
+    "orderWrong": "Wrong order, try again!",
+    "questionNumber": "Question {{current}} of {{total}}",
+    "submit": "Submit",
+    "title": "Intangible Cultural Heritage Study Club",
+    "wrongAnswer": "Wrong answer, correct answer is marked"
+  },
+  "likes": {
+    "author": "Author",
+    "empty": "No likes yet",
+    "title": "My Likes"
+  },
+  "login": {
+    "accountNotExist": "Account does not exist, please register first",
+    "artisanId": "Artisan ID",
+    "confirmPassword": "Confirm Password",
+    "confirmPasswordPlaceholder": "Enter password again",
+    "createAccount": "Create Account",
+    "fillInfo": "Please fill in all information",
+    "generateRandom": "Generate Random",
+    "idTaken": "This ID is already taken, please choose another or login directly",
+    "inheritance": "Intangible Heritage · One Person One ID",
+    "login": "Login",
+    "loginNow": "Login Now",
+    "newArtisanArrival": "New Artisan Arrival",
+    "oldArtisanReturn": "Old Artisan Return",
+    "password": "Password",
+    "passwordMismatch": "Passwords do not match",
+    "passwordPlaceholder": "Enter password",
+    "register": "Register",
+    "registerSuccess": "Registration successful! Your inheritance journey has begun",
+    "userIdPlaceholder": "Enter your ID",
+    "wrongPassword": "Wrong password, please check and try again"
+  },
+  "messages": {
+    "clearRecord": "Clear record",
+    "noMessages": "No messages yet",
+    "reputationIncreased": "Reputation increased",
+    "shipment": "Shipment sent",
+    "tip": "Tip: Please check important messages promptly to avoid missing workshop activities.",
+    "title": "Messages",
+    "workLiked": "Work liked"
+  },
+  "orders": {
+    "demand": "Demand:",
+    "goCraft": "Go Craft",
+    "level2": "Lv.2 Slightly Accomplished",
+    "makeAgain": "Make Again",
+    "noPurchases": "No purchases from shop yet",
+    "offline": "Offline Stubs",
+    "online": "Online Orders",
+    "reputation": "Heritage Reputation (EXP)",
+    "reward": "Reward: 💰 {{reward}}",
+    "searchPlaceholder": "Search order ID or name...",
+    "status": {
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "pending": "Pending Delivery"
+    },
+    "stored": "Stored",
+    "title": "Orders & Stubs",
+    "workshopStub": "Workshop Direct Supply Stub"
+  },
+  "profile": {
+    "inheritor": "Inheritor",
+    "level": "Level",
+    "logout": "← Logout",
+    "menu": {
+      "backpack": "Backpack",
+      "collect": "Collection",
+      "decorate": "Decorate",
+      "likes": "Likes",
+      "message": "Messages",
+      "orders": "Orders",
+      "tasks": "Tasks",
+      "wallet": "Wallet"
+    },
+    "returnHome": "← Return to Home",
+    "title": "Profile"
+  },
+  "shop": {
+    "activity": "Workshop Activity",
+    "basic": "Basic",
+    "buyNow": "Buy Now",
+    "dailyQuiz": "Daily Study",
+    "dailyQuizLimitReached": "Today's study limit reached, come back tomorrow.",
+    "dailyQuizReward": "Daily Flower Cake Study Reward",
+    "dailyQuizWithCount": "Daily Study (Times:{{count}}/3)",
+    "dailyQuizWithCount_one": "Daily Study (Times:{{count}}/3)",
+    "dailyQuizWithCount_other": "Daily Study (Times:{{count}}/3)",
+    "direct": "Direct Supply",
+    "flour": "Premium Low-gluten Flour",
+    "giftBox": "Flower Cake Gift Box Set",
+    "honey": "Osmanthus Honey",
+    "juice": "Natural Fruit Juice",
+    "lard": "Lard Gift Box",
+    "lotusMold": "Lotus Cake Mold",
+    "natural": "Natural",
+    "ordinaryItem": "Ordinary Item Payment",
+    "ordinaryMaterial": "Ordinary Material",
+    "peonyMold": "Peony Flower Mold",
+    "pleaseGoToWorkshop": "Please go to the Jiaodong offline workshop to purchase!",
+    "pleaseSelectBelow": "Please select from the shelves below",
+    "purchase": "Purchase",
+    "purchaseDecoration": "Purchase decoration: {{item}}",
+    "quiz": {
+      "question1": "What tools are mainly used to shape 'Jiaodong Flower Buns'?",
+      "question1Option1": "Scissors and comb",
+      "question1Option2": "Mold bed and lathe",
+      "question2": "What does the peony pattern on flower cakes symbolize?",
+      "question2Option1": "Full moon celebration",
+      "question2Option2": "Wedding ceremony",
+      "question3": "What is the golden ratio of water-oil skin to oily crust for flower cakes?",
+      "question3Option1": "Egg white or sugar water",
+      "question3Option2": "Varnish",
+      "question4": "In which city is the first experience store of the offline 'Jinxiu Workshop' located?",
+      "question4Option1": "Weihai",
+      "question4Option2": "Guangzhou"
+    },
+    "quizBankEmpty": "You've answered all the questions in the quiz bank!",
+    "quizCorrect": "Brilliant! Correct answer, coins +50",
+    "quizIncorrect": "Almost there! Go learn more at the offline workshop.",
+    "redeem": "Workshop Code",
+    "redeemCode": "Enter Workshop Code",
+    "redeemInvalid": "Invalid code, please visit the Jiaodong offline workshop to get one.",
+    "redeemPlaceholder": "Try WEIHAI_WORKSHOP",
+    "redeemUsed": "🏮 This code has already been redeemed at the workshop!",
+    "secretRecipeUnlocked": "📖 Successfully unlocked offline secret technique: Ruyi pattern molding method! Stored in backpack.",
+    "special": "Special",
+    "title": "Flower Cake Market",
+    "workshopCertificationReward": "Jiaodong Workshop Certification Reward",
+    "workshopCertificationSuccess": "✨ Weihai offline workshop certification successful! Received 500 coin heritage fund!",
+    "workshopDirectSupply": "Direct Supply",
+    "workshopEvent": "Limited-time Workshop Event",
+    "workshopOrder": "Workshop Order Certificate"
+  },
+  "story": {
+    "close": "Close frame",
+    "craftsmanship": "Craftsmanship",
+    "creationDate": "Creation date: {{date}}",
+    "currentArtisan": "Current artisan: {{user}}",
+    "deleteConfirm": "Are you sure you want to remove this masterpiece from your collection?",
+    "empty": "No collection yet, go to the workshop to create one!",
+    "title": "{{user}}'s Collection"
+  },
+  "tasks": {
+    "claimReward": "Claim Reward",
+    "claimed": "Claimed",
+    "goComplete": "Go Complete",
+    "goSignIn": "Go Sign In",
+    "progress": "Progress:",
+    "rewardDesc": "Task unlocked reward",
+    "rewardSuccess": "Claim successful! Received {{reward}}",
+    "stats": {
+      "currentRole": "Current role:",
+      "roleArtisan": "Artisan",
+      "totalWorks": "Total works:"
+    },
+    "tasks": [
+      {
+        "desc": "Save 1 flower cake work in the workshop",
+        "rewardName": "Newcomer Coupon",
+        "title": "First Show"
+      },
+      {
+        "desc": "Click to check in today",
+        "rewardName": "Coins",
+        "title": "Daily Check-in"
+      },
+      {
+        "desc": "Cumulatively craft 5 flower cake works",
+        "rewardName": "Peony Flower Mold",
+        "title": "Practice Makes Perfect"
+      }
+    ],
+    "tip": "Reminder: Daily tasks reset at 0:00 next day",
+    "title": "Artisan Task Board"
+  },
+  "wallet": {
+    "currentBalance": "Current Balance",
+    "noTransactions": "No transactions yet",
+    "tip": "Tip: Coins can be used for shopping in the store, complete tasks to earn more coins",
+    "title": "My Wallet",
+    "transactionHistory": "Transaction History"
+  }
+}

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 const ASSETS = {
   bgWood: '/assets/background_wood.jpg',
@@ -12,6 +13,7 @@ const ASSETS = {
 
 export default function ShopPage() {
   const navigate = useNavigate();
+  const { t } = useTranslation();
   const currentId = localStorage.getItem('CURRENT_USER_ID') || '游客';
 
   // --- 状态管理 ---
@@ -68,10 +70,30 @@ export default function ShopPage() {
   // --- 逻辑处理 ---
   const pickNewQuiz = () => {
     const QUIZ_BANK = [
-      { id: 1, q: "“胶东花饽饽”主要靠什么工具捏塑造型？", options: ["剪刀和梳子", "模床和车床"], correct: 0 },
-      { id: 2, q: "在民俗中，龙凤饽饽通常用于什么场合？", options: ["满月酒", "婚礼大典"], correct: 1 },
-      { id: 3, q: "花饽饽表面的亮光通常是刷了什么？", options: ["蛋清或糖水", "清漆"], correct: 0 },
-      { id: 4, q: "线下“锦绣工坊”第一家体验店在哪个城市？", options: ["威海", "广州"], correct: 0 }
+      {
+        id: 1,
+        q: t('shop.quiz.question1'),
+        options: [t('shop.quiz.question1Option1'), t('shop.quiz.question1Option2')],
+        correct: 0
+      },
+      {
+        id: 2,
+        q: t('shop.quiz.question2'),
+        options: [t('shop.quiz.question2Option1'), t('shop.quiz.question2Option2')],
+        correct: 1
+      },
+      {
+        id: 3,
+        q: t('shop.quiz.question3'),
+        options: [t('shop.quiz.question3Option1'), t('shop.quiz.question3Option2')],
+        correct: 0
+      },
+      {
+        id: 4,
+        q: t('shop.quiz.question4'),
+        options: [t('shop.quiz.question4Option1'), t('shop.quiz.question4Option2')],
+        correct: 0
+      }
     ];
     const quizStatus = JSON.parse(localStorage.getItem(`QUIZ_STATUS_${currentId}`) || '{}');
     const unresolved = QUIZ_BANK.filter(q => !(quizStatus.resolved || []).includes(q.id));
@@ -82,11 +104,11 @@ export default function ShopPage() {
     const quizStatus = JSON.parse(localStorage.getItem(`QUIZ_STATUS_${currentId}`) || '{}');
     if (index === currentQuiz.correct) {
       // 【修改】：使用账单记录函数增加金币
-      recordTransaction('IN', 50, '每日研修奖励');
+      recordTransaction('IN', 50, t('shop.dailyQuizReward'));
       quizStatus.resolved = [...(quizStatus.resolved || []), currentQuiz.id];
-      alert("锦囊妙计！回答正确，金币 +50");
+      alert(t('shop.quizCorrect'));
     } else {
-      alert("差之毫厘！再去线下工坊请教师傅吧。");
+      alert(t('shop.quizIncorrect'));
     }
     quizStatus.count += 1;
     localStorage.setItem(`QUIZ_STATUS_${currentId}`, JSON.stringify(quizStatus));
@@ -102,7 +124,7 @@ export default function ShopPage() {
     const usedCodes = JSON.parse(localStorage.getItem(usedCodesKey) || '[]');
 
     if (usedCodes.includes(code)) {
-      alert("🏮 此秘令已在工坊兑换过，无法重复领取哦！");
+      alert(t('shop.redeemUsed'));
       setRedeemCode('');
       return;
     }
@@ -110,14 +132,14 @@ export default function ShopPage() {
     let success = false;
     if (code === 'WEIHAI_WORKSHOP') {
       // 【修改】：使用账单记录函数增加金币
-      recordTransaction('IN', 500, '威海工坊认证奖励');
-      alert("✨ 线下威海工坊认证成功！获得 500 金币传承基金！");
+      recordTransaction('IN', 500, t('shop.workshopCertificationReward'));
+      alert(t('shop.workshopCertificationSuccess'));
       success = true;
     } else if (code === 'SECRET_RECIPE') {
-      alert("📖 成功解锁线下绝学：如意纹捏塑法！已存入行囊。");
+      alert(t('shop.secretRecipeUnlocked'));
       success = true;
     } else {
-      alert("秘令无效，请前往线下门店获取。");
+      alert(t('shop.redeemInvalid'));
     }
 
     if (success) {
@@ -130,48 +152,49 @@ export default function ShopPage() {
   };
 
   const handleFinalPurchase = () => {
-    if (gold < selectedItem.price) return alert("金币不足！");
-    
+    if (gold < selectedItem.price) return alert(t('common.insufficientCoins'));
+
+    const itemName = selectedItem.nameKey ? t(selectedItem.nameKey) : '';
     // 【修改】：使用账单记录函数扣除金币，并记账
-    recordTransaction('OUT', selectedItem.price, `购买装饰：${selectedItem.name}`);
+    recordTransaction('OUT', selectedItem.price, t('shop.purchaseDecoration', { item: itemName }));
 
     const assetsKey = `ASSETS_${currentId}`;
     const assets = JSON.parse(localStorage.getItem(assetsKey) || '{"items":[], "coupons":[]}');
-    
-    assets.items.push({ 
-      id: Date.now(), 
-      name: selectedItem.name, 
-      icon: selectedItem.img, 
-      desc: selectedItem.isDirect ? '工坊直供' : '普通材料' 
+
+    assets.items.push({
+      id: Date.now(),
+      name: itemName,
+      icon: selectedItem.img,
+      desc: selectedItem.isDirect ? t('shop.workshopDirectSupply') : t('shop.ordinaryMaterial')
     });
-    
+
     localStorage.setItem(assetsKey, JSON.stringify(assets));
-    alert(`${selectedItem.name} 购买成功！${selectedItem.isDirect ? '已生成线下订单存根。' : ''}`);
+    alert(`${itemName} ${t('common.purchaseSuccess')}${selectedItem.isDirect ? t('common.workshopOrderGenerated') : ''}`);
     setActiveOverlay('NONE');
   };
 
   // --- 以下渲染逻辑完全保留原样 ---
   const SHOP_NAV = [
-    { id: 'activity', label: '工坊活动', icon: ASSETS.iconActivity, action: () => setActiveOverlay('EVENT') },
-    { id: 'buy', label: '支付购买', icon: ASSETS.iconBuy, action: () => alert("请在下方货架选购") },
-    { id: 'quiz', label: '答题奖励', icon: ASSETS.iconQuiz, action: () => {
-      if (quizCount >= 3) return alert("今日精气神已耗尽，请明日再来。");
+    { id: 'activity', label: t('shop.activity'), icon: ASSETS.iconActivity, action: () => setActiveOverlay('EVENT') },
+    { id: 'buy', label: t('shop.purchase'), icon: ASSETS.iconBuy, action: () => alert(t('shop.pleaseSelectBelow')) },
+    { id: 'quiz', label: t('shop.quiz'), icon: ASSETS.iconQuiz, action: () => {
+      if (quizCount >= 3) return alert(t('shop.dailyQuizLimitReached'));
       const q = pickNewQuiz();
-      if (!q) return alert("题库已被你答完啦！");
+      if (!q) return alert(t('shop.quizBankEmpty'));
       setCurrentQuiz(q);
       setActiveOverlay('QUIZ');
     }},
-    { id: 'redeem', label: '工坊秘令', icon: ASSETS.iconRedeem, action: () => setActiveOverlay('REDEEM') },
+    { id: 'redeem', label: t('shop.redeem'), icon: ASSETS.iconRedeem, action: () => setActiveOverlay('REDEEM') },
   ];
 
   return (
     <div style={{ width: '100vw', height: '100vh', backgroundImage: `url(${ASSETS.bgWood})`, backgroundSize: 'cover', backgroundPosition: 'center', display: 'flex', justifyContent: 'center', alignItems: 'center', overflow: 'hidden', fontFamily: 'serif' }}>
       <div style={{ width: '100%', maxWidth: '420px', height: '90vh', backgroundColor: '#FDF5E6', borderRadius: '30px', border: '8px solid #3E2719', position: 'relative', display: 'flex', flexDirection: 'column', padding: '20px', overflow: 'hidden' }}>
         
-        <div style={{ position: 'relative', textAlign: 'center', marginBottom: '15px', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-          <div style={{ background: '#8B4513', color: '#F1C40F', padding: '4px 12px', borderRadius: '15px', fontSize: '14px', fontWeight: 'bold' }}>💰 {gold}</div>
-          <span style={{ fontSize: '20px', fontWeight: 'bold', color: '#5D2E0A' }}>锦绣商城</span>
-          <button onClick={() => navigate('/home')} style={{ background: '#C0392B', color: 'white', border: 'none', borderRadius: '50%', width: '28px', height: '28px', cursor: 'pointer' }}>×</button>
+        <div style={{ position: 'relative', textAlign: 'center', marginBottom: '15px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '8px' }}>
+          <div style={{ background: '#8B4513', color: '#F1C40F', padding: '4px 12px', borderRadius: '15px', fontSize: '14px', fontWeight: 'bold', flexShrink: 0 }}>💰 {gold}</div>
+          <span style={{ fontSize: '18px', fontWeight: 'bold', color: '#5D2E0A', textOverflow: 'ellipsis', whiteSpace: 'nowrap', overflow: 'hidden', maxWidth: '200px' }}>{t('shop.title')}</span>
+          <button onClick={() => navigate('/home')} style={{ background: '#C0392B', color: 'white', border: 'none', borderRadius: '50%', width: '28px', height: '28px', cursor: 'pointer', flexShrink: 0 }}>×</button>
         </div>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '10px', marginBottom: '20px' }}>
@@ -188,12 +211,12 @@ export default function ShopPage() {
         <div style={{ flex: 1, overflowY: 'auto', paddingBottom: '10px' }}>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '12px' }}>
             {[
-              { id: 1, name: '上等精面粉', price: 50, img: '🌾', tag: '基础', isDirect: false },
-              { id: 2, name: '寿桃木模', price: 120, img: '🍑', tag: '工坊直供', isDirect: true },
-              { id: 3, name: '蝶恋花模', price: 150, img: '🦋', tag: '工坊直供', isDirect: true },
-              { id: 4, name: '甜菜红色素', price: 30, img: '🧪', tag: '天然', isDirect: false },
-              { id: 5, name: '如意挂件', price: 80, img: '📿', tag: '装饰', isDirect: false },
-              { id: 6, name: '金箔装饰', price: 200, img: '✨', tag: '工坊直供', isDirect: true },
+              { id: 1, nameKey: 'shop.flour', price: 50, img: '🌾', tagKey: 'shop.basic', isDirect: false },
+              { id: 2, nameKey: 'shop.peonyMold', price: 120, img: '🌸', tagKey: 'shop.direct', isDirect: true },
+              { id: 3, nameKey: 'shop.lotusMold', price: 150, img: '🪷', tagKey: 'shop.direct', isDirect: true },
+              { id: 4, nameKey: 'shop.juice', price: 30, img: '🧃', tagKey: 'shop.natural', isDirect: false },
+              { id: 5, nameKey: 'shop.honey', price: 80, img: '🍯', tagKey: 'shop.special', isDirect: false },
+              { id: 6, nameKey: 'shop.lard', price: 200, img: '🎁', tagKey: 'shop.direct', isDirect: true },
             ].map(item => (
               <motion.div key={item.id} whileHover={{ scale: 1.03 }} style={{ 
                 background: 'white', borderRadius: '15px', 
@@ -201,11 +224,11 @@ export default function ShopPage() {
                 padding: '12px', position: 'relative', textAlign: 'center', 
                 boxShadow: item.isDirect ? '0 4px 0 #B8860B' : '0 4px 0 #D2B48C' 
               }}>
-                <div style={{ position: 'absolute', top: '-5px', left: '-5px', background: item.isDirect ? '#C0392B' : '#7F8C8D', color: 'white', fontSize: '10px', padding: '2px 6px', borderRadius: '5px', zIndex: 1, fontWeight: 'bold' }}>{item.tag}</div>
+                <div style={{ position: 'absolute', top: '-5px', left: '-5px', background: item.isDirect ? '#C0392B' : '#7F8C8D', color: 'white', fontSize: '10px', padding: '2px 6px', borderRadius: '5px', zIndex: 1, fontWeight: 'bold' }}>{t(item.tagKey)}</div>
                 <div style={{ fontSize: '35px', margin: '5px 0' }}>{item.img}</div>
-                <div style={{ fontSize: '12px', fontWeight: 'bold', color: item.isDirect ? '#B8860B' : '#5D2E0A' }}>{item.name}</div>
+                <div style={{ fontSize: '12px', fontWeight: 'bold', color: item.isDirect ? '#B8860B' : '#5D2E0A', textOverflow: 'ellipsis', whiteSpace: 'nowrap', overflow: 'hidden', padding: '0 4px' }}>{t(item.nameKey)}</div>
                 <div style={{ color: '#C0392B', fontWeight: 'bold', fontSize: '13px', marginTop: '5px' }}>💰 {item.price}</div>
-                <button onClick={() => { setSelectedItem(item); setActiveOverlay('BUY_CONFIRM'); }} style={{ marginTop: '8px', width: '100%', background: item.isDirect ? '#B8860B' : '#8B4513', color: 'white', border: 'none', borderRadius: '8px', padding: '4px 0', fontSize: '11px', cursor: 'pointer' }}>购买</button>
+                <button onClick={() => { setSelectedItem(item); setActiveOverlay('BUY_CONFIRM'); }} style={{ marginTop: '8px', width: '100%', background: item.isDirect ? '#B8860B' : '#8B4513', color: 'white', border: 'none', borderRadius: '8px', padding: '4px 0', fontSize: '11px', cursor: 'pointer' }}>{t('common.buy')}</button>
               </motion.div>
             ))}
           </div>
@@ -218,7 +241,7 @@ export default function ShopPage() {
               
               {activeOverlay === 'QUIZ' && currentQuiz && (
                 <motion.div initial={{ scale: 0.9 }} animate={{ scale: 1 }} style={{ width: '90%', background: '#FDF5E6', borderRadius: '20px', padding: '25px', border: '4px solid #8B4513', textAlign: 'center' }}>
-                  <div style={{ fontSize: '16px', fontWeight: 'bold', color: '#C0392B', marginBottom: '10px' }}>每日研修 (次数:{quizCount}/3)</div>
+                  <div style={{ fontSize: '16px', fontWeight: 'bold', color: '#C0392B', marginBottom: '10px' }}>{t('shop.dailyQuizWithCount', { count: quizCount })}</div>
                   <p style={{ color: '#5D2E0A', fontWeight: 'bold', marginBottom: '20px' }}>{currentQuiz.q}</p>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
                     {currentQuiz.options.map((opt: string, i: number) => (
@@ -230,24 +253,24 @@ export default function ShopPage() {
 
               {activeOverlay === 'REDEEM' && (
                 <motion.div initial={{ y: 50 }} animate={{ y: 0 }} style={{ width: '90%', background: '#FDF5E6', borderRadius: '20px', padding: '25px', border: '4px solid #8B4513', textAlign: 'center' }}>
-                  <h3 style={{ color: '#8B4513' }}>🗺️ 输入线下秘令</h3>
-                  <input type="text" value={redeemCode} onChange={e => setRedeemCode(e.target.value)} placeholder="试一下 WEIHAI_WORKSHOP" style={{ width: '100%', padding: '12px', borderRadius: '10px', border: '2px solid #8B4513', marginBottom: '15px', textAlign: 'center' }} />
+                  <h3 style={{ color: '#8B4513' }}>🗺️ {t('shop.redeemCode')}</h3>
+                  <input type="text" value={redeemCode} onChange={e => setRedeemCode(e.target.value)} placeholder={t('shop.redeemPlaceholder')} style={{ width: '100%', padding: '12px', borderRadius: '10px', border: '2px solid #8B4513', marginBottom: '15px', textAlign: 'center' }} />
                   <div style={{ display: 'flex', gap: '10px' }}>
-                    <button onClick={handleRedeem} style={{ flex: 1, padding: '12px', background: '#C0392B', color: 'white', border: 'none', borderRadius: '10px', fontWeight: 'bold' }}>验证</button>
-                    <button onClick={() => setActiveOverlay('NONE')} style={{ flex: 1, padding: '12px', background: '#999', color: 'white', border: 'none', borderRadius: '10px' }}>取消</button>
+                    <button onClick={handleRedeem} style={{ flex: 1, padding: '12px', background: '#C0392B', color: 'white', border: 'none', borderRadius: '10px', fontWeight: 'bold' }}>{t('common.verify')}</button>
+                    <button onClick={() => setActiveOverlay('NONE')} style={{ flex: 1, padding: '12px', background: '#999', color: 'white', border: 'none', borderRadius: '10px' }}>{t('common.cancel')}</button>
                   </div>
                 </motion.div>
               )}
 
               {activeOverlay === 'BUY_CONFIRM' && selectedItem && (
                 <motion.div initial={{ scale: 0.8 }} animate={{ scale: 1 }} style={{ width: '90%', background: '#FFF', borderRadius: '20px', padding: '25px', border: '4px solid #C0392B', textAlign: 'center' }}>
-                  <div style={{ fontSize: '11px', color: '#999' }}>—— {selectedItem.isDirect ? '工坊订单凭证' : '普通物品支付'} ——</div>
+                  <div style={{ fontSize: '11px', color: '#999' }}>—— {selectedItem.isDirect ? t('shop.workshopOrder') : t('shop.ordinaryItem')} ——</div>
                   <div style={{ fontSize: '50px', margin: '15px 0' }}>{selectedItem.img}</div>
-                  <div style={{ fontWeight: 'bold' }}>{selectedItem.name}</div>
+                  <div style={{ fontWeight: 'bold' }}>{selectedItem.nameKey ? t(selectedItem.nameKey) : ''}</div>
                   <div style={{ fontSize: '24px', color: '#C0392B', fontWeight: 'bold', margin: '10px 0' }}>💰 {selectedItem.price}</div>
                   <div style={{ display: 'flex', gap: '10px' }}>
-                    <button onClick={handleFinalPurchase} style={{ flex: 1, padding: '12px', background: '#C0392B', color: 'white', border: 'none', borderRadius: '10px', fontWeight: 'bold' }}>确认支付</button>
-                    <button onClick={() => setActiveOverlay('NONE')} style={{ flex: 1, padding: '12px', background: '#eee', color: '#333', border: 'none', borderRadius: '10px' }}>取消</button>
+                    <button onClick={handleFinalPurchase} style={{ flex: 1, padding: '12px', background: '#C0392B', color: 'white', border: 'none', borderRadius: '10px', fontWeight: 'bold' }}>{t('common.confirmPurchase')}</button>
+                    <button onClick={() => setActiveOverlay('NONE')} style={{ flex: 1, padding: '12px', background: '#eee', color: '#333', border: 'none', borderRadius: '10px' }}>{t('common.cancel')}</button>
                   </div>
                 </motion.div>
               )}
@@ -255,13 +278,13 @@ export default function ShopPage() {
               {activeOverlay === 'EVENT' && (
                 <motion.div initial={{ x: '100%' }} animate={{ x: 0 }} exit={{ x: '100%' }} style={{ position: 'absolute', inset: 0, background: '#FDF5E6', padding: '30px', display: 'flex', flexDirection: 'column' }}>
                    <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '30px' }}>
-                      <span style={{ fontSize: '22px', fontWeight: 'bold', color: '#C0392B' }}>🏮 工坊限时活动</span>
+                      <span style={{ fontSize: '22px', fontWeight: 'bold', color: '#C0392B' }}>🏮 {t('shop.workshopEvent')}</span>
                       <button onClick={() => setActiveOverlay('NONE')} style={{ background: '#8B4513', color: 'white', border: 'none', borderRadius: '50%', width: '30px', height: '30px' }}>×</button>
                    </div>
                    <div style={{ background: 'linear-gradient(135deg, #C0392B 0%, #E74C3C 100%)', padding: '25px', borderRadius: '20px', color: 'white', textAlign: 'center' }}>
-                      <h2 style={{ margin: '0 0 10px 0' }}>匠心锦簇包</h2>
+                      <h2 style={{ margin: '0 0 10px 0' }}>{t('shop.giftBox')}</h2>
                       <div style={{ fontSize: '28px', fontWeight: 'bold', margin: '15px 0' }}>💰 199</div>
-                      <button onClick={() => alert("请前往线下门店抢购！")} style={{ background: '#F1C40F', color: '#C0392B', border: 'none', padding: '12px 30px', borderRadius: '25px', fontWeight: 'bold' }}>立即抢购</button>
+                      <button onClick={() => alert(t('shop.pleaseGoToWorkshop'))} style={{ background: '#F1C40F', color: '#C0392B', border: 'none', padding: '12px 30px', borderRadius: '25px', fontWeight: 'bold' }}>{t('shop.buyNow')}</button>
                    </div>
                 </motion.div>
               )}

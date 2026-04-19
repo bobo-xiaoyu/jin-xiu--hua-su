@@ -1,9 +1,11 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 export default function ProfilePage() {
   const navigate = useNavigate();
+  const { t } = useTranslation();
 
   // --- 逻辑：动态获取当前登录的 ID ---
   const [currentId, setCurrentId] = useState('游客');
@@ -15,20 +17,20 @@ export default function ProfilePage() {
 
   const CURRENT_USER = {
     id: currentId,
-    name: "非遗传人",
-    level: 2, 
-    avatar: "https://api.dicebear.com/7.x/adventurer/svg?seed=Felix", 
+    name: t('profile.inheritor'),
+    level: 2,
+    avatar: "https://api.dicebear.com/7.x/adventurer/svg?seed=Felix",
   };
 
   const MENU_ITEMS = [
-    { id: 'backpack', label: '背包', icon: '💼', path: '/Backpack' }, 
-    { id: 'message', label: '消息', icon: '💬', path: '/messages' },
-    { id: 'orders', label: '订单', icon: '📜', path: '/Orders' },
-    { id: 'tasks', label: '任务', icon: '🏠', path: '/Task' },
-    { id: 'decorate', label: '装扮', icon: '👍', path: '/DecoratePage' },
-    { id: 'likes', label: '点赞', icon: '❤️', path: '/LikesPage' },
-    { id: 'collect', label: '收藏', icon: '藏', path: '/Collection' },
-    { id: 'wallet', label: '钱包', icon: '🏺', path: '/WalletPage' },
+    { id: 'backpack', label: t('profile.menu.backpack'), icon: '💼', path: '/Backpack' },
+    { id: 'message', label: t('profile.menu.message'), icon: '💬', path: '/messages' },
+    { id: 'orders', label: t('profile.menu.orders'), icon: '📜', path: '/Orders' },
+    { id: 'tasks', label: t('profile.menu.tasks'), icon: '🏠', path: '/Task' },
+    { id: 'decorate', label: t('profile.menu.decorate'), icon: '👍', path: '/DecoratePage' },
+    { id: 'likes', label: t('profile.menu.likes'), icon: '❤️', path: '/LikesPage' },
+    { id: 'collect', label: t('profile.menu.collect'), icon: '藏', path: '/Collection' },
+    { id: 'wallet', label: t('profile.menu.wallet'), icon: '🏺', path: '/WalletPage' },
   ];
 
   const MenuBtn = ({ item }: { item: any }) => (
@@ -72,7 +74,7 @@ export default function ProfilePage() {
               cursor: 'pointer', fontWeight: 'bold', display: 'flex', alignItems: 'center' 
             }}
           >
-            ← 返回主页
+            {t('profile.returnHome')}
           </button>
         </div>
 
@@ -83,7 +85,7 @@ export default function ProfilePage() {
               <img src={CURRENT_USER.avatar} alt="avatar" style={{ width: '100%' }} />
             </div>
             <div style={{ color: '#5D2E0A' }}>
-              <div style={{ fontSize: '14px', fontWeight: 'bold' }}>分级 <span style={{color:'#F1C40F'}}>★ ★</span> ID</div>
+              <div style={{ fontSize: '14px', fontWeight: 'bold' }}>{t('profile.level')} <span style={{color:'#F1C40F'}}>★ ★</span> ID</div>
               <div style={{ fontSize: '18px', fontWeight: 'bold', opacity: 0.8 }}>{CURRENT_USER.id}</div>
             </div>
           </div>
@@ -100,7 +102,7 @@ export default function ProfilePage() {
             onClick={() => { localStorage.removeItem('CURRENT_USER_ID'); navigate('/login'); }}
             style={{ color: '#C0392B', fontSize: '14px', marginTop: '5px', cursor: 'pointer', fontWeight: 'bold', textShadow: '1px 1px 1px rgba(255,255,255,0.5)' }}
           >
-            ← 退出当前账号
+            {t('profile.logout')}
           </div>
         </div>
 

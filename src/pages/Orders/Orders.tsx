@@ -1,11 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 export default function OrdersPage() {
   const navigate = useNavigate();
   const currentId = localStorage.getItem('CURRENT_USER_ID') || '游客';
-  
+  const { t } = useTranslation();
+
   // 状态：线上/线下切换、搜索编号
   const [activeTab, setActiveTab] = useState<'ONLINE' | 'OFFLINE'>('ONLINE');
   const [searchId, setSearchId] = useState('');
@@ -41,7 +43,7 @@ export default function OrdersPage() {
         {/* 顶部：返回 Profile */}
         <div style={{ padding: '20px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', borderBottom: '2px solid #3E2719' }}>
           <button onClick={() => navigate('/profile')} style={{ background: '#8B4513', color: 'white', border: 'none', borderRadius: '50%', width: '32px', height: '32px', cursor: 'pointer' }}>←</button>
-          <div style={{ fontSize: '18px', fontWeight: 'bold', color: '#3E2719' }}>订单与存根</div>
+          <div style={{ fontSize: '18px', fontWeight: 'bold', color: '#3E2719' }}>{t('orders.title')}</div>
           <div style={{ width: '32px' }}></div> {/* 占位平衡 */}
         </div>
 
@@ -51,13 +53,13 @@ export default function OrdersPage() {
             onClick={() => setActiveTab('ONLINE')}
             style={{ flex: 1, textAlign: 'center', padding: '10px', borderRadius: '12px', cursor: 'pointer', background: activeTab === 'ONLINE' ? '#C0392B' : 'transparent', color: activeTab === 'ONLINE' ? 'white' : '#5D2E0A', fontWeight: 'bold' }}
           >
-            线上委托
+            {t('orders.online')}
           </div>
           <div 
             onClick={() => setActiveTab('OFFLINE')}
             style={{ flex: 1, textAlign: 'center', padding: '10px', borderRadius: '12px', cursor: 'pointer', background: activeTab === 'OFFLINE' ? '#C0392B' : 'transparent', color: activeTab === 'OFFLINE' ? 'white' : '#5D2E0A', fontWeight: 'bold' }}
           >
-            线下存根
+            {t('orders.offline')}
           </div>
         </div>
 
@@ -67,7 +69,7 @@ export default function OrdersPage() {
             <span style={{ marginRight: '10px' }}>🔍</span>
             <input 
               type="text" 
-              placeholder="搜索单号或名称..." 
+              placeholder={t('orders.searchPlaceholder')} 
               value={searchId}
               onChange={(e) => setSearchId(e.target.value)}
               style={{ border: 'none', outline: 'none', flex: 1, fontSize: '14px', background: 'transparent' }}
@@ -87,15 +89,15 @@ export default function OrdersPage() {
                       <span style={{ fontSize: '10px', color: '#999' }}>#{order.id}</span>
                     </div>
                     <div style={{ fontSize: '13px', background: '#FDF5E6', padding: '10px', borderRadius: '10px', border: '1px dashed #D2B48C', color: '#5D2E0A' }}>
-                      需求：{order.demand}
+                      {t('orders.demand')}{order.demand}
                     </div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginTop: '12px' }}>
-                      <span style={{ color: '#C0392B', fontWeight: 'bold' }}>酬金: 💰 {order.reward}</span>
+                      <span style={{ color: '#C0392B', fontWeight: 'bold' }}>{t('orders.reward', { reward: order.reward })}</span>
                       <button 
                         onClick={() => navigate('/craft')}
                         style={{ background: '#8B4513', color: 'white', border: 'none', padding: '5px 15px', borderRadius: '15px', fontSize: '12px' }}
                       >
-                        {order.status === '已完成' ? '再做一个' : '去制作'}
+                        {order.status === '已完成' ? t('orders.makeAgain') : t('orders.goCraft')}
                       </button>
                     </div>
                   </div>
@@ -106,7 +108,7 @@ export default function OrdersPage() {
                 {offlineRecords.length === 0 ? (
                   <div style={{ textAlign: 'center', marginTop: '50px', color: '#8B4513' }}>
                     <div style={{ fontSize: '40px' }}>🛍️</div>
-                    <p>还未在商城购买过材料呢</p>
+                    <p>{t('orders.noPurchases')}</p>
                   </div>
                 ) : (
                   offlineRecords.map((rec, idx) => (
@@ -114,9 +116,9 @@ export default function OrdersPage() {
                       <div style={{ fontSize: '30px' }}>{rec.icon}</div>
                       <div style={{ flex: 1 }}>
                         <div style={{ fontWeight: 'bold', fontSize: '14px' }}>{rec.name}</div>
-                        <div style={{ fontSize: '10px', color: '#999' }}>工坊直供存根</div>
+                        <div style={{ fontSize: '10px', color: '#999' }}>{t('orders.workshopStub')}</div>
                       </div>
-                      <div style={{ fontSize: '12px', color: '#27AE60', fontWeight: 'bold' }}>已入库</div>
+                      <div style={{ fontSize: '12px', color: '#27AE60', fontWeight: 'bold' }}>{t('orders.stored')}</div>
                     </div>
                   ))
                 )}
@@ -128,8 +130,8 @@ export default function OrdersPage() {
         {/* 底部：名望系统 */}
         <div style={{ padding: '20px', background: '#D2B48C', borderTop: '4px solid #8B4513', borderRadius: '0 0 27px 27px' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '12px', marginBottom: '5px', fontWeight: 'bold' }}>
-            <span>传承名望 (EXP)</span>
-            <span>Lv.2 略有小成</span>
+            <span>{t('orders.reputation')}</span>
+            <span>{t('orders.level2')}</span>
           </div>
           <div style={{ height: '8px', background: 'white', borderRadius: '4px', overflow: 'hidden' }}>
             <motion.div initial={{ width: 0 }} animate={{ width: '65%' }} style={{ height: '100%', background: '#C0392B' }} />

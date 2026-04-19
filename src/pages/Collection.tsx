@@ -1,24 +1,26 @@
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 export default function CollectionPage() {
   const navigate = useNavigate();
+  const { t } = useTranslation();
   const [activeType, setActiveType] = useState<'VOICE' | 'GENE' | 'JARGON'>('GENE');
 
-  // 模拟收藏数据
+  // 从翻译获取收藏数据
   const myCollections = {
     GENE: [
-      { id: 1, name: '如意纹', icon: '🌀', story: '寓意吉祥如意，常见于饽饽底座。' },
-      { id: 2, name: '石榴红', icon: '🍎', story: '多子多福的色彩，纯天然色素。' }
+      { id: 1, name: t('collection.items.gene.0.name'), icon: '🌀', story: t('collection.items.gene.0.story') },
+      { id: 2, name: t('collection.items.gene.1.name'), icon: '🍎', story: t('collection.items.gene.1.story') }
     ],
     JARGON: [
-      { id: 3, name: '“真俊”', icon: '🗣️', story: '胶东话，夸奖饽饽捏得生动传神。' },
-      { id: 4, name: '“起发”', icon: '📈', story: '指面团发酵得好，寓意兴隆。' }
+      { id: 3, name: t('collection.items.jargon.0.name'), icon: '🗣️', story: t('collection.items.jargon.0.story') },
+      { id: 4, name: t('collection.items.jargon.1.name'), icon: '📈', story: t('collection.items.jargon.1.story') }
     ],
     VOICE: [
-      { id: 5, name: '剪花声', icon: '✂️', story: '咔嚓咔嚓...指尖在花瓣上的舞蹈。' },
-      { id: 6, name: '蒸汽声', icon: '💨', story: '呼—— 这一锅饽饽马上就要出炉。' }
+      { id: 5, name: t('collection.items.voice.0.name'), icon: '✂️', story: t('collection.items.voice.0.story') },
+      { id: 6, name: t('collection.items.voice.1.name'), icon: '💨', story: t('collection.items.voice.1.story') }
     ]
   };
 
@@ -51,8 +53,8 @@ export default function CollectionPage() {
             ←
           </button>
           <div>
-            <div style={{ fontWeight: 'bold', fontSize: '18px' }}>非遗·珍藏阁</div>
-            <div style={{ fontSize: '10px', opacity: 0.8 }}>收录匠心瞬间</div>
+            <div style={{ fontWeight: 'bold', fontSize: '18px' }}>{t('collection.title')}</div>
+            <div style={{ fontSize: '10px', opacity: 0.8 }}>{t('collection.subtitle')}</div>
           </div>
         </div>
 
@@ -62,9 +64,9 @@ export default function CollectionPage() {
           background: 'white', borderBottom: '1px solid #E0C9A6' 
         }}>
           {[
-            { id: 'GENE', label: '纹样', icon: '🎨' },
-            { id: 'JARGON', label: '切口', icon: '📜' },
-            { id: 'VOICE', label: '音痕', icon: '🎧' }
+            { id: 'GENE', label: t('collection.tabs.gene'), icon: '🎨' },
+            { id: 'JARGON', label: t('collection.tabs.jargon'), icon: '📜' },
+            { id: 'VOICE', label: t('collection.tabs.voice'), icon: '🎧' }
           ].map(tab => (
             <button
               key={tab.id}
@@ -93,8 +95,8 @@ export default function CollectionPage() {
                   animate={{ scale: 1, opacity: 1 }}
                   exit={{ scale: 0.9, opacity: 0 }}
                   style={{
-                    background: 'white', padding: '15px', borderRadius: '20px',
-                    boxShadow: '0 4px 10px rgba(139, 69, 19, 0.05)', 
+                    background: 'transparent', padding: '15px', borderRadius: '20px',
+                    boxShadow: '0 4px 10px rgba(139, 69, 19, 0.05)',
                     border: '1px solid #E0C9A6', textAlign: 'center'
                   }}
                 >
@@ -107,7 +109,7 @@ export default function CollectionPage() {
           </div>
 
           <div style={{ marginTop: '30px', textAlign: 'center', fontSize: '10px', color: '#BBB' }}>
-            🏮 更多珍藏请前往工坊探索
+            {t('collection.more')}
           </div>
         </div>
 

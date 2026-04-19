@@ -1,0 +1,702 @@
+{
+  "app": {
+    "title": "Jinxiu Flower Cake",
+    "home": "Home",
+    "shop": "Shop",
+    "community": "Community",
+    "profile": "Profile"
+  },
+  "home": {
+    "title": "Jinxiu Flower Cake",
+    "knowledge": "Knowledge Learning",
+    "works": "Works Collection",
+    "startGame": "Start Game"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "language": "Language",
+    "buy": "Buy",
+    "confirmPurchase": "Confirm Purchase",
+    "verify": "Verify",
+    "close": "Close",
+    "insufficientCoins": "Insufficient coins!",
+    "purchaseSuccess": "Purchase successful!",
+    "workshopOrderGenerated": "Workshop order stub generated."
+  },
+  "shop": {
+    "title": "Flower Cake Market",
+    "activity": "Workshop Activity",
+    "purchase": "Purchase",
+    "quiz": "Quiz Reward",
+    "redeem": "Workshop Code",
+    "flour": "Premium Low-gluten Flour",
+    "peonyMold": "Peony Flower Mold",
+    "lotusMold": "Lotus Cake Mold",
+    "juice": "Natural Fruit Juice",
+    "honey": "Osmanthus Honey",
+    "lard": "Lard Gift Box",
+    "basic": "Basic",
+    "direct": "Direct Supply",
+    "natural": "Natural",
+    "special": "Special",
+    "dailyQuiz": "Daily Study",
+    "dailyQuizWithCount": "Daily Study (Times:{{count}}/3)",
+    "redeemCode": "Enter Workshop Code",
+    "redeemPlaceholder": "Try WEIHAI_WORKSHOP",
+    "workshopEvent": "Limited-time Workshop Event",
+    "giftBox": "Flower Cake Gift Box Set",
+    "buyNow": "Buy Now",
+    "workshopOrder": "Workshop Order Certificate",
+    "ordinaryItem": "Ordinary Item Payment",
+    "workshopDirectSupply": "Direct Supply",
+    "ordinaryMaterial": "Ordinary Material",
+    "pleaseGoToWorkshop": "Please go to the Jiaodong offline workshop to purchase!",
+    "pleaseSelectBelow": "Please select from the shelves below",
+    "dailyQuizLimitReached": "Today's study limit reached, come back tomorrow.",
+    "quizBankEmpty": "You've answered all the questions in the quiz bank!",
+    "quizCorrect": "Brilliant! Correct answer, coins +50",
+    "quizIncorrect": "Almost there! Go learn more at the offline workshop.",
+    "redeemUsed": "🏮 This code has already been redeemed at the workshop!",
+    "redeemInvalid": "Invalid code, please visit the Jiaodong offline workshop to get one.",
+    "dailyQuizReward": "Daily Flower Cake Study Reward",
+    "workshopCertificationReward": "Jiaodong Workshop Certification Reward",
+    "workshopCertificationSuccess": "✨ Weihai offline workshop certification successful! Received 500 coin heritage fund!",
+    "secretRecipeUnlocked": "📖 Successfully unlocked offline secret technique: Ruyi pattern molding method! Stored in backpack.",
+    "purchaseDecoration": "Purchase decoration: {{item}}",
+    "quiz": {
+      "question1": "What tools are mainly used to shape 'Jiaodong Flower Buns'?",
+      "question1Option1": "Scissors and comb",
+      "question1Option2": "Mold bed and lathe",
+      "question2": "What does the peony pattern on flower cakes symbolize?",
+      "question2Option1": "Full moon celebration",
+      "question2Option2": "Wedding ceremony",
+      "question3": "What is the golden ratio of water-oil skin to oily crust for flower cakes?",
+      "question3Option1": "Egg white or sugar water",
+      "question3Option2": "Varnish",
+      "question4": "In which city is the first experience store of the offline 'Jinxiu Workshop' located?",
+      "question4Option1": "Weihai",
+      "question4Option2": "Guangzhou"
+    }
+  },
+  "community": {
+    "title": "Artisan Community",
+    "popularEvent": "Hot: Like Competition in Progress",
+    "viewRules": "View Rules & Win Offline Experience Tickets",
+    "justPosted": "Just Posted",
+    "commentPlaceholder": "Say something...",
+    "send": "Send",
+    "shareMyWork": "Share My Work",
+    "likeChallengeRules": "Like Challenge Rules",
+    "rule1": "Publish your saved works from [Workshop] to the community.",
+    "rule2": "Each ❤️ received adds 10 reputation points.",
+    "rule3": "The most liked post this week wins [Offline Workshop Physical Work Delivery]!",
+    "understood": "Understood",
+    "selectFromWorks": "Select from Works Collection",
+    "emptyWorks": "Works collection is empty...",
+    "goMakeWork": "Go make a flower cake in the workshop and save it!",
+    "guest": "Guest",
+    "confirmDelete": "Are you sure you want to delete this post?",
+    "newWorkPost": "My new flower cake work 【{{name}}】 is ready, what do you think?"
+  },
+  "learn": {
+    "title": "Intangible Cultural Heritage Study Club",
+    "coins": "Coins",
+    "backToLevels": "Back to Levels",
+    "dragSort": "Drag to Sort",
+    "matchPairs": "Match Pairs",
+    "fillBlank": "Fill in the Blank",
+    "questionNumber": "Question {{current}} of {{total}}",
+    "correctAnswer": "Correct answer!",
+    "wrongAnswer": "Wrong answer, correct answer is marked",
+    "checkOrder": "Check Order",
+    "orderCorrect": "Order is completely correct!",
+    "orderWrong": "Wrong order, try again!",
+    "submit": "Submit",
+    "fillCorrect": "Fill correct!",
+    "answerIs": "Answer is: {{answer}}",
+    "congratulations": "Level cleared successfully!",
+    "heritagePath": "—— The Heritage Path of Flower Cake ——",
+    "chapters": {
+      "chapter1": {
+        "name": "Origin",
+        "levels": {
+          "level1": {
+            "name": "Flower Cake Introduction",
+            "tag": "Multiple Choice x3",
+            "questions": {
+              "question1": {
+                "q": "When can the historical origin of Chinese puff pastry (predecessor of flower cake) be traced back to?",
+                "opts": ["Tang and Song Dynasties", "Ming and Qing Dynasties", "Republic of China Period"]
+              },
+              "question2": {
+                "q": "What characteristic first established the unique status of flower cake in history?",
+                "opts": ["Extreme sweetness, soft and sticky texture", "Delicate layers, dynamic forms", "Bright colors, exaggerated shapes"]
+              },
+              "question3": {
+                "q": "Which two cities' festival customs are deeply integrated with Jiaodong flower cake?",
+                "opts": ["Jinan and Tai'an", "Qingdao and Weifang", "Yantai and Weihai"]
+              }
+            }
+          },
+          "level2": {
+            "name": "Pastry Classification",
+            "tag": "Match Pairs",
+            "pairs": {
+              "pair1": {
+                "left": "Visible Layers",
+                "right": "Clear exposed layers, stacked like scales"
+              },
+              "pair2": {
+                "left": "Hidden Layers",
+                "right": "Layers wrapped inside, visible only when cut"
+              },
+              "pair3": {
+                "left": "Semi-Hidden Layers",
+                "right": "Half-hidden layers,朦胧 artistic"
+              }
+            }
+          },
+          "level3": {
+            "name": "Intangible Heritage Keywords",
+            "tag": "Fill in the Blanks",
+            "questions": {
+              "question1": {
+                "q": "Flower cake is regarded as a highly vibrant ____ inheritance in China's intangible cultural heritage.",
+                "ans": "living",
+                "hint": "Two words, describing a vibrant state"
+              },
+              "question2": {
+                "q": "The cultural symbolic meaning of flower cake craftsmanship far exceeds ordinary ____ foods.",
+                "ans": "seasonal",
+                "hint": "Two words"
+              },
+              "question3": {
+                "q": "Jiaodong flower cake deeply integrates millennium-old pastry techniques with local ____ customs.",
+                "ans": "festival",
+                "hint": "Two words"
+              }
+            }
+          }
+        }
+      },
+      "chapter2": {
+        "name": "Craftsmanship",
+        "levels": {
+          "level1": {
+            "name": "Process Sequencing",
+            "tag": "Drag and Sort",
+            "items": [
+              "Prepare water-oil skin and oily crust",
+              "Knead to 80% gluten development",
+              "Small package method to wrap oily crust",
+              "Three rounds of rolling and folding",
+              "Tiger mouth closure to wrap filling",
+              "Hand-carved flowers and coloring",
+              "Constant temperature baking or frying"
+            ]
+          },
+          "level2": {
+            "name": "Craftsmanship Secrets",
+            "tag": "Multiple Choice x3",
+            "questions": {
+              "question1": {
+                "q": "What state should the water-oil skin be kneaded to ensure it doesn't break easily?",
+                "opts": ["Knead until surface is rough with lumps", "Knead until it can stretch into a thin film at 80% gluten development", "Knead until completely non-sticky"]
+              },
+              "question2": {
+                "q": "To prevent mixed pastry phenomenon, which method should beginners choose?",
+                "opts": ["Large package method (high efficiency)", "Small package method (high precision)", "No wrapping, directly roll"]
+              },
+              "question3": {
+                "q": "What is the cooking method for lotus cake?",
+                "opts": ["Bake at constant 210°C", "Fry in oil at 2-3 tenths temperature until blooming", "Steam over high heat"]
+              }
+            }
+          },
+          "level3": {
+            "name": "Ingredient Matching",
+            "tag": "Match Pairs",
+            "pairs": {
+              "pair1": {
+                "left": "Lard",
+                "right": "Best flaky effect, rich aroma"
+              },
+              "pair2": {
+                "left": "Butter",
+                "right": "Rich milky flavor, slightly inferior flakiness"
+              },
+              "pair3": {
+                "left": "Peony Flower Paste",
+                "right": "Must be sealed for 30 days before use"
+              }
+            }
+          },
+          "level4": {
+            "name": "Craftsmanship Keywords",
+            "tag": "Fill in the Blanks",
+            "questions": {
+              "question1": {
+                "q": "Four essences of flower cake craftsmanship: knead, ____, fold, carve.",
+                "ans": "roll",
+                "hint": "One word, action with rolling pin"
+              },
+              "question2": {
+                "q": "The classic ratio of water-oil skin to oily crust is strictly controlled at ____.",
+                "ans": "3:2",
+                "hint": "Number ratio"
+              },
+              "question3": {
+                "q": "Peony cake must be strictly baked at ____°C for 11-12 minutes.",
+                "ans": "210-225",
+                "hint": "Temperature range"
+              }
+            }
+          }
+        }
+      },
+      "chapter3": {
+        "name": "Symbolism",
+        "levels": {
+          "level1": {
+            "name": "Pattern Meanings",
+            "tag": "Multiple Choice x3",
+            "questions": {
+              "question1": {
+                "q": "What is the core symbolism of the peony pattern on flower cakes?",
+                "opts": ["Health and longevity", "Wealth and prosperity", "Academic success"]
+              },
+              "question2": {
+                "q": "What auspicious meaning does the Ruyi pattern represent?",
+                "opts": ["Happy marriage", "Attracting wealth", "Everything goes smoothly"]
+              },
+              "question3": {
+                "q": "What do butterfly patterns symbolize in flower cakes?",
+                "opts": ["Happy marriage", "Wealth and prosperity", "Health and longevity"]
+              }
+            }
+          },
+          "level2": {
+            "name": "Flower Shape Matching",
+            "tag": "Match Pairs",
+            "pairs": {
+              "pair1": {
+                "left": "Peony Shape",
+                "right": "Wealth and prosperity"
+              },
+              "pair2": {
+                "left": "Peach of Longevity Shape",
+                "right": "Health and longevity"
+              },
+              "pair3": {
+                "left": "Ruyi Pattern",
+                "right": "Everything goes smoothly"
+              }
+            }
+          },
+          "level3": {
+            "name": "Symbolism Keywords",
+            "tag": "Fill in the Blanks",
+            "questions": {
+              "question1": {
+                "q": "Each ____ carries the artisan's most sincere blessings to the gift recipient.",
+                "ans": "carving",
+                "hint": "Two words"
+              },
+              "question2": {
+                "q": "Flower cakes have currently developed over ____ types of flower shapes including peach blossom, peony, chrysanthemum.",
+                "ans": "thirty",
+                "hint": "Chinese numeral"
+              },
+              "question3": {
+                "q": "Use a ____ dipped in red fruit/vegetable juice to outline petals, giving life to the flower cake.",
+                "ans": "brush",
+                "hint": "One word"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "craft": {
+    "selection": {
+      "title": "Select Flower Cake Type",
+      "difficulty": {
+        "easy": "Easy",
+        "medium": "Medium",
+        "hard": "Hard"
+      },
+      "instructions": {
+        "title": "Instructions",
+        "description": "Select a flower cake to start crafting. Each type has unique production techniques and cultural meanings. Follow the step-by-step instructions to experience the charm of traditional intangible cultural heritage skills."
+      }
+    },
+    "process": {
+      "back": "Back",
+      "step": "Step",
+      "of": "/",
+      "ingredients": "ingredients",
+      "difficulty": {
+        "easy": "Easy difficulty",
+        "medium": "Medium difficulty",
+        "hard": "Hard difficulty"
+      },
+      "materials": {
+        "title": "Materials to prepare:"
+      },
+      "tools": {
+        "title": "Tools to prepare:"
+      },
+      "heating": {
+        "title": "Heating reminder:",
+        "temperature": "Temperature",
+        "time": "Time",
+        "method": "Method",
+        "bake": "Baking",
+        "fry": "Frying",
+        "note": "Please ensure temperature and time are accurate, this is key to successful flower cake making!"
+      }
+    },
+    "completion": {
+      "title": "Crafting complete!",
+      "message": "You successfully crafted {{name}}<br/>Earned coins: {{amount}} 💰"
+    },
+    "fryConfirm": {
+      "title": "Ready to start frying",
+      "message": "Flower cake shaping is complete, oil temperature preheated to {{temperature}}<br/>Please confirm the oil pot is safe, have a slotted spoon and draining rack ready.<br/><strong>Frying process is irreversible, please check carefully!</strong>",
+      "temperature": "Oil temperature",
+      "time": "Time",
+      "checkAgain": "Check again",
+      "confirmFry": "Confirm frying"
+    },
+    "header": {
+      "title": "Flower Cake Workshop",
+      "subtitle": "Inheriting intangible cultural heritage skills · Savoring cultural charm"
+    }
+  },
+  "story": {
+    "title": "{{user}}'s Collection",
+    "deleteConfirm": "Are you sure you want to remove this masterpiece from your collection?",
+    "empty": "No collection yet, go to the workshop to create one!",
+    "craftsmanship": "Craftsmanship",
+    "creationDate": "Creation date: {{date}}",
+    "close": "Close frame",
+    "currentArtisan": "Current artisan: {{user}}"
+  },
+  "backpack": {
+    "title": "My Backpack",
+    "works": "Works Collection",
+    "items": "Materials",
+    "coupons": "Coupons",
+    "emptyWorks": "Backpack is empty...",
+    "emptyItems": "No molds yet",
+    "emptyCoupons": "Complete tasks to get coupons",
+    "creationDate": "Creation date:",
+    "close": "Close",
+    "artisan": "Artisan:",
+    "couponLabel": "Coupon",
+    "expiryDate": "Expiry date:"
+  },
+  "collection": {
+    "title": "Intangible Heritage · Collection",
+    "subtitle": "Collecting artisan moments",
+    "tabs": {
+      "gene": "Patterns",
+      "jargon": "Jargon",
+      "voice": "Sounds"
+    },
+    "items": {
+      "gene": [
+        { "name": "Ruyi Pattern", "story": "Symbolizes good luck and auspiciousness, commonly seen on bun bases." },
+        { "name": "Pomegranate Red", "story": "Color of fertility and many blessings, pure natural pigment." }
+      ],
+      "jargon": [
+        { "name": "\"So Handsome\"", "story": "Jiaodong dialect, praising the bun for being vividly shaped." },
+        { "name": "\"Rising\"", "story": "Refers to well-fermented dough, symbolizing prosperity." }
+      ],
+      "voice": [
+        { "name": "Flower Cutting Sound", "story": "Snip snip... the dance of fingertips on petals." },
+        { "name": "Steam Sound", "story": "Whoosh— this batch of buns is about to be ready." }
+      ]
+    },
+    "more": "🏮 Explore more treasures in the workshop"
+  },
+  "tasks": {
+    "title": "Artisan Task Board",
+    "stats": {
+      "totalWorks": "Total works:",
+      "currentRole": "Current role:",
+      "roleArtisan": "Artisan"
+    },
+    "tasks": [
+      {
+        "title": "First Show",
+        "desc": "Save 1 flower cake work in the workshop",
+        "rewardName": "Newcomer Coupon"
+      },
+      {
+        "title": "Daily Check-in",
+        "desc": "Click to check in today",
+        "rewardName": "Coins"
+      },
+      {
+        "title": "Practice Makes Perfect",
+        "desc": "Cumulatively craft 5 flower cake works",
+        "rewardName": "Peony Flower Mold"
+      }
+    ],
+    "progress": "Progress:",
+    "claimed": "Claimed",
+    "claimReward": "Claim Reward",
+    "goSignIn": "Go Sign In",
+    "goComplete": "Go Complete",
+    "tip": "Reminder: Daily tasks reset at 0:00 next day",
+    "rewardSuccess": "Claim successful! Received {{reward}}",
+    "rewardDesc": "Task unlocked reward"
+  },
+  "login": {
+    "oldArtisanReturn": "Old Artisan Return",
+    "newArtisanArrival": "New Artisan Arrival",
+    "artisanId": "Artisan ID",
+    "generateRandom": "Generate Random",
+    "login": "Login",
+    "register": "Register",
+    "password": "Password",
+    "confirmPassword": "Confirm Password",
+    "loginNow": "Login Now",
+    "createAccount": "Create Account",
+    "fillInfo": "Please fill in all information",
+    "passwordMismatch": "Passwords do not match",
+    "idTaken": "This ID is already taken, please choose another or login directly",
+    "registerSuccess": "Registration successful! Your inheritance journey has begun",
+    "accountNotExist": "Account does not exist, please register first",
+    "wrongPassword": "Wrong password, please check and try again",
+    "userIdPlaceholder": "Enter your ID",
+    "passwordPlaceholder": "Enter password",
+    "confirmPasswordPlaceholder": "Enter password again",
+    "inheritance": "Intangible Heritage · One Person One ID"
+  },
+  "orders": {
+    "title": "Orders & Stubs",
+    "online": "Online Orders",
+    "offline": "Offline Stubs",
+    "searchPlaceholder": "Search order ID or name...",
+    "demand": "Demand:",
+    "reward": "Reward: 💰 {{reward}}",
+    "makeAgain": "Make Again",
+    "goCraft": "Go Craft",
+    "noPurchases": "No purchases from shop yet",
+    "workshopStub": "Workshop Direct Supply Stub",
+    "stored": "Stored",
+    "reputation": "Heritage Reputation (EXP)",
+    "level2": "Lv.2 Slightly Accomplished",
+    "status": {
+      "pending": "Pending Delivery",
+      "inProgress": "In Progress",
+      "completed": "Completed"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "inheritor": "Inheritor",
+    "level": "Level",
+    "returnHome": "← Return to Home",
+    "logout": "← Logout",
+    "menu": {
+      "backpack": "Backpack",
+      "message": "Messages",
+      "orders": "Orders",
+      "tasks": "Tasks",
+      "decorate": "Decorate",
+      "likes": "Likes",
+      "collect": "Collection",
+      "wallet": "Wallet"
+    }
+  },
+  "flowerCakes": {
+    "lanhua": {
+      "name": "Orchid Cake",
+      "description": "Traditional puff pastry, using \"three cuts six petals\" technique, elegant shape like orchid blooming",
+      "culturalMeaning": "Elegant and pure, symbolizing noble character"
+    },
+    "juhua": {
+      "name": "Chrysanthemum Cake",
+      "description": "Double Ninth Festival traditional pastry, distinct layered petals resembling chrysanthemum",
+      "culturalMeaning": "Longevity and auspiciousness, Double Ninth Festival food"
+    },
+    "hehua": {
+      "name": "Lotus Cake",
+      "description": "Beautiful shape like lotus, petals blooming layer by layer, exquisite craftsmanship",
+      "culturalMeaning": "Pure and elegant, unstained by mud"
+    },
+    "mudan": {
+      "name": "Peony Cake",
+      "description": "Representative of Nanchang flower cake, luxurious shape like peony,寓意花开富贵",
+      "culturalMeaning": "Wealth and auspiciousness, prosperity"
+    },
+    "shizi": {
+      "name": "Persimmon Cake",
+      "description": "Cute shape like persimmon,寓意事事如意",
+      "culturalMeaning": "Everything goes as wished, good luck"
+    }
+  },
+  "flowerCakeSteps": {
+    "lanhua": {
+      "1": {
+        "title": "Make oil dough",
+        "description": "First, mix 150g flour with 75g lard to make oil crust, then mix 250g flour with 50g lard and 75g water to make oil dough. Let rest.",
+        "tips": ["Mix oil crust evenly", "Let oil dough rest properly"]
+      },
+      "2": {
+        "title": "Roll dough",
+        "description": "Press oil dough into a round cake, wrap oil crust inside, flatten and roll into rectangular cake, fold into 3 layers and roll again, repeat, then fold into 2 layers and roll to about 0.7cm thickness.",
+        "tips": ["Roll evenly", "Keep layers distinct"]
+      },
+      "3": {
+        "title": "Cutting",
+        "description": "Cut into 5cm squares, cut each of the three right angles inward (45-degree angle), and cut one side of the remaining corner to make orchid stem.",
+        "tips": ["Cutting depth should be consistent", "Angle should be accurate"]
+      },
+      "4": {
+        "title": "Shaping",
+        "description": "Use egg wash to stick: connect the left and right front corners, then connect the stem corners, then pinch the four connected corners together to form orchid shape.",
+        "tips": ["Apply egg wash appropriately", "Pinch firmly"]
+      },
+      "5": {
+        "title": "Frying",
+        "description": "Add pure peanut oil to a wok, heat to 40% hot, put orchid cakes in, fry until light yellow and cooked, then remove.",
+        "tips": ["Control oil temperature at 40% hot", "Fry until light yellow"]
+      },
+      "6": {
+        "title": "Decoration",
+        "description": "Arrange on plate, sprinkle sugar first, then add some red shreds.",
+        "tips": ["Sprinkle sugar evenly", "Red shreds for decoration should be beautiful"]
+      }
+    },
+    "juhua": {
+      "1": {
+        "title": "Make water-oil skin and oil crust",
+        "description": "Make water-oil skin and oil crust separately, water-oil skin needs to rest for 20 minutes",
+        "tips": ["Water-oil skin should rest sufficiently"]
+      },
+      "2": {
+        "title": "Wrap filling",
+        "description": "Roll out rested water-oil skin, wrap in jujube paste filling, seal and flatten into round cake",
+        "tips": ["Filling should be centered", "Seal tightly", "Cake should be evenly thick"]
+      },
+      "3": {
+        "title": "Cut horse tooth openings",
+        "description": "Use scissors to cut 12 evenly spaced horse tooth openings around the edge, depth about 2/3 of cake radius, don't cut through bottom",
+        "tips": ["Scissors should be sharp", "12 cuts should be evenly distributed", "Depth should be consistent"]
+      },
+      "4": {
+        "title": "Twist shaping",
+        "description": "Twist each horse tooth opening 90 degrees upward to form chrysanthemum petal shape",
+        "tips": ["Twist angle should be consistent", "Handle gently to avoid tearing", "Petals should spread naturally"]
+      },
+      "5": {
+        "title": "Brush egg wash and bake",
+        "description": "Evenly brush egg yolk on petal surface, place in preheated oven, bake at 175°C for 25 minutes until golden",
+        "tips": ["Egg wash should be thin and even", "Rotate baking tray during baking for even coloring", "Watch color change"]
+      }
+    },
+    "hehua": {
+      "1": {
+        "title": "Make two-color dough",
+        "description": "Make plain water-oil skin (flour:water:lard=10:4:2) and pink water-oil skin (add a little red yeast rice or strawberry powder). Oil crust uses flour and lard 1:0.5 ratio. Water-oil skin rest 20 minutes until smooth and elastic",
+        "tips": ["Use very little pigment for pink dough", "Two-color dough should have same softness", "Rest time should be sufficient for elasticity"]
+      },
+      "2": {
+        "title": "Layering",
+        "description": "Perform layering process for both doughs",
+        "tips": ["Keep layers clear"]
+      },
+      "3": {
+        "title": "Wrap shaping",
+        "description": "Wrap pink small dough into plain large dough, then wrap 20g red bean paste filling, seal downwards. Ensure pink layer is in center, forming 'white with pink' lotus bud effect",
+        "tips": ["Pink dough should be completely wrapped in plain dough", "Seal tightly to prevent filling leakage during frying", "Shape should be round and full"]
+      },
+      "4": {
+        "title": "Cut petals",
+        "description": "Cut cross or star incision on top, depth to filling",
+        "tips": ["Cuts should be neat", "Depth should be consistent"]
+      },
+      "5": {
+        "title": "Fry to bloom",
+        "description": "When oil temperature reaches 160°C, put flower cakes in, maintain medium-low heat. Pastry layers expand when heated, petals gradually bloom, fry about 3-4 minutes until light golden, resembling lotus blooming",
+        "tips": ["Oil temperature is key, too high will burn, too low won't bloom", "Gently stir with chopsticks for even heating", "Watch blooming process, remove when fully bloomed"]
+      }
+    },
+    "mudan": {
+      "1": {
+        "title": "Make dough",
+        "description": "Make water-oil skin and oil crust, water-oil skin needs to rest 20 minutes",
+        "tips": ["Dough should be moderately soft", "Rest sufficiently"]
+      },
+      "2": {
+        "title": "Layering",
+        "description": "Wrap oil crust and roll out, fold",
+        "tips": ["Layers should be thin and even"]
+      },
+      "3": {
+        "title": "Wrap filling shaping",
+        "description": "Wrap osmanthus filling, shape into peony bud shape",
+        "tips": ["Shape should be round and full"]
+      },
+      "4": {
+        "title": "Carve patterns",
+        "description": "Use professional carving knife or small knife to carve peony petal textures on surface: radiate from center, carve 3-4 layers of petals, 5-6 petals per layer. Cut depth about 2mm, forming 3D浮雕 effect",
+        "tips": ["Texture should go from deep to shallow, showing petal layers", "Petal shape should be round and full,体现牡丹富态", "Hand should be steady when carving, avoid piercing pastry"]
+      },
+      "5": {
+        "title": "Decoration",
+        "description": "Sprinkle few white sesame seeds at flower center as stamens,象征牡丹花蕊. Sesame should be concentrated and sparse, creating '画龙点睛' effect",
+        "tips": ["Use minimal sesame, about 10-15 grains", "Use tweezers to place accurately", "Brush little egg wash before sprinkling to help adhesion"]
+      },
+      "6": {
+        "title": "Baking",
+        "description": "Bake at 170°C for 18 minutes until golden",
+        "tips": ["Watch heat"]
+      }
+    },
+    "shizi": {
+      "1": {
+        "title": "Make two-color dough",
+        "description": "Make plain water-oil skin and cocoa-colored water-oil skin (add 3-5g cocoa powder for persimmon brown). Oil crust also divided plain and cocoa. Water-oil skin rest 20 minutes",
+        "tips": ["Sift cocoa powder to avoid颗粒", "Cocoa dough color should接近成熟柿子", "Two-color dough softness should match"]
+      },
+      "2": {
+        "title": "Layering",
+        "description": "Perform layering separately",
+        "tips": ["Layers should be complete"]
+      },
+      "3": {
+        "title": "Wrap shaping",
+        "description": "Wrap cocoa dough around plain dough, then wrap jujube paste filling",
+        "tips": ["Layers should be distinct"]
+      },
+      "4": {
+        "title": "Shape into persimmon",
+        "description": "Shape filled dough into flat round persimmon shape, slightly flat bottom. Take small cocoa dough to make cross-shaped calyx, attach on top, forming '柿柿如意' shape",
+        "tips": ["Persimmon shape should be round and full, bottom flat for standing", "Calyx should be small and delicate, cross cut clear", "Overall比例要协调, calyx about 1/5 of persimmon size"]
+      },
+      "5": {
+        "title": "Carve texture",
+        "description": "Use toothpick or small knife to lightly carve natural texture on persimmon surface, imitating real persimmon skin细微凹凸. Texture should be疏密有致, evenly distributed",
+        "tips": ["Texture should be light, avoid piercing pastry", "Imitate real persimmon, texture呈不规则网状", "After carving, lightly brush egg wash to make texture more明显"]
+      },
+      "6": {
+        "title": "Baking",
+        "description": "Bake at 175°C for 20 minutes",
+        "tips": ["Watch coloring"]
+      }
+    }
+  }
+}

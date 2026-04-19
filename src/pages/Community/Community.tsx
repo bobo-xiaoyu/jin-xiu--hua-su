@@ -1,10 +1,13 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
+import LanguageSwitcher from '../../components/Common/LanguageSwitcher';
 
 export default function CommunityPage() {
   const navigate = useNavigate();
-  const currentId = localStorage.getItem('CURRENT_USER_ID') || '游客';
+  const { t } = useTranslation();
+  const currentId = localStorage.getItem('CURRENT_USER_ID') || t('community.guest');
 
   // --- 状态管理 ---
   const [activeOverlay, setActiveOverlay] = useState<'NONE' | 'POST' | 'EVENT_DETAIL'>('NONE');
@@ -69,7 +72,7 @@ export default function CommunityPage() {
 
   // 3. 删除自己的作品 (保留原样)
   const handleDelete = (id: number) => {
-    if (window.confirm("确定要删除这条动态吗？")) {
+    if (window.confirm(t('community.confirmDelete'))) {
       const updated = posts.filter(p => p.id !== id);
       setPosts(updated);
       localStorage.setItem('COMMUNITY_POSTS', JSON.stringify(updated));
@@ -96,7 +99,7 @@ export default function CommunityPage() {
       id: Date.now(),
       user: currentId,
       avatar: "👤",
-      content: `我的新作品【${work.name}】出炉啦，大家给个评价？`,
+      content: t('community.newWorkPost', { name: work.name }),
       image: work.image || "🍑", 
       likes: 0,
       comments: []
@@ -111,17 +114,20 @@ export default function CommunityPage() {
     <div style={{ width: '100vw', height: '100vh', background: '#2D1B12', display: 'flex', justifyContent: 'center', alignItems: 'center', overflow: 'hidden', fontFamily: 'serif' }}>
       <div style={{ width: '100%', maxWidth: '420px', height: '92vh', background: '#FDF5E6', borderRadius: '35px', border: '8px solid #3E2719', position: 'relative', display: 'flex', flexDirection: 'column' }}>
         
-        {/* 顶部 (保留原样) */}
-        <div style={{ padding: '20px', background: '#C0392B', color: 'white', display: 'flex', justifyContent: 'space-between' }}>
-          <span style={{ fontWeight: 'bold' }}>匠心社区</span>
-          <button onClick={() => navigate('/home')} style={{ background: 'none', border: 'none', color: 'white', cursor: 'pointer', fontSize: '20px' }}>×</button>
+        {/* 顶部栏：标题、语言切换和关闭按钮 */}
+        <div style={{ padding: '15px 20px', background: '#C0392B', color: 'white', display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '10px' }}>
+          <span style={{ fontWeight: 'bold', fontSize: '18px', flex: '1 1 auto', minWidth: '150px' }}>{t('community.title')}</span>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+            <LanguageSwitcher />
+            <button onClick={() => navigate('/home')} style={{ background: 'none', border: 'none', color: 'white', cursor: 'pointer', fontSize: '20px', flexShrink: 0 }}>×</button>
+          </div>
         </div>
 
-        {/* 热门活动 (保留原样) */}
+        {/* 热门活动 */}
         <div style={{ padding: '15px' }}>
           <div onClick={() => setActiveOverlay('EVENT_DETAIL')} style={{ background: '#E0C9A6', padding: '12px', borderRadius: '15px', border: '2px solid #8B4513', cursor: 'pointer', textAlign: 'center' }}>
-            <div style={{ fontWeight: 'bold', fontSize: '14px', color: '#5D2E0A' }}>🏮 热门：集赞大赛火热进行中</div>
-            <div style={{ fontSize: '10px', color: '#8B4513' }}>查看规则 & 赢取线下体验券</div>
+            <div style={{ fontWeight: 'bold', fontSize: '14px', color: '#5D2E0A' }}>🏮 {t('community.popularEvent')}</div>
+            <div style={{ fontSize: '10px', color: '#8B4513' }}>{t('community.viewRules')}</div>
           </div>
         </div>
 
@@ -138,7 +144,7 @@ export default function CommunityPage() {
                 <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: '#FDF5E6', border: '2px solid #C0392B', textAlign: 'center', lineHeight: '36px', fontSize: '20px' }}>{post.avatar}</div>
                 <div>
                   <div style={{ fontWeight: 'bold', fontSize: '14px' }}>{post.user}</div>
-                  <div style={{ fontSize: '10px', color: '#999' }}>刚刚发布</div>
+                  <div style={{ fontSize: '10px', color: '#999' }}>{t('community.justPosted')}</div>
                 </div>
               </div>
 
@@ -167,8 +173,8 @@ export default function CommunityPage() {
 
               {commentingId === post.id && (
                 <div style={{ marginTop: '10px', display: 'flex', gap: '5px' }}>
-                  <input value={newComment} onChange={e => setNewComment(e.target.value)} placeholder="说点什么..." style={{ flex: 1, padding: '5px 12px', borderRadius: '15px', border: '1px solid #8B4513', outline: 'none' }} />
-                  <button onClick={() => handleComment(post.id)} style={{ background: '#8B4513', color: 'white', border: 'none', borderRadius: '10px', padding: '0 10px' }}>发送</button>
+                  <input value={newComment} onChange={e => setNewComment(e.target.value)} placeholder={t('community.commentPlaceholder')} style={{ flex: 1, padding: '5px 12px', borderRadius: '15px', border: '1px solid #8B4513', outline: 'none' }} />
+                  <button onClick={() => handleComment(post.id)} style={{ background: '#8B4513', color: 'white', border: 'none', borderRadius: '10px', padding: '0 10px' }}>{t('community.send')}</button>
                 </div>
               )}
             </div>
@@ -178,7 +184,7 @@ export default function CommunityPage() {
         {/* 底部按钮 (保留原样) */}
         <div style={{ padding: '15px', textAlign: 'center' }}>
           <button onClick={() => setActiveOverlay('POST')} style={{ background: '#C0392B', color: 'white', border: 'none', padding: '12px 50px', borderRadius: '25px', fontWeight: 'bold', boxShadow: '0 4px 0 #8C261A', cursor: 'pointer' }}>
-            晒晒我的作品
+            {t('community.shareMyWork')}
           </button>
         </div>
 
@@ -187,13 +193,13 @@ export default function CommunityPage() {
           {activeOverlay === 'EVENT_DETAIL' && (
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} style={{ position: 'absolute', inset: 0, background: 'rgba(0,0,0,0.8)', zIndex: 100, display: 'flex', justifyContent: 'center', alignItems: 'center', padding: '20px' }}>
               <div style={{ background: '#FDF5E6', borderRadius: '25px', padding: '25px', border: '4px solid #8B4513', textAlign: 'center' }}>
-                <h3 style={{ color: '#C0392B' }}>🏮 集赞挑战赛规则</h3>
+                <h3 style={{ color: '#C0392B' }}>🏮 {t('community.likeChallengeRules')}</h3>
                 <p style={{ fontSize: '13px', lineHeight: '1.8', color: '#5D2E0A' }}>
-                  1. 将你在【制作间】保存的作品发布到社区。<br/>
-                  2. 帖子每获得一个 ❤️ 增加 10 名望值。<br/>
-                  3. 本周点赞第一名将获赠【线下工坊实体作品快递】！
+                  {t('community.rule1')}<br/>
+                  {t('community.rule2')}<br/>
+                  {t('community.rule3')}
                 </p>
-                <button onClick={() => setActiveOverlay('NONE')} style={{ marginTop: '20px', width: '100%', background: '#8B4513', color: 'white', border: 'none', padding: '10px', borderRadius: '10px' }}>了解了</button>
+                <button onClick={() => setActiveOverlay('NONE')} style={{ marginTop: '20px', width: '100%', background: '#8B4513', color: 'white', border: 'none', padding: '10px', borderRadius: '10px' }}>{t('community.understood')}</button>
               </div>
             </motion.div>
           )}
@@ -201,7 +207,7 @@ export default function CommunityPage() {
           {activeOverlay === 'POST' && (
             <motion.div initial={{ y: '100%' }} animate={{ y: 0 }} exit={{ y: '100%' }} style={{ position: 'absolute', inset: 0, background: '#FDF5E6', zIndex: 100, padding: '25px', display: 'flex', flexDirection: 'column' }}>
               <div style={{ display: 'flex', justifyContent: 'space-between', marginBottom: '20px' }}>
-                <span style={{ fontSize: '18px', fontWeight: 'bold', color: '#3E2719' }}>从作品集选择</span>
+                <span style={{ fontSize: '18px', fontWeight: 'bold', color: '#3E2719' }}>{t('community.selectFromWorks')}</span>
                 <button onClick={() => setActiveOverlay('NONE')} style={{ border: 'none', background: 'none', fontSize: '24px' }}>×</button>
               </div>
               <div style={{ flex: 1, overflowY: 'auto', display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '15px' }}>
@@ -212,13 +218,19 @@ export default function CommunityPage() {
                     onClick={() => publishWork(work)} 
                     style={{ background: 'white', borderRadius: '15px', padding: '15px', textAlign: 'center', border: '2px solid #E0C9A6', cursor: 'pointer' }}
                   >
-                    <div style={{ fontSize: '40px' }}>{work.image || "🍑"}</div>
+                    {work.image && work.image.startsWith('/') ? (
+                      <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', height: '60px' }}>
+                        <img src={work.image} alt={work.name} style={{ maxWidth: '80%', maxHeight: '60px', objectFit: 'contain' }} />
+                      </div>
+                    ) : (
+                      <div style={{ fontSize: '40px' }}>{work.image || "🍑"}</div>
+                    )}
                     <div style={{ fontSize: '12px', fontWeight: 'bold', marginTop: '5px' }}>{work.name}</div>
                   </motion.div>
                 )) : (
                   <div style={{ gridColumn: 'span 2', textAlign: 'center', marginTop: '50px', color: '#8B4513' }}>
-                    <p>作品集空空如也...</p>
-                    <p style={{ fontSize: '12px' }}>快去制作间捏一个花饽饽并保存吧！</p>
+                    <p>{t('community.emptyWorks')}</p>
+                    <p style={{ fontSize: '12px' }}>{t('community.goMakeWork')}</p>
                   </div>
                 )}
               </div>

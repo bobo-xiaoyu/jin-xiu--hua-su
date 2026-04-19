@@ -1,10 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 export default function DecoratePage() {
   const navigate = useNavigate();
-  const currentId = localStorage.getItem('CURRENT_USER_ID') || '游客';
+  const currentId = localStorage.getItem('CURRENT_USER_ID') || t('community.guest');
+  const { t } = useTranslation();
   
   const [activeTab, setActiveTab] = useState<'ROLE' | 'SCENE' | 'REAL'>('ROLE');
   const [gender, setGender] = useState<'BOY' | 'GIRL'>('BOY'); 
@@ -33,7 +35,7 @@ export default function DecoratePage() {
   // 装备逻辑
   const handleEquip = (item: any) => {
     if (item.isLocked) {
-      alert(`🏮 尚未解锁！\n获取条件：${item.condition}`);
+      alert(t('decorate.lockedAlert', { condition: item.condition }));
       return;
     }
     setCurrentEquipped({ ...currentEquipped, [item.type]: item.id });
@@ -43,9 +45,9 @@ export default function DecoratePage() {
   };
 
   const TABS = [
-    { id: 'ROLE', label: '形象', icon: '👤' },
-    { id: 'SCENE', label: '置景', icon: '🖼️' },
-    { id: 'REAL', label: '定制', icon: '🐲' },
+    { id: 'ROLE', label: t('decorate.tab.role'), icon: '👤' },
+    { id: 'SCENE', label: t('decorate.tab.scene'), icon: '🖼️' },
+    { id: 'REAL', label: t('decorate.tab.real'), icon: '🐲' },
   ];
 
   // 【关键函数】：根据当前装备的衣服 ID，获取应该显示的完整小人 Emoji
@@ -63,8 +65,8 @@ export default function DecoratePage() {
         <div style={{ padding: '20px 20px 10px', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <button onClick={() => navigate('/profile')} style={{ background: '#8B4513', color: 'white', border: 'none', borderRadius: '50%', width: '32px', height: '32px' }}>←</button>
           <div style={{ background: '#E0C9A6', padding: '4px', borderRadius: '20px', display: 'flex' }}>
-            <button onClick={() => setGender('BOY')} style={{ border: 'none', padding: '4px 12px', borderRadius: '15px', background: gender === 'BOY' ? '#8B4513' : 'transparent', color: gender === 'BOY' ? 'white' : '#8B4513', fontSize: '11px', fontWeight: 'bold' }}>乾 (男脸)</button>
-            <button onClick={() => setGender('GIRL')} style={{ border: 'none', padding: '4px 12px', borderRadius: '15px', background: gender === 'GIRL' ? '#C0392B' : 'transparent', color: gender === 'GIRL' ? 'white' : '#C0392B', fontSize: '11px', fontWeight: 'bold' }}>坤 (女脸)</button>
+            <button onClick={() => setGender('BOY')} style={{ border: 'none', padding: '4px 12px', borderRadius: '15px', background: gender === 'BOY' ? '#8B4513' : 'transparent', color: gender === 'BOY' ? 'white' : '#8B4513', fontSize: '11px', fontWeight: 'bold' }}>{t('decorate.gender.boy')}</button>
+            <button onClick={() => setGender('GIRL')} style={{ border: 'none', padding: '4px 12px', borderRadius: '15px', background: gender === 'GIRL' ? '#C0392B' : 'transparent', color: gender === 'GIRL' ? 'white' : '#C0392B', fontSize: '11px', fontWeight: 'bold' }}>{t('decorate.gender.girl')}</button>
           </div>
           <div style={{ width: '32px' }}></div>
         </div>

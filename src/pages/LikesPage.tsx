@@ -1,10 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 export default function LikesPage() {
   const navigate = useNavigate();
   const currentId = localStorage.getItem('CURRENT_USER_ID') || '游客';
+  const { t } = useTranslation();
   const [likes, setLikes] = useState<any[]>([]);
 
   // 【核心】：从本地存储实时抓取你的点赞记录
@@ -29,7 +31,7 @@ export default function LikesPage() {
         {/* 顶部导航 */}
         <div style={{ padding: '20px', background: '#E74C3C', color: 'white', display: 'flex', alignItems: 'center', gap: '15px' }}>
           <button onClick={() => navigate('/profile')} style={{ background: 'none', border: 'none', color: 'white', fontSize: '20px', cursor: 'pointer' }}>←</button>
-          <span style={{ fontWeight: 'bold' }}>❤️ 我的点赞记录</span>
+          <span style={{ fontWeight: 'bold' }}>❤️ {t('likes.title')}</span>
         </div>
 
         {/* 动态列表 */}
@@ -47,7 +49,7 @@ export default function LikesPage() {
                 <div style={{ fontSize: '30px', marginRight: '15px' }}>{item.image}</div>
                 <div style={{ flex: 1 }}>
                   <div style={{ fontWeight: 'bold', fontSize: '14px', color: '#333' }}>{item.title}</div>
-                  <div style={{ fontSize: '11px', color: '#999' }}>作者: {item.author}</div>
+                  <div style={{ fontSize: '11px', color: '#999' }}>{t('likes.author')}: {item.author}</div>
                 </div>
                 {/* 允许在这里直接取消点赞 */}
                 <button 
@@ -61,7 +63,7 @@ export default function LikesPage() {
           ) : (
             <div style={{ textAlign: 'center', marginTop: '100px', opacity: 0.5 }}>
               <div style={{ fontSize: '40px' }}>🏜️</div>
-              <p>这里空空如也，快去社区点赞吧！</p>
+              <p>{t('likes.empty')}</p>
             </div>
           )}
         </div>

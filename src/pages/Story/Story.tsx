@@ -1,11 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 // 形状样式配置（需与Craft页保持一致）
 const SHAPE_STYLES: Record<string, string> = {
-  '圆饽饽': '50%',
-  '长饽饽': '40% 40% 30% 30%',
+  '圆花酥': '50%',
+  '长花酥': '40% 40% 30% 30%',
   '寿桃型': '50% 50% 20% 20% / 80% 80% 20% 20%',
   '花瓣型': '40% 60% 40% 60% / 60% 40% 60% 40%'
 };
@@ -14,6 +15,7 @@ export default function GalleryPage() {
   const navigate = useNavigate();
   const [selectedWork, setSelectedWork] = useState<any>(null);
   const [works, setWorks] = useState<any[]>([]);
+  const { t } = useTranslation();
 
   // 动态获取当前账号的存储键名
   const currentId = localStorage.getItem('CURRENT_USER_ID') || '游客';
@@ -27,8 +29,8 @@ export default function GalleryPage() {
 
   // 删除作品逻辑
   const deleteWork = (e: React.MouseEvent, id: number) => {
-    e.stopPropagation(); 
-    if (window.confirm("确定要将这件佳作从您的珍藏馆中移出吗？")) {
+    e.stopPropagation();
+    if (window.confirm(t('story.deleteConfirm'))) {
       const updatedWorks = works.filter(work => work.id !== id);
       localStorage.setItem(userStorageKey, JSON.stringify(updatedWorks));
       setWorks(updatedWorks);
@@ -36,30 +38,57 @@ export default function GalleryPage() {
   };
 
   // 内部小组件：用于渲染微缩版作品预览
-  const BoboPreview = ({ work, size }: { work: any, size: string }) => (
-    <div style={{ 
-      width: size, height: size, 
-      backgroundColor: work.doughColor, 
-      borderRadius: SHAPE_STYLES[work.doughShape] || '50%',
-      border: '2px solid #8B4513',
-      position: 'relative', overflow: 'hidden',
-      display: 'flex', justifyContent: 'center', alignItems: 'center'
-    }}>
-      {work.placedItems?.map((item: any) => (
-        <img 
-          key={item.id}
-          src={item.url}
-          style={{
-            position: 'absolute',
-            width: '40%', 
-            transform: `scale(${item.scale})`,
-            pointerEvents: 'none'
-          }}
-          alt=""
-        />
-      ))}
-    </div>
-  );
+  const BoboPreview = ({ work, size }: { work: any, size: string }) => {
+    // 如果有图片，直接显示图片
+    if (work.image) {
+      return (
+        <div style={{
+          width: size, height: size,
+          borderRadius: SHAPE_STYLES[work.doughShape] || '50%',
+          border: '2px solid #8B4513',
+          position: 'relative', overflow: 'hidden',
+          display: 'flex', justifyContent: 'center', alignItems: 'center'
+        }}>
+          <img
+            src={work.image}
+            style={{
+              width: '100%',
+              height: '100%',
+              objectFit: 'cover',
+              pointerEvents: 'none'
+            }}
+            alt={work.name}
+          />
+        </div>
+      );
+    }
+
+    // 否则显示面团颜色和放置的物品
+    return (
+      <div style={{
+        width: size, height: size,
+        backgroundColor: work.doughColor,
+        borderRadius: SHAPE_STYLES[work.doughShape] || '50%',
+        border: '2px solid #8B4513',
+        position: 'relative', overflow: 'hidden',
+        display: 'flex', justifyContent: 'center', alignItems: 'center'
+      }}>
+        {work.placedItems?.map((item: any) => (
+          <img
+            key={item.id}
+            src={item.url}
+            style={{
+              position: 'absolute',
+              width: '40%',
+              transform: `scale(${item.scale})`,
+              pointerEvents: 'none'
+            }}
+            alt=""
+          />
+        ))}
+      </div>
+    );
+  };
 
   return (
     <div style={{ width: '100vw', height: '100vh', background: '#2D1B12', display: 'flex', justifyContent: 'center', alignItems: 'center', overflow: 'hidden', fontFamily: 'serif' }}>
@@ -79,7 +108,7 @@ export default function GalleryPage() {
 
         <div style={{ textAlign: 'center', marginTop: '15px' }}>
           <div style={{ background: '#C0392B', color: '#F1C40F', display: 'inline-block', padding: '5px 25px', borderRadius: '8px 8px 20px 20px', border: '2px solid #F1C40F', fontWeight: 'bold' }}>
-            {currentId} 的珍藏馆
+            {t('story.title', { user: currentId })}
           </div>
         </div>
 
@@ -90,7 +119,7 @@ export default function GalleryPage() {
         }}>
           {works.length === 0 ? (
             <div style={{ gridColumn: '1/-1', textAlign: 'center', color: '#8B4513', marginTop: '50px' }}>
-              暂无藏品，快去制作一个吧！
+              {t('story.empty')}
             </div>
           ) : (
             works.map((work) => (
@@ -99,7 +128,7 @@ export default function GalleryPage() {
                 whileHover={{ scale: 1.05 }}
                 onClick={() => setSelectedWork(work)}
                 style={{
-                  aspectRatio: '1/1', background: '#FFF8E1', borderRadius: '15px',
+                  aspectRatio: '1/1', background: 'transparent', borderRadius: '15px',
                   border: '3px solid #8B4513', position: 'relative', overflow: 'hidden',
                   display: 'flex', justifyContent: 'center', alignItems: 'center',
                   boxShadow: '0 4px 10px rgba(0,0,0,0.1)', cursor: 'pointer'
@@ -119,7 +148,7 @@ export default function GalleryPage() {
                 </div>
 
                 <div style={{ position: 'absolute', top: '5px', left: '5px', background: '#D6A75E', color: 'white', fontSize: '10px', padding: '2px 6px', borderRadius: '4px', zIndex: 10 }}>
-                  匠心
+                  {t('story.craftsmanship')}
                 </div>
                 
                 <BoboPreview work={work} size="70px" />
@@ -133,7 +162,7 @@ export default function GalleryPage() {
         </div>
 
         <div style={{ height: '80px', background: '#D2B48C', borderTop: '6px solid #8B4513', display: 'flex', justifyContent: 'center', alignItems: 'center' }}>
-          <div style={{ fontSize: '12px', color: '#5D2E0A', opacity: 0.7 }}>当前匠人: {currentId}</div>
+          <div style={{ fontSize: '12px', color: '#5D2E0A', opacity: 0.7 }}>{t('story.currentArtisan', { user: currentId })}</div>
         </div>
 
         {/* 详情查看弹窗 */}
@@ -150,15 +179,15 @@ export default function GalleryPage() {
                 onClick={(e) => e.stopPropagation()}
               >
                 <div style={{ color: '#C0392B', fontSize: '22px', fontWeight: 'bold', marginBottom: '10px' }}>{selectedWork.name}</div>
-                <div style={{ width: '100%', height: '180px', background: 'white', borderRadius: '15px', border: '2px solid #8B4513', display: 'flex', justifyContent: 'center', alignItems: 'center', marginBottom: '15px' }}>
+                <div style={{ width: '100%', height: '180px', background: 'transparent', borderRadius: '15px', border: '2px solid #8B4513', display: 'flex', justifyContent: 'center', alignItems: 'center', marginBottom: '15px' }}>
                   <BoboPreview work={selectedWork} size="140px" />
                 </div>
-                <div style={{ color: '#5D2E0A', fontSize: '14px' }}>创作日期: {selectedWork.date}</div>
+                <div style={{ color: '#5D2E0A', fontSize: '14px' }}>{t('story.creationDate', { date: selectedWork.date })}</div>
                 <button 
                   onClick={() => setSelectedWork(null)}
                   style={{ marginTop: '20px', padding: '10px 30px', background: '#C0392B', color: 'white', border: 'none', borderRadius: '20px', fontWeight: 'bold', cursor: 'pointer' }}
                 >
-                  收回画框
+                  {t('story.close')}
                 </button>
               </motion.div>
             </motion.div>

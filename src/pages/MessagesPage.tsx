@@ -1,10 +1,12 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 export default function MessagesPage() {
   const navigate = useNavigate();
   const currentId = localStorage.getItem('CURRENT_USER_ID') || '游客';
+  const { t } = useTranslation();
   
   // 模拟消息数据（实际开发中可以从 localStorage 的 MESSAGE_DB 读取）
   const [messages, setMessages] = useState([
@@ -62,7 +64,7 @@ export default function MessagesPage() {
           borderRadius: '27px 27px 0 0', boxShadow: '0 4px 10px rgba(0,0,0,0.2)'
         }}>
           <button onClick={() => navigate('/home')} style={{ background: 'none', border: 'none', color: 'white', fontSize: '20px', cursor: 'pointer' }}>←</button>
-          <span style={{ fontSize: '20px', fontWeight: 'bold', letterSpacing: '2px' }}>鸿雁传书</span>
+          <span style={{ fontSize: '20px', fontWeight: 'bold', letterSpacing: '2px' }}>{t('messages.title')}</span>
           <div style={{ width: '20px' }}></div>
         </div>
 
@@ -106,13 +108,13 @@ export default function MessagesPage() {
                   onClick={(e) => { e.stopPropagation(); deleteMessage(msg.id); }}
                   style={{ textAlign: 'right', marginTop: '10px', fontSize: '12px', color: '#BBB' }}
                 >
-                  清除记录
+                  {t('messages.clearRecord')}
                 </div>
               </motion.div>
             )) : (
               <div style={{ textAlign: 'center', marginTop: '100px', color: '#8B4513' }}>
                 <div style={{ fontSize: '50px', marginBottom: '10px' }}>🍃</div>
-                <p>尚无鸿雁往来</p>
+                <p>{t('messages.noMessages')}</p>
               </div>
             )}
           </AnimatePresence>
@@ -120,7 +122,7 @@ export default function MessagesPage() {
 
         {/* 底部提示 */}
         <div style={{ padding: '15px', textAlign: 'center', fontSize: '12px', color: '#8B4513', opacity: 0.7 }}>
-          温馨提示：重要消息请及时查看，以免错过工坊活动
+          {t('messages.tip')}
         </div>
       </div>
     </div>
