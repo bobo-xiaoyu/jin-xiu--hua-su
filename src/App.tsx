@@ -1,4 +1,4 @@
-import { createBrowserRouter, RouterProvider, Navigate } from 'react-router-dom';
+import { createHashRouter, RouterProvider, Navigate } from 'react-router-dom';
 import Login from './pages/Login';
 import Home from './pages/Home/Home';
 import Learn from './pages/Learn/Learn';
@@ -16,7 +16,7 @@ import CollectionPage from './pages/Collection';
 import LikesPage from './pages/LikesPage';
 import WalletPage from './pages/WalletPage';
 
-const router = createBrowserRouter([
+const router = createHashRouter([
   // 1. 将根路径设为登录页面，保证每个人先登录账号
   { path: '/', element: <Login /> },
   
