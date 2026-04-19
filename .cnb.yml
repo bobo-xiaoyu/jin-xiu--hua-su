@@ -1,0 +1,53 @@
+version: "1.0"
+
+# 花酥游戏静态网站部署配置
+# 部署到 EdgeOne Pages (腾讯云CDN加速)
+
+# 构建环境配置
+environment:
+  node_version: "18"  # 使用Node.js 18
+
+# 构建阶段
+stages:
+  - build
+  - deploy
+
+# 缓存配置
+cache:
+  paths:
+    - node_modules/
+
+# 构建任务
+build-job:
+  stage: build
+  image: node:$node_version
+  script:
+    # 安装依赖
+    - npm install --registry=https://registry.npmmirror.com
+    # 构建项目
+    - npm run build
+    # 验证构建输出
+    - ls -la dist/
+  artifacts:
+    paths:
+      - dist/
+    expire_in: 1 week
+  only:
+    - master  # 只在master分支触发构建
+
+# 部署到 EdgeOne Pages
+deploy-job:
+  stage: deploy
+  image: alpine:latest
+  needs: ["build-job"]
+  script:
+    # 安装EdgeOne CLI (假设有对应的CLI工具)
+    # - apk add --no-cache curl
+    # - curl -fsSL https://edgeone.cdn.cool/cli/install.sh | sh
+    # - edgeone-cli deploy ./dist --site-name jinxiu-huasu
+
+    # 或者使用简单的HTTP上传（需要配置相应的API）
+    - echo "部署到 EdgeOne Pages"
+    - echo "构建完成，请到CNB控制台配置EdgeOne Pages自动部署"
+  only:
+    - master
